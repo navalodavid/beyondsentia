@@ -1,0 +1,803 @@
+/* ==========================================
+   BEYONDSENTIA
+   Más allá del algoritmo
+   Archivo: estilos.css
+========================================== */
+
+/* ==========================================
+   01. VARIABLES GENERALES
+========================================== */
+
+:root {
+    --fondo: #080f20;
+    --superficie: #101a2d;
+    --superficie-secundaria: #152238;
+    --texto: #f8fafc;
+    --texto-secundario: #a9b8ce;
+    --borde: #293750;
+
+    --cian: #22d3ee;
+    --violeta: #c084fc;
+    --coral: #fb7185;
+    --verde: #2dd4bf;
+
+    --header: rgba(8, 15, 32, 0.96);
+
+    --radio: 20px;
+    --transicion: 0.3s ease;
+}
+
+/* ==========================================
+   02. CONFIGURACIÓN GENERAL
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    background: var(--fondo);
+    color: var(--texto);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    transition:
+        background var(--transicion),
+        color var(--transicion);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 3px solid var(--cian);
+    outline-offset: 5px;
+}
+
+::selection {
+    background: var(--violeta);
+    color: var(--fondo);
+}
+
+.contenedor {
+    width: min(92%, 1250px);
+    margin-inline: auto;
+}
+
+/* ==========================================
+   03. ACCESIBILIDAD
+========================================== */
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 15px;
+    z-index: 2000;
+    padding: 12px 20px;
+    background: var(--cian);
+    color: var(--fondo);
+    border-radius: 8px;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+/* ==========================================
+   04. ENCABEZADO Y MENÚ
+========================================== */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--header);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--borde);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    white-space: nowrap;
+}
+
+.sent {
+    color: var(--violeta);
+}
+
+.ia {
+    color: var(--cian);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.nav-menu a {
+    position: relative;
+    font-size: 14px;
+    color: var(--texto-secundario);
+    transition: color var(--transicion);
+}
+
+.nav-menu a::after {
+    content: "";
+    position: absolute;
+    bottom: -7px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--cian);
+    transition: width var(--transicion);
+}
+
+.nav-menu a:hover,
+.nav-menu a.activo {
+    color: var(--cian);
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.activo::after {
+    width: 100%;
+}
+
+.nav-acciones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-icono {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--borde);
+    background: var(--superficie);
+    color: var(--texto);
+    border-radius: 12px;
+    font-size: 22px;
+    transition: var(--transicion);
+}
+
+.btn-icono:hover {
+    border-color: var(--cian);
+    color: var(--cian);
+}
+
+.btn-menu {
+    display: none;
+}
+
+/* ==========================================
+   05. PORTADA PRINCIPAL
+========================================== */
+
+.hero {
+    padding: 100px 0;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 85% 30%,
+            rgba(139, 92, 246, 0.16),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 10% 60%,
+            rgba(34, 211, 238, 0.09),
+            transparent 40%
+        );
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.etiqueta {
+    display: inline-block;
+    color: var(--cian);
+    font-size: 11px;
+    letter-spacing: 2.5px;
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 6vw, 88px);
+    line-height: 1.08;
+    letter-spacing: -4px;
+    margin: 22px 0;
+}
+
+.texto-degradado {
+    display: block;
+
+    background: linear-gradient(
+        110deg,
+        var(--cian),
+        var(--violeta),
+        var(--coral)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-descripcion {
+    color: var(--texto-secundario);
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.hero-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 32px;
+}
+
+.hero-detalle {
+    margin-top: 24px;
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+/* ==========================================
+   06. BOTONES GENERALES
+========================================== */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 24px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: var(--transicion);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+.btn-primario {
+    background: #22d3ee;
+    color: #080f20;
+    border: 1px solid #22d3ee;
+}
+
+.btn-primario:hover {
+    background: #67e8f9;
+    box-shadow: 0 8px 30px rgba(34, 211, 238, 0.2);
+}
+
+.btn-secundario {
+    border: 1px solid var(--borde);
+    color: var(--texto);
+    background: var(--superficie);
+}
+
+.btn-secundario:hover {
+    border-color: var(--violeta);
+}
+
+/* ==========================================
+   07. VISUAL TECNOLÓGICO PROVISIONAL
+========================================== */
+
+.hero-visual {
+    position: relative;
+    min-height: 440px;
+    display: grid;
+    place-items: center;
+    isolation: isolate;
+}
+
+.orbita {
+    position: absolute;
+    border: 1px solid rgba(34, 211, 238, 0.25);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.orbita-uno {
+    width: 85%;
+    aspect-ratio: 1;
+}
+
+.orbita-dos {
+    width: 65%;
+    aspect-ratio: 1;
+    border-color: rgba(192, 132, 252, 0.4);
+}
+
+.orbita-tres {
+    width: 45%;
+    aspect-ratio: 1;
+    border-style: dashed;
+    animation: girar 30s linear infinite;
+}
+
+.nucleo {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 35px;
+
+    border-radius: 30px;
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+
+    box-shadow: 0 0 80px rgba(139, 92, 246, 0.2);
+
+    font-size: clamp(30px, 4vw, 55px);
+    font-weight: 800;
+}
+
+.nucleo-ia {
+    color: var(--cian);
+}
+
+.nucleo-ie {
+    color: var(--coral);
+}
+
+.nucleo-conexion {
+    color: var(--violeta);
+    font-size: 30px;
+}
+
+.flotante {
+    position: absolute;
+    padding: 12px 18px;
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.flotante-ia {
+    top: 12%;
+    left: 0;
+    color: var(--cian);
+    animation: flotar 4s ease-in-out infinite;
+}
+
+.flotante-ie {
+    bottom: 12%;
+    right: 0;
+    color: var(--coral);
+    animation: flotar 4s ease-in-out infinite reverse;
+}
+
+/* ==========================================
+   08. ANIMACIONES
+========================================== */
+
+@keyframes girar {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes flotar {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* ==========================================
+   09. SECCIONES GENERALES
+========================================== */
+
+.seccion {
+    padding: 80px 0;
+}
+
+.introduccion {
+    background: var(--superficie);
+}
+
+.encabezado-seccion {
+    max-width: 760px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.encabezado-seccion h2 {
+    font-size: clamp(28px, 4vw, 45px);
+    letter-spacing: -1.5px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.encabezado-seccion p {
+    color: var(--texto-secundario);
+}
+
+/* ==========================================
+   10. DISCIPLINAS PROFESIONALES
+========================================== */
+
+.disciplinas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.disciplina {
+    padding: 30px;
+    border: 1px solid var(--borde);
+    background: var(--fondo);
+    border-radius: var(--radio);
+    transition: var(--transicion);
+}
+
+.disciplina:hover {
+    transform: translateY(-5px);
+    border-color: var(--violeta);
+}
+
+.disciplina-numero {
+    color: var(--violeta);
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.disciplina:nth-child(1) .disciplina-numero {
+    color: var(--cian);
+}
+
+.disciplina:nth-child(3) .disciplina-numero {
+    color: var(--coral);
+}
+
+.disciplina h3 {
+    margin: 8px 0;
+}
+
+.disciplina p {
+    color: var(--texto-secundario);
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   11. MÓDULOS EDUCATIVOS
+========================================== */
+
+.modulos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.modulo-pensar {
+    --acento: var(--cian);
+}
+
+.modulo-sentir {
+    --acento: var(--coral);
+}
+
+.modulo-crear {
+    --acento: var(--violeta);
+}
+
+.modulo-conectar {
+    --acento: var(--verde);
+}
+
+.tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    padding: 28px;
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+    background: var(--superficie);
+
+    transition: var(--transicion);
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+    border-color: var(--acento);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta-icono {
+    width: 60px;
+    height: 60px;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--acento);
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+
+    margin-bottom: 24px;
+}
+
+.modulo-numero {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--acento);
+}
+
+.tarjeta h3 {
+    font-size: 28px;
+    margin: 8px 0 0;
+}
+
+.tarjeta h4 {
+    font-size: 15px;
+    margin: 0;
+}
+
+.tarjeta p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.enlace-modulo {
+    color: var(--acento);
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.enlace-modulo:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================
+   12. OBJETIVOS EDUCATIVOS
+========================================== */
+
+.objetivos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.objetivo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px;
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+}
+
+.objetivo span {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--cian);
+}
+
+.objetivo p {
+    margin: 0;
+}
+
+/* ==========================================
+   13. LABORATORIO INTERACTIVO
+========================================== */
+
+.laboratorio-banner {
+    text-align: center;
+    padding: 65px 30px;
+
+    border: 1px solid var(--borde);
+    border-radius: 28px;
+
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(139, 92, 246, 0.15),
+            transparent 65%
+        ),
+        linear-gradient(135deg, var(--superficie), var(--superficie-secundaria));
+}
+
+.laboratorio-banner h2 {
+    font-size: clamp(26px, 4vw, 42px);
+    line-height: 1.2;
+}
+
+.laboratorio-banner p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--texto-secundario);
+}
+
+/* ==========================================
+   14. PIE DE PÁGINA
+========================================== */
+
+.footer {
+    padding-top: 55px;
+    border-top: 1px solid var(--borde);
+    background: var(--superficie);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer h3 {
+    margin-top: 0;
+    font-size: 15px;
+}
+
+.footer p,
+.footer-grid div > a:not(.logo) {
+    display: block;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+.footer-grid div > a:hover {
+    color: var(--cian);
+}
+
+.footer-final {
+    border-top: 1px solid var(--borde);
+    padding: 16px;
+    text-align: center;
+}
+
+/* ==========================================
+   15. BOTÓN VOLVER ARRIBA
+========================================== */
+
+.btn-arriba {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 46px;
+    height: 46px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #22d3ee;
+    color: #080f20;
+
+    font-size: 24px;
+    font-weight: 700;
+    z-index: 900;
+
+    transition: var(--transicion);
+}
+
+.btn-arriba:hover {
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   16. PÁGINAS PROVISIONALES
+========================================== */
+
+.pagina-provisional {
+    min-height: 75vh;
+    display: grid;
+    place-items: center;
+    padding: 40px 0;
+    text-align: center;
+}
+
+.pagina-provisional h1 {
+    font-size: clamp(32px, 6vw, 65px);
+}
+
+.pagina-provisional p {
+    color: var(--texto-secundario);
+}
+
+/* ==========================================
+   17. ACCESIBILIDAD Y MOVIMIENTO
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ==========================================
+   FIN DE ESTILOS GENERALES
+========================================== */
+/* ==================================================
+   REPRODUCTORES DE PÓDCAST BEYONDSENTIA
+================================================== */
+
+.podcast-reproductor {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 54px;
+    margin-top: 20px;
+    border-radius: 30px;
+    box-sizing: border-box;
+    color-scheme: dark;
+}
+
+/* MODO CLARO */
+
+html[data-theme="light"] .podcast-reproductor {
+    color-scheme: light;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .podcast-reproductor {
+        width: 100%;
+        margin-top: 15px;
+    }
+}

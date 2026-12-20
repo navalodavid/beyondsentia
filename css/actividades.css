@@ -1,0 +1,754 @@
+/* ==========================================
+   BEYONDSENTIA
+   Más allá del algoritmo
+   Archivo: actividades.css
+   Diseño de actividades interactivas
+========================================== */
+
+/* ==========================================
+   01. VARIABLES DEL CUESTIONARIO
+========================================== */
+
+.quiz {
+    --quiz-acento: var(--acento, var(--cian));
+    --quiz-correcto: #4ade80;
+    --quiz-incorrecto: #fb7185;
+    --quiz-texto-boton: #080f20;
+
+    width: 100%;
+    margin-top: 40px;
+    padding: 30px;
+
+    background: var(--superficie);
+    border: 1px solid var(--borde);
+    border-radius: 24px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================================
+   02. ENCABEZADO DEL CUESTIONARIO
+========================================== */
+
+.quiz-encabezado {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding-bottom: 25px;
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid var(--borde);
+}
+
+.quiz-icono {
+    display: grid;
+    place-items: center;
+
+    width: 75px;
+    height: 75px;
+    flex-shrink: 0;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--quiz-acento);
+    border-radius: 20px;
+
+    color: var(--quiz-acento);
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.quiz .quiz-encabezado h3 {
+    margin: 5px 0;
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.quiz-encabezado p {
+    margin: 0;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+/* ==========================================
+   03. PANTALLAS DEL CUESTIONARIO
+========================================== */
+
+.quiz-pantalla {
+    width: 100%;
+    animation: quizAparecer 0.35s ease;
+}
+
+@keyframes quizAparecer {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.quiz-pantalla[hidden] {
+    display: none !important;
+}
+
+/* ==========================================
+   04. PANTALLA DE BIENVENIDA
+========================================== */
+
+#quizInicio {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.quiz #quizInicio h3 {
+    font-size: clamp(25px, 4vw, 36px);
+    margin: 0 0 15px;
+}
+
+#quizInicio > p {
+    max-width: 600px;
+    margin-inline: auto;
+}
+
+.quiz-datos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+
+    margin: 30px 0;
+}
+
+.quiz-datos > div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px 15px;
+
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+    background: var(--superficie-secundaria);
+}
+
+.quiz-datos strong {
+    color: var(--quiz-acento);
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+.quiz-datos span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.quiz .quiz-nota {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+#btnIniciarQuiz {
+    min-width: 230px;
+}
+
+/* ==========================================
+   05. PROGRESO DEL CUESTIONARIO
+========================================== */
+
+.quiz-progreso-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 12px;
+}
+
+#quizContador {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#quizPuntuacion {
+    color: var(--quiz-acento);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.quiz-barra {
+    width: 100%;
+    height: 9px;
+
+    background: var(--superficie-secundaria);
+    border-radius: 50px;
+    overflow: hidden;
+
+    margin-bottom: 30px;
+}
+
+#quizBarraProgreso {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 50px;
+
+    background: linear-gradient(90deg, var(--quiz-acento), var(--violeta));
+
+    transition: width 0.4s ease;
+}
+
+/* ==========================================
+   06. PREGUNTAS
+========================================== */
+
+.quiz #quizPregunta {
+    color: var(--texto);
+    font-size: clamp(20px, 3vw, 26px);
+    line-height: 1.5;
+    margin: 25px 0;
+}
+
+.quiz-opciones-grupo {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    min-width: 0;
+}
+
+.quiz-opciones-grupo legend {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* ==========================================
+   07. OPCIONES DE RESPUESTA
+========================================== */
+
+.quiz-opciones {
+    display: grid;
+    gap: 12px;
+}
+
+.quiz-opcion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    padding: 17px;
+
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+
+    color: var(--texto);
+    cursor: pointer;
+
+    transition: var(--transicion);
+}
+
+.quiz-opcion:hover {
+    border-color: var(--quiz-acento);
+}
+
+.quiz-opcion:focus-within {
+    outline: 2px solid var(--quiz-acento);
+    outline-offset: 3px;
+}
+
+.quiz-opcion input[type="radio"] {
+    width: 18px;
+    height: 18px;
+
+    margin: 0;
+    flex-shrink: 0;
+
+    accent-color: var(--quiz-acento);
+    cursor: pointer;
+}
+
+.quiz-letra {
+    display: grid;
+    place-items: center;
+
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+
+    border-radius: 9px;
+    background: var(--superficie-secundaria);
+
+    color: var(--quiz-acento);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.quiz-texto-opcion {
+    flex: 1;
+    min-width: 0;
+
+    font-size: 15px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================================
+   08. ESTADOS DE LAS RESPUESTAS
+========================================== */
+
+.quiz-opcion.seleccionada,
+.quiz-opcion:has(input:checked) {
+    border-color: var(--quiz-acento);
+
+    background: color-mix(in srgb, var(--quiz-acento) 8%, var(--fondo));
+}
+
+.quiz-opcion.correcta {
+    border-color: var(--quiz-correcto);
+
+    background: color-mix(in srgb, var(--quiz-correcto) 10%, var(--fondo));
+}
+
+.quiz-opcion.correcta .quiz-letra {
+    color: var(--quiz-correcto);
+}
+
+.quiz-opcion.incorrecta {
+    border-color: var(--quiz-incorrecto);
+
+    background: color-mix(in srgb, var(--quiz-incorrecto) 10%, var(--fondo));
+}
+
+.quiz-opcion.incorrecta .quiz-letra {
+    color: var(--quiz-incorrecto);
+}
+
+.quiz-opcion:has(input:disabled) {
+    cursor: default;
+}
+
+.quiz-opcion input:disabled {
+    cursor: default;
+}
+
+/* ==========================================
+   09. RETROALIMENTACIÓN
+========================================== */
+
+.quiz-retroalimentacion {
+    padding: 20px;
+    margin-top: 25px;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--quiz-acento);
+    border-radius: 12px;
+
+    animation: quizAparecer 0.3s ease;
+}
+
+.quiz-retroalimentacion h4 {
+    color: var(--quiz-acento);
+    font-size: 17px;
+    margin: 0 0 10px;
+}
+
+.quiz-retroalimentacion p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.quiz-retroalimentacion.correcta {
+    border-left-color: var(--quiz-correcto);
+}
+
+.quiz-retroalimentacion.correcta h4 {
+    color: var(--quiz-correcto);
+}
+
+.quiz-retroalimentacion.incorrecta {
+    border-left-color: var(--quiz-incorrecto);
+}
+
+.quiz-retroalimentacion.incorrecta h4 {
+    color: var(--quiz-incorrecto);
+}
+
+/* ==========================================
+   10. BOTONES DEL CUESTIONARIO
+========================================== */
+
+.quiz-acciones,
+.quiz-acciones-finales {
+    display: flex;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 30px;
+}
+
+.quiz .btn-primario {
+    background: var(--quiz-acento);
+    border-color: var(--quiz-acento);
+    color: var(--quiz-texto-boton);
+}
+
+.quiz .btn-primario:hover {
+    background: var(--quiz-acento);
+}
+
+.quiz .btn:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+    filter: none;
+    box-shadow: none;
+}
+
+/* ==========================================
+   11. PANTALLA DE RESULTADOS
+========================================== */
+
+.quiz-resultados {
+    text-align: center;
+    padding: 15px 0;
+}
+
+.quiz #quizTituloResultado {
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.3;
+    margin: 15px 0 25px;
+}
+
+.quiz-resultados.aprobado #quizTituloResultado {
+    color: var(--quiz-correcto);
+}
+
+.quiz-resultados.no-aprobado #quizTituloResultado {
+    color: var(--quiz-acento);
+}
+
+/* ==========================================
+   12. CÍRCULO DE PUNTUACIÓN
+========================================== */
+
+.quiz-circulo-resultado {
+    --porcentaje: 0%;
+    --color-resultado: var(--quiz-acento);
+
+    width: 190px;
+    height: 190px;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+    margin: 25px auto;
+
+    background: conic-gradient(
+        var(--color-resultado) var(--porcentaje),
+        var(--superficie-secundaria) 0
+    );
+}
+
+.quiz-circulo-resultado.aprobado {
+    --color-resultado: var(--quiz-correcto);
+}
+
+.quiz-circulo-interior {
+    width: calc(100% - 18px);
+    height: calc(100% - 18px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: var(--superficie);
+}
+
+#quizNotaFinal {
+    color: var(--texto);
+    font-size: 58px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.quiz-circulo-interior span {
+    color: var(--texto-secundario);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+}
+
+#quizMensajeFinal {
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+/* ==========================================
+   13. ESTADÍSTICAS
+========================================== */
+
+.quiz-estadisticas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+.quiz-estadisticas > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 20px;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+}
+
+.quiz-estadisticas strong {
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+.quiz-correctas strong {
+    color: var(--quiz-correcto);
+}
+
+.quiz-incorrectas strong {
+    color: var(--quiz-incorrecto);
+}
+
+.quiz-estadisticas span {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   14. REGISTRO DEL PROGRESO
+========================================== */
+
+.quiz-progreso-final {
+    padding: 20px;
+    margin: 25px 0;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+}
+
+.quiz-progreso-final p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+#quizEstadoProgreso {
+    color: var(--quiz-acento);
+    font-weight: 700;
+}
+
+.quiz-resultados.aprobado #quizEstadoProgreso {
+    color: var(--quiz-correcto);
+}
+
+#quizMejorPuntuacion {
+    color: var(--texto-secundario);
+}
+
+.quiz-acciones-finales {
+    justify-content: center;
+}
+
+/* ==========================================
+   15. MODO CLARO
+========================================== */
+
+html[data-theme="light"] .quiz {
+    --quiz-correcto: #15803d;
+    --quiz-incorrecto: #be123c;
+    --quiz-texto-boton: #ffffff;
+
+    background: #ffffff;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+html[data-theme="light"] .quiz .btn-primario {
+    color: var(--quiz-texto-boton);
+}
+
+html[data-theme="light"] .quiz-opcion {
+    background-color: #f8fafc;
+}
+
+html[data-theme="light"] .quiz-opcion.correcta {
+    background: #f0fdf4;
+}
+
+html[data-theme="light"] .quiz-opcion.incorrecta {
+    background: #fff1f2;
+}
+
+/* ==========================================
+   16. RESPONSIVE - TABLETAS
+========================================== */
+
+@media (max-width: 900px) {
+    .quiz {
+        padding: 25px;
+    }
+
+    .quiz-encabezado {
+        gap: 15px;
+    }
+
+    .quiz-icono {
+        width: 65px;
+        height: 65px;
+    }
+}
+
+/* ==========================================
+   17. RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+    .quiz {
+        padding: 18px;
+        border-radius: 18px;
+        margin-top: 30px;
+    }
+
+    .quiz-encabezado {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+
+    .quiz-icono {
+        width: 55px;
+        height: 55px;
+        border-radius: 15px;
+        font-size: 25px;
+    }
+
+    .quiz .quiz-encabezado h3 {
+        font-size: 21px;
+    }
+
+    .quiz-datos {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        margin: 20px 0;
+    }
+
+    .quiz-datos > div {
+        padding: 15px;
+    }
+
+    .quiz-datos strong {
+        font-size: 30px;
+    }
+
+    .quiz-progreso-info {
+        gap: 8px;
+    }
+
+    #quizContador,
+    #quizPuntuacion {
+        font-size: 12px;
+    }
+
+    .quiz-opcion {
+        padding: 12px;
+        gap: 10px;
+    }
+
+    .quiz-letra {
+        width: 28px;
+        height: 28px;
+        font-size: 13px;
+    }
+
+    .quiz-texto-opcion {
+        font-size: 13px;
+    }
+
+    .quiz-retroalimentacion {
+        padding: 15px;
+    }
+
+    .quiz-acciones,
+    .quiz-acciones-finales {
+        flex-direction: column;
+    }
+
+    .quiz-acciones .btn,
+    .quiz-acciones-finales .btn,
+    #btnIniciarQuiz {
+        width: 100%;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .quiz-circulo-resultado {
+        width: 160px;
+        height: 160px;
+    }
+
+    #quizNotaFinal {
+        font-size: 48px;
+    }
+
+    .quiz-estadisticas {
+        gap: 10px;
+    }
+
+    .quiz-estadisticas > div {
+        padding: 15px 8px;
+    }
+
+    .quiz-estadisticas strong {
+        font-size: 30px;
+    }
+}
+
+/* ==========================================
+   18. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .quiz-pantalla,
+    .quiz-retroalimentacion {
+        animation: none;
+    }
+
+    #quizBarraProgreso,
+    .quiz-opcion {
+        transition: none;
+    }
+}
+
+/* ==========================================
+   FIN DE ESTILOS DE ACTIVIDADES
+========================================== */

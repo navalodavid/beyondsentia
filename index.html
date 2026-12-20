@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta
+            name="description"
+            content="BeyondSentIA: plataforma educativa sobre inteligencia artificial, inteligencia emocional y creatividad."
+        />
+        <meta name="author" content="David, Ismael y Melissa" />
+
+        <title>BeyondSentIA | Más allá del algoritmo</title>
+
+        <link rel="stylesheet" href="css/estilos.css" />
+        <link rel="stylesheet" href="css/temas.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="css/progreso.css" />
+
+        <script src="js/main.js" defer></script>
+        <script src="js/progreso.js" defer></script>
+    </head>
+
+    <body>
+        <!-- ENLACE DE ACCESIBILIDAD -->
+
+        <a class="skip-link" href="#contenido"> Saltar al contenido </a>
+
+        <!-- ENCABEZADO Y MENÚ -->
+
+        <header class="header">
+            <div class="contenedor navbar">
+                <a href="index.html" class="logo">
+                    Beyond<span class="sent">Sent</span
+                    ><span class="ia">IA</span>
+                </a>
+
+                <nav
+                    class="nav-menu"
+                    id="navMenu"
+                    aria-label="Navegación principal"
+                >
+                    <a href="index.html" class="activo" aria-current="page">
+                        Inicio
+                    </a>
+
+                    <a href="#modulos">Aprender</a>
+
+                    <a href="laboratorio.html">Laboratorio</a>
+
+                    <a href="evaluacion.html">Evaluación</a>
+
+                    <a href="recursos.html">Recursos</a>
+
+                    <a href="nosotros.html">Nosotros</a>
+                </nav>
+
+                <div class="nav-acciones">
+                    <button
+                        id="btnTema"
+                        class="btn-icono"
+                        aria-label="Activar modo claro"
+                        type="button"
+                    >
+                        ☀
+                    </button>
+
+                    <button
+                        id="btnMenu"
+                        class="btn-icono btn-menu"
+                        aria-label="Abrir menú"
+                        aria-expanded="false"
+                        aria-controls="navMenu"
+                        type="button"
+                    >
+                        ☰
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- CONTENIDO PRINCIPAL -->
+
+        <main id="contenido">
+            <!-- PORTADA PRINCIPAL -->
+
+            <section class="hero">
+                <div class="contenedor hero-grid">
+                    <div class="hero-contenido">
+                        <span class="etiqueta">
+                            EDUCACIÓN · TECNOLOGÍA · HUMANIDAD
+                        </span>
+
+                        <h1>
+                            Más allá del
+                            <span class="texto-degradado"> algoritmo. </span>
+                        </h1>
+
+                        <p class="hero-descripcion">
+                            Descubre cómo la inteligencia artificial y la
+                            inteligencia emocional pueden complementarse para
+                            transformar nuestra manera de aprender, pensar,
+                            sentir y crear.
+                        </p>
+
+                        <div class="hero-botones">
+                            <a href="#modulos" class="btn btn-primario">
+                                Comenzar a aprender →
+                            </a>
+
+                            <a
+                                href="laboratorio.html"
+                                class="btn btn-secundario"
+                            >
+                                Explorar laboratorio
+                            </a>
+                        </div>
+
+                        <p class="hero-detalle">
+                            Aprendizaje gratuito · Interactivo · A tu ritmo
+                        </p>
+                    </div>
+
+                    <!-- RECURSO VISUAL PROVISIONAL -->
+
+                    <div class="hero-visual" aria-hidden="true">
+                        <div class="orbita orbita-uno"></div>
+
+                        <div class="orbita orbita-dos"></div>
+
+                        <div class="orbita orbita-tres"></div>
+
+                        <div class="nucleo">
+                            <span class="nucleo-ia">IA</span>
+
+                            <span class="nucleo-conexion">+</span>
+
+                            <span class="nucleo-ie">IE</span>
+                        </div>
+
+                        <div class="flotante flotante-ia">
+                            Inteligencia artificial
+                        </div>
+
+                        <div class="flotante flotante-ie">
+                            Inteligencia emocional
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PRESENTACIÓN DEL PROYECTO -->
+
+            <section class="seccion introduccion">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> CONOCE NUESTRO PROPÓSITO </span>
+
+                        <h2>¿Qué es BeyondSentIA?</h2>
+
+                        <p>
+                            BeyondSentIA es un recurso educativo
+                            interdisciplinario que integra la informática, el
+                            diseño gráfico y la psicología para comprender el
+                            papel de la tecnología y las emociones en nuestra
+                            sociedad.
+                        </p>
+                    </div>
+
+                    <div class="disciplinas">
+                        <article class="disciplina">
+                            <span class="disciplina-numero">01</span>
+
+                            <h3>Informática</h3>
+
+                            <p>
+                                Innovación, tecnología e inteligencia
+                                artificial.
+                            </p>
+                        </article>
+
+                        <article class="disciplina">
+                            <span class="disciplina-numero">02</span>
+
+                            <h3>Diseño gráfico</h3>
+
+                            <p>
+                                Creatividad, percepción y comunicación visual.
+                            </p>
+                        </article>
+
+                        <article class="disciplina">
+                            <span class="disciplina-numero">03</span>
+
+                            <h3>Psicología</h3>
+
+                            <p>Emociones, empatía y comportamiento humano.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+     PANEL DE PROGRESO GENERAL
+======================================= -->
+
+            <section class="seccion" id="mi-progreso">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> MI APRENDIZAJE </span>
+
+                        <h2>Tu progreso educativo</h2>
+
+                        <p>
+                            Cada módulo completado te acerca a una nueva forma
+                            de comprender la tecnología y las emociones.
+                        </p>
+                    </div>
+
+                    <div
+                        class="panel-progreso panel-progreso-general"
+                        id="panelProgresoGeneral"
+                    >
+                        <!-- RESUMEN PRINCIPAL -->
+
+                        <div class="progreso-general-resumen">
+                            <div
+                                class="progreso-general-circulo"
+                                id="generalCirculo"
+                                role="progressbar"
+                                aria-label="Progreso educativo general"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                            >
+                                <div class="progreso-general-interior">
+                                    <strong id="generalPorcentaje"> 0% </strong>
+
+                                    <span>COMPLETADO</span>
+                                </div>
+                            </div>
+
+                            <div class="progreso-general-descripcion">
+                                <h3>Tu recorrido de aprendizaje</h3>
+
+                                <p id="generalDescripcion">
+                                    Has superado 0 de los 4 módulos educativos.
+                                </p>
+
+                                <div
+                                    class="panel-progreso-barra"
+                                    aria-hidden="true"
+                                >
+                                    <div id="generalBarraRelleno"></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ESTADÍSTICAS GENERALES -->
+
+                        <div class="panel-progreso-datos">
+                            <article
+                                class="panel-progreso-dato dato-completados"
+                            >
+                                <span>Completados</span>
+
+                                <strong id="generalCompletados"> 0 </strong>
+
+                                <small>Módulos superados</small>
+                            </article>
+
+                            <article
+                                class="panel-progreso-dato dato-en-progreso"
+                            >
+                                <span>En progreso</span>
+
+                                <strong id="generalEnProgreso"> 0 </strong>
+
+                                <small>Continúa practicando</small>
+                            </article>
+
+                            <article
+                                class="panel-progreso-dato dato-pendientes"
+                            >
+                                <span>Pendientes</span>
+
+                                <strong id="generalPendientes"> 4 </strong>
+
+                                <small>Por comenzar</small>
+                            </article>
+                        </div>
+
+                        <!-- PROGRESO DE CADA MÓDULO -->
+
+                        <div
+                            id="generalListaModulos"
+                            class="progreso-lista-modulos"
+                        >
+                            <!-- Tarjetas generadas mediante JavaScript -->
+                        </div>
+
+                        <!-- MENSAJE MOTIVACIONAL -->
+
+                        <div
+                            class="panel-progreso-mensaje"
+                            role="status"
+                            aria-live="polite"
+                        >
+                            <p id="generalMensaje">
+                                Comienza tu recorrido educativo explorando el
+                                módulo Pensar.
+                            </p>
+                        </div>
+
+                        <!-- INFORMACIÓN ADICIONAL -->
+
+                        <div class="progreso-general-extra">
+                            <div>
+                                <span>Intentos realizados:</span>
+
+                                <strong id="generalIntentos"> 0 </strong>
+                            </div>
+
+                            <div>
+                                <span>Última actividad:</span>
+
+                                <strong id="generalUltimaActividad">
+                                    Sin actividades
+                                </strong>
+                            </div>
+                        </div>
+
+                        <!-- PIE DEL PANEL -->
+
+                        <div class="panel-progreso-pie">
+                            <small id="generalNotaAlmacenamiento">
+                                Tu progreso se almacena en este navegador.
+                            </small>
+
+                            <a
+                                id="generalContinuar"
+                                href="pensar.html"
+                                class="btn btn-primario"
+                            >
+                                Continuar aprendiendo →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FIN DEL PANEL DE PROGRESO GENERAL -->
+
+            <!-- MÓDULOS DE APRENDIZAJE -->
+
+            <section class="seccion" id="modulos">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> TU RUTA DE APRENDIZAJE </span>
+
+                        <h2>Cuatro formas de aprender</h2>
+
+                        <p>
+                            Explora cada módulo y descubre las posibilidades de
+                            conectar la tecnología con la esencia humana.
+                        </p>
+                    </div>
+
+                    <div class="modulos-grid">
+                        <!-- MÓDULO 01 -->
+
+                        <article class="tarjeta modulo-pensar">
+                            <div class="tarjeta-icono" aria-hidden="true">
+                                IA
+                            </div>
+
+                            <span class="modulo-numero">MÓDULO 01</span>
+
+                            <h3>Pensar</h3>
+
+                            <h4>Inteligencia artificial</h4>
+
+                            <p>
+                                Descubre cómo funciona la IA, sus aplicaciones,
+                                oportunidades y limitaciones.
+                            </p>
+
+                            <a href="pensar.html" class="enlace-modulo">
+                                Explorar módulo →
+                            </a>
+                        </article>
+
+                        <!-- MÓDULO 02 -->
+
+                        <article class="tarjeta modulo-sentir">
+                            <div class="tarjeta-icono" aria-hidden="true">
+                                IE
+                            </div>
+
+                            <span class="modulo-numero">MÓDULO 02</span>
+
+                            <h3>Sentir</h3>
+
+                            <h4>Inteligencia emocional</h4>
+
+                            <p>
+                                Aprende a reconocer las emociones y comprende la
+                                importancia de la empatía.
+                            </p>
+
+                            <a href="sentir.html" class="enlace-modulo">
+                                Explorar módulo →
+                            </a>
+                        </article>
+
+                        <!-- MÓDULO 03 -->
+
+                        <article class="tarjeta modulo-crear">
+                            <div class="tarjeta-icono" aria-hidden="true">
+                                DG
+                            </div>
+
+                            <span class="modulo-numero">MÓDULO 03</span>
+
+                            <h3>Crear</h3>
+
+                            <h4>Creatividad y diseño</h4>
+
+                            <p>
+                                Explora la creatividad humana y las herramientas
+                                digitales de comunicación visual.
+                            </p>
+
+                            <a href="crear.html" class="enlace-modulo">
+                                Explorar módulo →
+                            </a>
+                        </article>
+
+                        <!-- MÓDULO 04 -->
+
+                        <article class="tarjeta modulo-conectar">
+                            <div class="tarjeta-icono" aria-hidden="true">
+                                +
+                            </div>
+
+                            <span class="modulo-numero">MÓDULO 04</span>
+
+                            <h3>Conectar</h3>
+
+                            <h4>IA vs. IE</h4>
+
+                            <p>
+                                Compara ambas inteligencias y descubre cómo
+                                pueden complementarse.
+                            </p>
+
+                            <a href="conectar.html" class="enlace-modulo">
+                                Explorar módulo →
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- OBJETIVOS EDUCATIVOS -->
+
+            <section class="seccion">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> NUESTROS OBJETIVOS </span>
+
+                        <h2>¿Qué aprenderás?</h2>
+                    </div>
+
+                    <div class="objetivos-grid">
+                        <div class="objetivo">
+                            <span>01</span>
+
+                            <p>
+                                Comprender los fundamentos de la inteligencia
+                                artificial.
+                            </p>
+                        </div>
+
+                        <div class="objetivo">
+                            <span>02</span>
+
+                            <p>
+                                Reconocer la importancia de la inteligencia
+                                emocional.
+                            </p>
+                        </div>
+
+                        <div class="objetivo">
+                            <span>03</span>
+
+                            <p>
+                                Desarrollar el pensamiento crítico y creativo.
+                            </p>
+                        </div>
+
+                        <div class="objetivo">
+                            <span>04</span>
+
+                            <p>
+                                Utilizar la tecnología de manera ética y
+                                responsable.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- LABORATORIO INTERACTIVO -->
+
+            <section class="seccion">
+                <div class="contenedor">
+                    <div class="laboratorio-banner">
+                        <span class="etiqueta"> APRENDER HACIENDO </span>
+
+                        <h2>Pon a prueba tus conocimientos</h2>
+
+                        <p>
+                            Resuelve desafíos, analiza situaciones cotidianas y
+                            descubre cómo puedes aplicar lo aprendido.
+                        </p>
+
+                        <a href="laboratorio.html" class="btn btn-primario">
+                            Entrar al laboratorio →
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- PIE DE PÁGINA -->
+
+        <footer class="footer">
+            <div class="contenedor footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        Beyond<span class="sent">Sent</span
+                        ><span class="ia">IA</span>
+                    </a>
+
+                    <p>Más allá del algoritmo.</p>
+
+                    <p>Pensar · Sentir · Crear · Conectar</p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+
+                    <a href="pensar.html">Inteligencia artificial</a>
+
+                    <a href="sentir.html">Inteligencia emocional</a>
+
+                    <a href="crear.html">Creatividad y diseño</a>
+
+                    <a href="conectar.html">IA vs. IE</a>
+                </div>
+
+                <div>
+                    <h3>Proyecto académico</h3>
+
+                    <p>Universidad del Istmo</p>
+
+                    <p>David · Ismael · Melissa</p>
+
+                    <a href="nosotros.html">Conoce al equipo</a>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <p>© 2026 BeyondSentIA | Proyecto educativo universitario.</p>
+            </div>
+        </footer>
+
+        <!-- BOTÓN VOLVER ARRIBA -->
+
+        <button
+            id="btnArriba"
+            class="btn-arriba"
+            aria-label="Volver arriba"
+            type="button"
+            hidden
+        >
+            ↑
+        </button>
+    </body>
+</html>

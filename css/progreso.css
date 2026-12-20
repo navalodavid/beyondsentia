@@ -1,0 +1,788 @@
+/* ==========================================
+   BEYONDSENTIA
+   Más allá del algoritmo
+   Archivo: progreso.css
+   Indicadores de aprendizaje
+========================================== */
+
+/* ==========================================
+   01. CONTENEDOR GENERAL
+========================================== */
+
+.seccion-progreso {
+    padding: 0 0 45px;
+}
+
+.panel-progreso {
+    --progreso-acento: var(--acento, var(--cian));
+    --progreso-correcto: #4ade80;
+    --progreso-aviso: #fbbf24;
+
+    width: 100%;
+    padding: 30px;
+
+    background: var(--superficie);
+
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+/* ==========================================
+   02. ENCABEZADO
+========================================== */
+
+.panel-progreso-encabezado {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding-bottom: 25px;
+    margin-bottom: 25px;
+
+    border-bottom: 1px solid var(--borde);
+}
+
+.panel-progreso-icono {
+    width: 65px;
+    height: 65px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+
+    color: var(--progreso-acento);
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.panel-progreso-titulo {
+    flex: 1;
+    min-width: 0;
+}
+
+.panel-progreso-titulo h2 {
+    color: var(--texto);
+    font-size: clamp(21px, 3vw, 28px);
+    line-height: 1.4;
+    margin: 5px 0;
+}
+
+.panel-progreso-titulo p {
+    margin: 0;
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+/* ==========================================
+   03. ESTADOS DEL MÓDULO
+========================================== */
+
+.estado-modulo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 9px 16px;
+
+    border: 1px solid var(--borde);
+    border-radius: 50px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.estado-modulo::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+.estado-modulo.pendiente {
+    color: var(--texto-secundario);
+    background: var(--superficie-secundaria);
+}
+
+.estado-modulo.en-progreso {
+    color: var(--progreso-aviso);
+
+    background: color-mix(
+        in srgb,
+        var(--progreso-aviso) 10%,
+        var(--superficie)
+    );
+
+    border-color: color-mix(in srgb, var(--progreso-aviso) 35%, var(--borde));
+}
+
+.estado-modulo.completado {
+    color: var(--progreso-correcto);
+
+    background: color-mix(
+        in srgb,
+        var(--progreso-correcto) 10%,
+        var(--superficie)
+    );
+
+    border-color: color-mix(
+        in srgb,
+        var(--progreso-correcto) 35%,
+        var(--borde)
+    );
+}
+
+/* ==========================================
+   04. TARJETAS DE ESTADÍSTICAS
+========================================== */
+
+.panel-progreso-datos {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.panel-progreso-dato {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 0;
+    text-align: center;
+
+    padding: 25px 15px;
+
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+}
+
+.panel-progreso-dato span {
+    color: var(--texto-secundario);
+    font-size: 14px;
+}
+
+.panel-progreso-dato strong {
+    color: var(--progreso-acento);
+    font-size: 42px;
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 10px 0;
+}
+
+.panel-progreso-dato small {
+    color: var(--texto-secundario);
+    font-size: 11px;
+}
+
+/* ==========================================
+   05. BARRA DE RENDIMIENTO
+========================================== */
+
+.panel-progreso-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    margin-bottom: 12px;
+}
+
+.panel-progreso-info span {
+    color: var(--texto);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+#panelPorcentaje {
+    color: var(--progreso-acento);
+    font-size: 18px;
+}
+
+.panel-progreso-barra {
+    width: 100%;
+    height: 12px;
+
+    background: var(--superficie-secundaria);
+    border-radius: 50px;
+
+    overflow: hidden;
+}
+
+#panelBarraRelleno {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 50px;
+
+    background: linear-gradient(90deg, var(--progreso-acento), var(--violeta));
+
+    transition: width 0.6s ease;
+}
+
+.panel-progreso.completado #panelBarraRelleno {
+    background: linear-gradient(90deg, var(--verde), var(--progreso-correcto));
+}
+
+.panel-progreso.completado #panelPorcentaje {
+    color: var(--progreso-correcto);
+}
+
+/* ==========================================
+   06. MENSAJES DE APRENDIZAJE
+========================================== */
+
+.panel-progreso-mensaje {
+    padding: 15px 20px;
+
+    margin-top: 22px;
+
+    background: var(--superficie-secundaria);
+
+    border-left: 4px solid var(--progreso-acento);
+    border-radius: 10px;
+}
+
+.panel-progreso-mensaje p {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin: 0;
+}
+
+.panel-progreso.completado .panel-progreso-mensaje {
+    border-left-color: var(--progreso-correcto);
+}
+
+.panel-progreso.completado .panel-progreso-mensaje p {
+    color: var(--progreso-correcto);
+}
+
+.panel-progreso-fecha {
+    color: var(--texto-secundario);
+    font-size: 12px;
+
+    margin: 18px 0;
+}
+
+/* ==========================================
+   07. PIE DEL PANEL
+========================================== */
+
+.panel-progreso-pie {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    padding-top: 20px;
+
+    border-top: 1px solid var(--borde);
+}
+
+.panel-progreso-pie small {
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.panel-progreso-pie .btn {
+    font-size: 13px;
+}
+
+/* ==========================================
+   08. MODO CLARO
+========================================== */
+
+html[data-theme="light"] .panel-progreso {
+    --progreso-correcto: #15803d;
+    --progreso-aviso: #92400e;
+
+    background: #ffffff;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+html[data-theme="light"] .panel-progreso-dato {
+    background: #f8fafc;
+}
+
+/* ==========================================
+   09. RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+    .panel-progreso {
+        padding: 25px;
+    }
+
+    .panel-progreso-datos {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .seccion-progreso {
+        padding-bottom: 30px;
+    }
+
+    .panel-progreso {
+        padding: 18px;
+    }
+
+    .panel-progreso-encabezado {
+        gap: 12px;
+    }
+
+    .panel-progreso-icono {
+        width: 50px;
+        height: 50px;
+        font-size: 26px;
+    }
+
+    .panel-progreso-titulo {
+        flex-basis: calc(100% - 65px);
+    }
+
+    .estado-modulo {
+        width: 100%;
+    }
+
+    .panel-progreso-datos {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .panel-progreso-dato {
+        padding: 15px;
+    }
+
+    .panel-progreso-dato strong {
+        font-size: 32px;
+    }
+
+    .panel-progreso-pie {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .panel-progreso-pie .btn {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   10. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    #panelBarraRelleno {
+        transition: none;
+    }
+}
+
+/* ==========================================
+   FIN DE ESTILOS DE PROGRESO
+========================================== */
+
+/* ==========================================
+   11. PANEL DE PROGRESO GENERAL
+========================================== */
+
+.panel-progreso-general {
+    max-width: 1100px;
+    margin-inline: auto;
+}
+
+/* ==========================================
+   12. RESUMEN PRINCIPAL
+========================================== */
+
+.progreso-general-resumen {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+
+    border-bottom: 1px solid var(--borde);
+}
+
+.progreso-general-descripcion {
+    flex: 1;
+    min-width: 0;
+}
+
+.progreso-general-descripcion h3 {
+    font-size: clamp(22px, 3vw, 30px);
+    line-height: 1.4;
+    margin: 0 0 12px;
+}
+
+.progreso-general-descripcion p {
+    color: var(--texto-secundario);
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   13. CÍRCULO DE PROGRESO GENERAL
+========================================== */
+
+.progreso-general-circulo {
+    --porcentaje-general: 0%;
+
+    width: 190px;
+    height: 190px;
+
+    flex-shrink: 0;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: conic-gradient(
+        var(--progreso-acento) var(--porcentaje-general),
+        var(--superficie-secundaria) 0
+    );
+}
+
+.progreso-general-interior {
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--superficie);
+    border-radius: 50%;
+}
+
+#generalPorcentaje {
+    color: var(--texto);
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.progreso-general-interior span {
+    color: var(--texto-secundario);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 6px;
+}
+
+#generalBarraRelleno {
+    width: 0%;
+    height: 100%;
+
+    border-radius: 50px;
+
+    background: linear-gradient(90deg, var(--cian), var(--violeta));
+
+    transition: width 0.6s ease;
+}
+
+/* ==========================================
+   14. ESTADÍSTICAS GENERALES
+========================================== */
+
+.dato-completados strong {
+    color: var(--progreso-correcto);
+}
+
+.dato-en-progreso strong {
+    color: var(--progreso-aviso);
+}
+
+.dato-pendientes strong {
+    color: var(--texto-secundario);
+}
+
+/* ==========================================
+   15. LISTA DE MÓDULOS
+========================================== */
+
+.progreso-lista-modulos {
+    display: grid;
+    gap: 15px;
+
+    margin: 30px 0;
+}
+
+.progreso-item {
+    --item-acento: var(--cian);
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px;
+
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    border-radius: 16px;
+
+    transition: var(--transicion);
+}
+
+.progreso-item:hover {
+    border-color: var(--item-acento);
+    transform: translateY(-2px);
+}
+
+.progreso-item.pensar {
+    --item-acento: var(--cian);
+}
+
+.progreso-item.sentir {
+    --item-acento: var(--coral);
+}
+
+.progreso-item.crear {
+    --item-acento: var(--violeta);
+}
+
+.progreso-item.conectar {
+    --item-acento: var(--verde);
+}
+
+.progreso-item.completado {
+    border-left: 4px solid var(--progreso-correcto);
+}
+
+/* ICONO DEL MÓDULO */
+
+.progreso-item-icono {
+    display: grid;
+    place-items: center;
+
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+
+    color: var(--item-acento);
+    font-size: 23px;
+    font-weight: 800;
+}
+
+/* INFORMACIÓN DEL MÓDULO */
+
+.progreso-item-contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.progreso-item-contenido h3 {
+    font-size: 21px;
+    margin: 0 0 4px;
+}
+
+.progreso-item-contenido p {
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin: 0 0 8px;
+}
+
+.progreso-item-contenido small {
+    color: var(--item-acento);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.progreso-item-acciones {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.progreso-item-acciones .btn {
+    font-size: 12px;
+    padding: 9px 15px;
+}
+
+/* ==========================================
+   16. INFORMACIÓN ADICIONAL
+========================================== */
+
+.progreso-general-extra {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.progreso-general-extra > div {
+    padding: 15px;
+
+    background: var(--superficie-secundaria);
+    border-radius: 10px;
+
+    overflow-wrap: anywhere;
+}
+
+.progreso-general-extra span {
+    display: block;
+
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.progreso-general-extra strong {
+    display: block;
+
+    color: var(--texto);
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* ==========================================
+   17. TODOS LOS MÓDULOS COMPLETADOS
+========================================== */
+
+.panel-progreso-general.completado .progreso-general-circulo {
+    background: conic-gradient(
+        var(--progreso-correcto) 100%,
+        var(--superficie-secundaria) 0
+    );
+}
+
+.panel-progreso-general.completado #generalBarraRelleno {
+    background: var(--progreso-correcto);
+}
+
+.panel-progreso-general.completado #generalPorcentaje {
+    color: var(--progreso-correcto);
+}
+
+/* ==========================================
+   18. MODO CLARO
+========================================== */
+
+html[data-theme="light"] .progreso-general-interior {
+    background: #ffffff;
+}
+
+html[data-theme="light"] .progreso-item {
+    background: #f8fafc;
+}
+
+/* ==========================================
+   19. RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+    .progreso-general-resumen {
+        gap: 25px;
+    }
+
+    .progreso-general-circulo {
+        width: 160px;
+        height: 160px;
+    }
+
+    #generalPorcentaje {
+        font-size: 38px;
+    }
+
+    .progreso-item {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 600px) {
+    .progreso-general-resumen {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .progreso-general-descripcion {
+        width: 100%;
+    }
+
+    .progreso-item {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .progreso-item-icono {
+        width: 48px;
+        height: 48px;
+        font-size: 19px;
+    }
+
+    .progreso-item-contenido {
+        flex-basis: calc(100% - 60px);
+    }
+
+    .progreso-item-contenido h3 {
+        font-size: 18px;
+    }
+
+    .progreso-item-acciones {
+        width: 100%;
+        align-items: stretch;
+    }
+
+    .progreso-item-acciones .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .progreso-general-extra {
+        grid-template-columns: 1fr;
+    }
+
+    .progreso-general-circulo {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* ==========================================
+   20. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    #generalBarraRelleno,
+    .progreso-item {
+        transition: none;
+    }
+
+    .progreso-item:hover {
+        transform: none;
+    }
+}
+
+/* ==========================================
+   FIN DEL PANEL DE PROGRESO GENERAL
+========================================== */

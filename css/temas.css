@@ -1,0 +1,180 @@
+/* ==========================================
+   BEYONDSENTIA
+   Más allá del algoritmo
+   Archivo: temas.css
+========================================== */
+
+/* ==========================================
+   01. MODO OSCURO
+========================================== */
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+/* ==========================================
+   02. MODO CLARO
+========================================== */
+
+html[data-theme="light"] {
+    color-scheme: light;
+
+    /* FONDOS Y SUPERFICIES */
+
+    --fondo: #f8fafc;
+    --superficie: #ffffff;
+    --superficie-secundaria: #edf2f7;
+
+    /* TEXTOS */
+
+    --texto: #0f172a;
+    --texto-secundario: #475569;
+
+    /* BORDES */
+
+    --borde: #d5dce6;
+
+    /* COLORES DE LOS MÓDULOS */
+
+    --cian: #0e7490;
+    --violeta: #7c3aed;
+    --coral: #be123c;
+    --verde: #0f766e;
+
+    /* ENCABEZADO */
+
+    --header: rgba(248, 250, 252, 0.96);
+}
+
+/* ==========================================
+   03. PORTADA EN MODO CLARO
+========================================== */
+
+html[data-theme="light"] .hero {
+    background:
+        radial-gradient(
+            ellipse at 85% 30%,
+            rgba(139, 92, 246, 0.12),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 10% 60%,
+            rgba(14, 116, 144, 0.08),
+            transparent 40%
+        );
+}
+
+/* ==========================================
+   04. VISUAL TECNOLÓGICO
+========================================== */
+
+html[data-theme="light"] .orbita-uno {
+    border-color: rgba(14, 116, 144, 0.3);
+}
+
+html[data-theme="light"] .orbita-dos {
+    border-color: rgba(124, 58, 237, 0.35);
+}
+
+html[data-theme="light"] .orbita-tres {
+    border-color: rgba(14, 116, 144, 0.4);
+}
+
+html[data-theme="light"] .nucleo {
+    background: #ffffff;
+
+    box-shadow:
+        0 15px 50px rgba(124, 58, 237, 0.12),
+        0 0 60px rgba(14, 116, 144, 0.06);
+}
+
+html[data-theme="light"] .flotante {
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.08);
+}
+
+/* ==========================================
+   05. TARJETAS EDUCATIVAS
+========================================== */
+
+html[data-theme="light"] .tarjeta,
+html[data-theme="light"] .disciplina,
+html[data-theme="light"] .objetivo {
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+html[data-theme="light"] .tarjeta:hover {
+    border-color: var(--acento);
+
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.1);
+}
+
+html[data-theme="light"] .disciplina:hover {
+    border-color: var(--violeta);
+
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+}
+
+/* ==========================================
+   06. BOTONES EN MODO CLARO
+========================================== */
+
+html[data-theme="light"] .btn-primario {
+    background: #0e7490;
+    border-color: #0e7490;
+    color: #ffffff;
+}
+
+html[data-theme="light"] .btn-primario:hover {
+    background: #155e75;
+    border-color: #155e75;
+
+    box-shadow: 0 8px 25px rgba(14, 116, 144, 0.2);
+}
+
+html[data-theme="light"] .btn-secundario {
+    background: #ffffff;
+    color: var(--texto);
+}
+
+html[data-theme="light"] .btn-icono:hover {
+    background: var(--superficie-secundaria);
+}
+
+html[data-theme="light"] .btn-arriba {
+    background: #0e7490;
+    color: #ffffff;
+}
+
+/* ==========================================
+   07. LABORATORIO INTERACTIVO
+========================================== */
+
+html[data-theme="light"] .laboratorio-banner {
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(124, 58, 237, 0.09),
+            transparent 65%
+        ),
+        linear-gradient(135deg, #ffffff, #edf2f7);
+
+    box-shadow: 0 10px 35px rgba(15, 23, 42, 0.05);
+}
+
+/* ==========================================
+   08. ACCESIBILIDAD
+========================================== */
+
+html[data-theme="light"] .skip-link {
+    background: #0e7490;
+    color: #ffffff;
+}
+
+html[data-theme="light"] ::selection {
+    background: #7c3aed;
+    color: #ffffff;
+}
+
+/* ==========================================
+   FIN DE LOS TEMAS VISUALES
+========================================== */

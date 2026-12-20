@@ -1,0 +1,1203 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta
+            name="description"
+            content="Inteligencia artificial | BeyondSentIA"
+        />
+
+        <title>Pensar | BeyondSentIA</title>
+
+        <link rel="stylesheet" href="css/estilos.css" />
+        <link rel="stylesheet" href="css/temas.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="css/modulos.css" />
+        <link rel="stylesheet" href="css/actividades.css" />
+        <link rel="stylesheet" href="css/progreso.css" />
+
+        <script src="js/main.js" defer></script>
+        <script src="js/actividades.js" defer></script>
+        <script src="js/progreso.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#contenido"> Saltar al contenido </a>
+
+        <header class="header">
+            <div class="contenedor navbar">
+                <a href="index.html" class="logo">
+                    Beyond<span class="sent">Sent</span
+                    ><span class="ia">IA</span>
+                </a>
+
+                <nav
+                    class="nav-menu"
+                    id="navMenu"
+                    aria-label="Navegacion principal"
+                >
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#modulos" class="activo">Aprender</a>
+                    <a href="laboratorio.html">Laboratorio</a>
+                    <a href="evaluacion.html">Evaluación</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="nosotros.html">Nosotros</a>
+                </nav>
+
+                <div class="nav-acciones">
+                    <button
+                        id="btnTema"
+                        class="btn-icono"
+                        aria-label="Activar modo claro"
+                        type="button"
+                    >
+                        &#9728;
+                    </button>
+
+                    <button
+                        id="btnMenu"
+                        class="btn-icono btn-menu"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="navMenu"
+                        type="button"
+                    >
+                        &#9776;
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="contenido" class="pagina-modulo modulo-pensar">
+            <!-- ======================================
+         01. PORTADA DEL MÓDULO
+    ======================================= -->
+
+            <section class="modulo-hero">
+                <div class="contenedor modulo-hero-grid">
+                    <div class="modulo-hero-contenido">
+                        <a href="index.html#modulos" class="ruta-modulo">
+                            Inicio / Aprender / Pensar
+                        </a>
+
+                        <p class="etiqueta">MÓDULO 01 · INFORMÁTICA</p>
+
+                        <h1>Pensar<span>.</span></h1>
+
+                        <h2>Inteligencia artificial</h2>
+
+                        <p>
+                            Explora el poder de la tecnología y descubre cómo
+                            los sistemas informáticos pueden aprender,
+                            identificar patrones y resolver problemas.
+                        </p>
+
+                        <div class="modulo-informacion">
+                            <span>Nivel: Educación Media</span>
+
+                            <span>Duración estimada: 25 minutos</span>
+                        </div>
+
+                        <a href="#objetivos" class="btn btn-primario">
+                            Iniciar aprendizaje →
+                        </a>
+                    </div>
+
+                    <div class="modulo-visual" aria-hidden="true">
+                        <div class="modulo-circulo">
+                            <span>IA</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         02. ÍNDICE DEL MÓDULO
+    ======================================= -->
+
+            <!-- ======================================
+     PROGRESO INDIVIDUAL DEL ESTUDIANTE
+======================================= -->
+
+            <section class="seccion-progreso">
+                <div class="contenedor">
+                    <div
+                        class="panel-progreso"
+                        id="panelProgresoModulo"
+                        data-modulo="pensar"
+                    >
+                        <!-- ENCABEZADO -->
+
+                        <div class="panel-progreso-encabezado">
+                            <div
+                                class="panel-progreso-icono"
+                                aria-hidden="true"
+                            >
+                                &#8599;
+                            </div>
+
+                            <div class="panel-progreso-titulo">
+                                <span class="etiqueta"> MI APRENDIZAJE </span>
+
+                                <h2>Tu progreso en Pensar</h2>
+
+                                <p>Inteligencia artificial</p>
+                            </div>
+
+                            <span
+                                id="panelEstadoModulo"
+                                class="estado-modulo pendiente"
+                            >
+                                Pendiente
+                            </span>
+                        </div>
+
+                        <!-- ESTADÍSTICAS -->
+
+                        <div class="panel-progreso-datos">
+                            <article class="panel-progreso-dato">
+                                <span>Mejor puntuación</span>
+
+                                <strong id="panelMejorNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Última puntuación</span>
+
+                                <strong id="panelUltimaNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Intentos realizados</span>
+
+                                <strong id="panelIntentos"> 0 </strong>
+
+                                <small>Actividades finalizadas</small>
+                            </article>
+                        </div>
+
+                        <!-- BARRA DE RENDIMIENTO -->
+
+                        <div class="panel-progreso-info">
+                            <span>Mejor rendimiento</span>
+
+                            <strong id="panelPorcentaje"> 0% </strong>
+                        </div>
+
+                        <div
+                            id="panelBarraContenedor"
+                            class="panel-progreso-barra"
+                            role="progressbar"
+                            aria-label="Mejor rendimiento del módulo"
+                            aria-valuemin="0"
+                            aria-valuemax="100"
+                            aria-valuenow="0"
+                        >
+                            <div id="panelBarraRelleno"></div>
+                        </div>
+
+                        <!-- MENSAJE DEL SISTEMA -->
+
+                        <div
+                            class="panel-progreso-mensaje"
+                            role="status"
+                            aria-live="polite"
+                        >
+                            <p id="panelMensajeProgreso">
+                                Realiza la actividad formativa para comenzar.
+                            </p>
+                        </div>
+
+                        <p
+                            id="panelUltimaActividad"
+                            class="panel-progreso-fecha"
+                        >
+                            Todavía no hay actividades registradas.
+                        </p>
+
+                        <div class="panel-progreso-pie">
+                            <small id="panelNotaAlmacenamiento">
+                                Tu progreso se almacena en este navegador.
+                            </small>
+
+                            <a href="#actividad" class="btn btn-secundario">
+                                Ir a la actividad →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FIN DEL PANEL DE PROGRESO -->
+
+            <nav class="indice-modulo" aria-label="Contenido del módulo">
+                <div class="contenedor">
+                    <a href="#objetivos">Objetivos</a>
+
+                    <a href="#concepto">Concepto</a>
+
+                    <a href="#funcionamiento">Funcionamiento</a>
+
+                    <a href="#aplicaciones">Aplicaciones</a>
+
+                    <a href="#beneficios-riesgos">Beneficios y riesgos</a>
+
+                    <a href="#etica">Ética</a>
+
+                    <a href="#multimedia">Multimedia</a>
+
+                    <a href="#actividad">Actividad</a>
+                </div>
+            </nav>
+
+            <!-- ======================================
+         03. OBJETIVOS DE APRENDIZAJE
+    ======================================= -->
+
+            <section class="seccion" id="objetivos">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">01 · APRENDIZAJE</span>
+
+                        <h2>Objetivos de aprendizaje</h2>
+
+                        <p>Al finalizar este módulo serás capaz de:</p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <ul class="lista-aprendizaje">
+                            <li>
+                                Comprender el concepto de inteligencia
+                                artificial.
+                            </li>
+
+                            <li>
+                                Explicar de manera sencilla cómo funcionan
+                                algunos sistemas de IA.
+                            </li>
+
+                            <li>
+                                Identificar aplicaciones de la IA en la vida
+                                cotidiana.
+                            </li>
+
+                            <li>
+                                Reconocer sus principales beneficios, riesgos y
+                                limitaciones.
+                            </li>
+
+                            <li>
+                                Promover el uso ético, crítico y responsable de
+                                las herramientas digitales.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         04. CONCEPTO DE IA
+    ======================================= -->
+
+            <section class="seccion" id="concepto">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">02 · CONOCE</span>
+
+                        <h2>¿Qué es la inteligencia artificial?</h2>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            La inteligencia artificial, conocida como IA, es un
+                            campo de la informática dedicado al desarrollo de
+                            sistemas capaces de realizar tareas que normalmente
+                            requieren capacidades asociadas con la inteligencia
+                            humana.
+                        </p>
+
+                        <p>
+                            Estas tareas incluyen reconocer imágenes, comprender
+                            y generar lenguaje, identificar patrones, realizar
+                            predicciones y ayudar a resolver problemas.
+                        </p>
+
+                        <p>
+                            Algunos sistemas de inteligencia artificial aprenden
+                            a partir de grandes cantidades de datos, mientras
+                            que otros utilizan reglas y métodos de razonamiento
+                            computacional.
+                        </p>
+
+                        <aside class="dato-destacado">
+                            <h3>¿Sabías que?</h3>
+
+                            <p>
+                                Una inteligencia artificial puede generar
+                                respuestas que parecen humanas, pero esto no
+                                demuestra que posea conciencia, sentimientos o
+                                experiencias emocionales como una persona.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         05. FUNCIONAMIENTO
+    ======================================= -->
+
+            <section class="seccion" id="funcionamiento">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">03 · COMPRENDE</span>
+
+                        <h2>¿Cómo funciona la IA?</h2>
+
+                        <p>
+                            Conoce un proceso simplificado del aprendizaje
+                            automático, una de las áreas de la inteligencia
+                            artificial.
+                        </p>
+                    </div>
+
+                    <div class="proceso-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">01</span>
+
+                            <h3>Datos</h3>
+
+                            <p>
+                                El sistema recibe ejemplos o información, como
+                                imágenes, textos o números.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">02</span>
+
+                            <h3>Entrenamiento</h3>
+
+                            <p>
+                                Un algoritmo ajusta el modelo utilizando los
+                                datos para aprender patrones.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">03</span>
+
+                            <h3>Modelo</h3>
+
+                            <p>
+                                Se obtiene un modelo capaz de procesar
+                                información nueva utilizando lo aprendido.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">04</span>
+
+                            <h3>Resultado</h3>
+
+                            <p>
+                                El modelo genera una predicción, clasificación,
+                                recomendación o respuesta.
+                            </p>
+                        </article>
+                    </div>
+
+                    <aside class="dato-destacado">
+                        <h3>Ejemplo práctico</h3>
+
+                        <p>
+                            Si entrenamos un modelo con imágenes identificadas
+                            de perros y gatos, puede aprender características
+                            que le permitan clasificar imágenes nuevas. Sin
+                            embargo, también puede equivocarse.
+                        </p>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- ======================================
+         06. APLICACIONES COTIDIANAS
+    ======================================= -->
+
+            <section class="seccion" id="aplicaciones">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">04 · EXPLORA</span>
+
+                        <h2>La IA en nuestra vida cotidiana</h2>
+
+                        <p>
+                            La inteligencia artificial está presente en
+                            diferentes ámbitos de nuestra sociedad.
+                        </p>
+                    </div>
+
+                    <div class="aplicaciones-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >01</span
+                            >
+
+                            <h3>Educación</h3>
+
+                            <p>
+                                Tutores virtuales, generación de materiales y
+                                apoyo al aprendizaje personalizado.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >02</span
+                            >
+
+                            <h3>Medicina</h3>
+
+                            <p>
+                                Apoyo al análisis de imágenes médicas y
+                                procesamiento de información clínica.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >03</span
+                            >
+
+                            <h3>Transporte</h3>
+
+                            <p>
+                                Optimización de rutas y sistemas de asistencia a
+                                la conducción.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >04</span
+                            >
+
+                            <h3>Comunicación</h3>
+
+                            <p>
+                                Traducción automática, asistentes virtuales y
+                                herramientas de escritura.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >05</span
+                            >
+
+                            <h3>Entretenimiento</h3>
+
+                            <p>
+                                Recomendaciones de música, películas y contenido
+                                digital.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true"
+                                >06</span
+                            >
+
+                            <h3>Ciberseguridad</h3>
+
+                            <p>
+                                Identificación de patrones sospechosos, mensajes
+                                fraudulentos y posibles amenazas.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         07. BENEFICIOS Y RIESGOS
+    ======================================= -->
+
+            <section class="seccion" id="beneficios-riesgos">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">05 · ANALIZA</span>
+
+                        <h2>Beneficios y riesgos de la IA</h2>
+
+                        <p>
+                            Toda herramienta tecnológica debe utilizarse
+                            considerando sus oportunidades y limitaciones.
+                        </p>
+                    </div>
+
+                    <div class="comparacion-grid">
+                        <article class="bloque-contenido beneficios">
+                            <h3>Beneficios</h3>
+
+                            <ul>
+                                <li>Automatización de tareas repetitivas.</li>
+
+                                <li>Procesamiento rápido de información.</li>
+
+                                <li>Apoyo al aprendizaje personalizado.</li>
+
+                                <li>
+                                    Impulso a la creatividad y la innovación.
+                                </li>
+
+                                <li>Apoyo en la resolución de problemas.</li>
+                            </ul>
+                        </article>
+
+                        <article class="bloque-contenido riesgos">
+                            <h3>Riesgos y limitaciones</h3>
+
+                            <ul>
+                                <li>Generación de información incorrecta.</li>
+
+                                <li>Dependencia excesiva de la tecnología.</li>
+
+                                <li>Problemas de privacidad y seguridad.</li>
+
+                                <li>Reproducción de prejuicios y sesgos.</li>
+
+                                <li>
+                                    Creación y difusión de contenido engañoso.
+                                </li>
+                            </ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         08. ÉTICA Y RESPONSABILIDAD
+    ======================================= -->
+
+            <section class="seccion" id="etica">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">06 · ACTÚA</span>
+
+                        <h2>Uso ético y responsable</h2>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            Utilizar inteligencia artificial de manera
+                            responsable implica reconocer que las decisiones y
+                            sus consecuencias requieren supervisión y criterio
+                            humano.
+                        </p>
+
+                        <ol class="lista-aprendizaje">
+                            <li>
+                                Verifica la información antes de utilizarla.
+                            </li>
+
+                            <li>
+                                Protege tus datos personales y los de otros.
+                            </li>
+
+                            <li>Respeta la propiedad intelectual.</li>
+
+                            <li>
+                                Reconoce cuándo utilizas herramientas de IA en
+                                tus trabajos académicos.
+                            </li>
+
+                            <li>
+                                No utilices la IA para engañar, discriminar o
+                                perjudicar a otras personas.
+                            </li>
+
+                            <li>
+                                Conserva tu pensamiento crítico, creatividad y
+                                autonomía.
+                            </li>
+                        </ol>
+
+                        <aside class="dato-destacado">
+                            <h3>Recuerda</h3>
+
+                            <p>
+                                La inteligencia artificial debe ser una
+                                herramienta de apoyo al aprendizaje, no un
+                                sustituto de tu capacidad de pensar.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         09. RECURSOS MULTIMEDIA
+    ======================================= -->
+
+            <section class="seccion" id="multimedia">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">07 · DESCUBRE</span>
+
+                        <h2>Aprende con recursos multimedia</h2>
+
+                        <p>
+                            Complementa tus conocimientos mediante diferentes
+                            formatos educativos.
+                        </p>
+                    </div>
+
+                    <div class="recursos-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="etiqueta"> RECURSO 01 · VISUAL </span>
+
+                            <h3>Infografía educativa</h3>
+
+                            <p>
+                                Descubre las cuatro etapas básicas de un ejemplo
+                                de aprendizaje automático supervisado.
+                            </p>
+
+                            <figure class="figura-recurso">
+                                <a
+                                    href="assets/img/infografia-ia.png"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    <img
+                                        src="assets/img/infografia-ia.png"
+                                        alt="Infografía sobre aprendizaje automático: datos, entrenamiento, modelo y resultado. Ejemplo de clasificación de perros y gatos."
+                                        class="recurso-imagen"
+                                        width="1200"
+                                        height="1480"
+                                        loading="lazy"
+                                    />
+                                </a>
+
+                                <figcaption>
+                                    Figura 1. Proceso simplificado del
+                                    aprendizaje automático supervisado. Material
+                                    didáctico original de BeyondSentIA.
+                                </figcaption>
+                            </figure>
+
+                            <div class="acciones-recurso">
+                                <a
+                                    href="assets/img/infografia-ia.png"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secundario"
+                                >
+                                    Ampliar imagen ↗
+                                </a>
+
+                                <a
+                                    href="assets/img/infografia-ia.png"
+                                    download="BeyondSentIA-Infografia-IA.png"
+                                    class="btn btn-primario"
+                                >
+                                    Descargar infografía ↓
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="etiqueta">
+                                RECURSO 02 · AUDIOVISUAL
+                            </span>
+
+                            <h3>Video educativo</h3>
+
+                            <p>
+                                Descubre qué es la inteligencia artificial, cómo
+                                funciona, sus aplicaciones cotidianas y los
+                                riesgos asociados con su utilización.
+                            </p>
+
+                            <div class="video-contenedor">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/FvYPPWH1l1E"
+                                    title="¿Qué es la Inteligencia Artificial y cómo funciona?"
+                                    loading="lazy"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="
+                                        accelerometer;
+                                        autoplay;
+                                        clipboard-write;
+                                        encrypted-media;
+                                        gyroscope;
+                                        picture-in-picture;
+                                        web-share;
+                                    "
+                                    allowfullscreen
+                                >
+                                </iframe>
+                            </div>
+
+                            <div class="credito-recurso">
+                                <p>
+                                    <strong>Fuente:</strong>
+                                    Grupo de Investigación e Innovación GIICyT.
+                                </p>
+
+                                <p>Universidad Autónoma de Coahuila, México.</p>
+
+                                <p>Publicado el 24 de junio de 2024.</p>
+                            </div>
+
+                            <aside class="pregunta-recurso">
+                                <h4>Después de observar el video:</h4>
+
+                                <p>
+                                    Identifica dos aplicaciones de la
+                                    inteligencia artificial en tu vida cotidiana
+                                    y explica un riesgo asociado con su
+                                    utilización.
+                                </p>
+                            </aside>
+
+                            <div class="acciones-recurso">
+                                <a
+                                    href="https://www.youtube.com/watch?v=FvYPPWH1l1E"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-secundario"
+                                >
+                                    Ver en YouTube ↗
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <h3>Audio educativo</h3>
+
+                            <p>
+                                Escucha una explicación sobre el uso responsable
+                                de la inteligencia artificial.
+                            </p>
+
+                            <audio
+                                controls
+                                preload="none"
+                                class="podcast-reproductor"
+                            >
+                                <source
+                                    src="assets/audio/podcast-pensar.mp3"
+                                    type="audio/mpeg"
+                                />
+                                Tu navegador no admite la reproducción de audio.
+                            </audio>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         10. ACTIVIDAD FORMATIVA
+    ======================================= -->
+
+            <section class="seccion" id="actividad">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta">08 · APLICA</span>
+
+                        <h2>Desafía tu pensamiento</h2>
+
+                        <p>
+                            Aplica los conocimientos adquiridos mediante una
+                            situación cotidiana.
+                        </p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <h3>Situación de aprendizaje</h3>
+
+                        <p>
+                            Un estudiante utiliza una herramienta de
+                            inteligencia artificial para realizar una
+                            investigación escolar. Copia toda la respuesta sin
+                            verificar la información y presenta el trabajo como
+                            si fuera completamente suyo.
+                        </p>
+
+                        <h3>Reflexiona:</h3>
+
+                        <ol class="lista-aprendizaje">
+                            <li>
+                                ¿Consideras que el estudiante utilizó
+                                correctamente la inteligencia artificial?
+                            </li>
+
+                            <li>
+                                ¿Qué riesgos existen al copiar información sin
+                                verificarla?
+                            </li>
+
+                            <li>
+                                ¿Cómo podría utilizar la IA de manera ética y
+                                responsable?
+                            </li>
+                        </ol>
+
+                        <p>
+                            Escribe tus respuestas y compártelas con tus
+                            compañeros o docente.
+                        </p>
+
+                        <!-- ======================================
+     CUESTIONARIO INTERACTIVO - PENSAR
+======================================= -->
+
+                        <div
+                            id="actividadPensar"
+                            class="quiz"
+                            data-modulo="pensar"
+                        >
+                            <!-- ENCABEZADO DEL CUESTIONARIO -->
+
+                            <div class="quiz-encabezado">
+                                <div class="quiz-icono" aria-hidden="true">
+                                    IA
+                                </div>
+
+                                <div>
+                                    <span class="etiqueta">
+                                        EVALUACIÓN FORMATIVA
+                                    </span>
+
+                                    <h3>Desafía tu pensamiento</h3>
+
+                                    <p>
+                                        Comprueba lo que has aprendido sobre
+                                        inteligencia artificial.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- PANTALLA DE BIENVENIDA -->
+
+                            <div id="quizInicio" class="quiz-pantalla">
+                                <h3>¿Estás preparado?</h3>
+
+                                <p>
+                                    Responde cinco preguntas relacionadas con
+                                    los contenidos del módulo Pensar.
+                                </p>
+
+                                <div class="quiz-datos">
+                                    <div>
+                                        <strong>5</strong>
+
+                                        <span>Preguntas</span>
+                                    </div>
+
+                                    <div>
+                                        <strong>100</strong>
+
+                                        <span>Puntos máximos</span>
+                                    </div>
+
+                                    <div>
+                                        <strong>80</strong>
+
+                                        <span>Puntos para superar</span>
+                                    </div>
+                                </div>
+
+                                <p class="quiz-nota">
+                                    Puedes repetir esta actividad todas las
+                                    veces que necesites.
+                                </p>
+
+                                <button
+                                    id="btnIniciarQuiz"
+                                    class="btn btn-primario"
+                                    type="button"
+                                >
+                                    Iniciar cuestionario →
+                                </button>
+                            </div>
+
+                            <!-- PANTALLA DE PREGUNTAS -->
+
+                            <div
+                                id="quizPreguntas"
+                                class="quiz-pantalla"
+                                hidden
+                            >
+                                <!-- INFORMACIÓN DEL PROGRESO -->
+
+                                <div class="quiz-progreso-info">
+                                    <span id="quizContador">
+                                        Pregunta 1 de 5
+                                    </span>
+
+                                    <span id="quizPuntuacion"> 0 puntos </span>
+                                </div>
+
+                                <!-- BARRA DE PROGRESO -->
+
+                                <div
+                                    id="quizBarraContenedor"
+                                    class="quiz-barra"
+                                    role="progressbar"
+                                    aria-label="Progreso del cuestionario"
+                                    aria-valuemin="0"
+                                    aria-valuemax="5"
+                                    aria-valuenow="0"
+                                >
+                                    <div id="quizBarraProgreso"></div>
+                                </div>
+
+                                <!-- PREGUNTA ACTUAL -->
+
+                                <h3 id="quizPregunta" tabindex="-1">
+                                    Aquí aparecerá la pregunta.
+                                </h3>
+
+                                <!-- OPCIONES DE RESPUESTA -->
+
+                                <fieldset
+                                    id="quizOpcionesGrupo"
+                                    class="quiz-opciones-grupo"
+                                >
+                                    <legend>Selecciona una respuesta</legend>
+
+                                    <div
+                                        id="quizOpciones"
+                                        class="quiz-opciones"
+                                    >
+                                        <!-- Opciones generadas mediante JavaScript -->
+                                    </div>
+                                </fieldset>
+
+                                <!-- RETROALIMENTACIÓN -->
+
+                                <div
+                                    id="quizRetroalimentacion"
+                                    class="quiz-retroalimentacion"
+                                    role="status"
+                                    aria-live="polite"
+                                    hidden
+                                >
+                                    <h4 id="quizMensaje"></h4>
+
+                                    <p id="quizExplicacion"></p>
+                                </div>
+
+                                <!-- BOTONES DEL CUESTIONARIO -->
+
+                                <div class="quiz-acciones">
+                                    <button
+                                        id="btnComprobarQuiz"
+                                        class="btn btn-primario"
+                                        type="button"
+                                        disabled
+                                    >
+                                        Comprobar respuesta
+                                    </button>
+
+                                    <button
+                                        id="btnSiguienteQuiz"
+                                        class="btn btn-primario"
+                                        type="button"
+                                        hidden
+                                    >
+                                        Siguiente pregunta →
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- PANTALLA DE RESULTADOS -->
+
+                            <div
+                                id="quizResultados"
+                                class="quiz-pantalla quiz-resultados"
+                                hidden
+                            >
+                                <span class="etiqueta">
+                                    RESULTADOS DE APRENDIZAJE
+                                </span>
+
+                                <h3 id="quizTituloResultado" tabindex="-1">
+                                    ¡Actividad finalizada!
+                                </h3>
+
+                                <!-- PUNTUACIÓN FINAL -->
+
+                                <div
+                                    id="quizCirculoResultado"
+                                    class="quiz-circulo-resultado"
+                                >
+                                    <div class="quiz-circulo-interior">
+                                        <strong id="quizNotaFinal"> 0 </strong>
+
+                                        <span>DE 100 PUNTOS</span>
+                                    </div>
+                                </div>
+
+                                <p id="quizMensajeFinal"></p>
+
+                                <!-- ESTADÍSTICAS -->
+
+                                <div class="quiz-estadisticas">
+                                    <div class="quiz-correctas">
+                                        <strong id="quizTotalCorrectas">
+                                            0
+                                        </strong>
+
+                                        <span>Correctas</span>
+                                    </div>
+
+                                    <div class="quiz-incorrectas">
+                                        <strong id="quizTotalIncorrectas">
+                                            0
+                                        </strong>
+
+                                        <span>Incorrectas</span>
+                                    </div>
+                                </div>
+
+                                <!-- REGISTRO DEL PROGRESO -->
+
+                                <div class="quiz-progreso-final" role="status">
+                                    <p id="quizEstadoProgreso"></p>
+
+                                    <p id="quizMejorPuntuacion"></p>
+                                </div>
+
+                                <!-- ACCIONES FINALES -->
+
+                                <div class="quiz-acciones-finales">
+                                    <button
+                                        id="btnRepetirQuiz"
+                                        class="btn btn-secundario"
+                                        type="button"
+                                    >
+                                        Repetir actividad
+                                    </button>
+
+                                    <a
+                                        href="sentir.html"
+                                        class="btn btn-primario"
+                                    >
+                                        Siguiente módulo →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FIN DEL CUESTIONARIO INTERACTIVO -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         11. REFLEXIÓN FINAL
+    ======================================= -->
+
+            <section class="seccion">
+                <div class="contenedor">
+                    <div class="laboratorio-banner">
+                        <span class="etiqueta"> MÁS ALLÁ DEL ALGORITMO </span>
+
+                        <h2>
+                            La tecnología puede procesar información, pero
+                            ¿puede sentir como nosotros?
+                        </h2>
+
+                        <p>
+                            Continúa tu recorrido educativo y descubre por qué
+                            las emociones y la empatía son fundamentales en
+                            nuestra vida.
+                        </p>
+
+                        <a href="sentir.html" class="btn btn-primario">
+                            Siguiente módulo: Sentir →
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         12. NAVEGACIÓN ENTRE MÓDULOS
+    ======================================= -->
+
+            <div class="contenedor navegacion-modulos">
+                <a href="index.html#modulos" class="btn btn-secundario">
+                    ← Volver a los módulos
+                </a>
+
+                <a href="sentir.html" class="btn btn-primario"> Sentir → </a>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="contenedor footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        Beyond<span class="sent">Sent</span
+                        ><span class="ia">IA</span>
+                    </a>
+
+                    <p>Más allá del algoritmo.</p>
+
+                    <p>
+                        Pensar &middot; Sentir &middot; Crear &middot; Conectar
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+
+                    <a href="pensar.html">Inteligencia artificial</a>
+
+                    <a href="sentir.html">Inteligencia emocional</a>
+
+                    <a href="crear.html">Creatividad y diseño</a>
+
+                    <a href="conectar.html">IA vs. IE</a>
+                </div>
+
+                <div>
+                    <h3>Proyecto académico</h3>
+
+                    <p>Universidad del Istmo</p>
+
+                    <p>David &middot; Ismael &middot; Melissa</p>
+
+                    <a href="nosotros.html">Conoce al equipo</a>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <p>
+                    &copy; 2026 BeyondSentIA | Proyecto educativo universitario.
+                </p>
+            </div>
+        </footer>
+
+        <button
+            id="btnArriba"
+            class="btn-arriba"
+            aria-label="Volver arriba"
+            type="button"
+            hidden
+        >
+            &uarr;
+        </button>
+    </body>
+</html>

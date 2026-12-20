@@ -1,0 +1,2053 @@
+/* ==========================================
+   BEYONDSENTIA
+   Más allá del algoritmo
+   Archivo: modulos.css
+   Estilos de los módulos educativos
+========================================== */
+
+/* ==========================================
+   01. CONFIGURACIÓN GENERAL
+========================================== */
+
+.pagina-modulo {
+    --acento: var(--cian);
+}
+
+.pagina-modulo.modulo-pensar {
+    --acento: var(--cian);
+}
+
+.pagina-modulo.modulo-sentir {
+    --acento: var(--coral);
+}
+
+.pagina-modulo.modulo-crear {
+    --acento: var(--violeta);
+}
+
+.pagina-modulo.modulo-conectar {
+    --acento: var(--verde);
+}
+
+.pagina-modulo .etiqueta {
+    color: var(--acento);
+}
+
+.pagina-modulo .seccion:nth-of-type(even) {
+    background: var(--superficie);
+}
+
+.pagina-modulo .seccion {
+    scroll-margin-top: 15px;
+}
+
+/* ==========================================
+   02. PORTADA DEL MÓDULO
+========================================== */
+
+.modulo-hero {
+    position: relative;
+    padding: 85px 0;
+    overflow: hidden;
+
+    background: radial-gradient(
+        ellipse at 85% 40%,
+        color-mix(in srgb, var(--acento) 13%, transparent),
+        transparent 50%
+    );
+}
+
+.modulo-hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.ruta-modulo {
+    display: inline-block;
+    color: var(--texto-secundario);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.ruta-modulo:hover {
+    color: var(--acento);
+}
+
+.modulo-hero h1 {
+    margin: 10px 0;
+
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.05;
+    letter-spacing: -4px;
+}
+
+.modulo-hero h1 span {
+    color: var(--acento);
+}
+
+.modulo-hero h2 {
+    color: var(--acento);
+    font-size: clamp(23px, 4vw, 38px);
+    line-height: 1.3;
+    margin: 15px 0;
+}
+
+.modulo-hero-contenido > p:not(.etiqueta) {
+    color: var(--texto-secundario);
+    font-size: 18px;
+    max-width: 650px;
+}
+
+.modulo-informacion {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.modulo-informacion span {
+    padding: 8px 14px;
+
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+
+    background: var(--superficie);
+    color: var(--texto-secundario);
+
+    font-size: 12px;
+}
+
+/* ==========================================
+   03. VISUAL PRINCIPAL
+========================================== */
+
+.modulo-visual {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 380px;
+    isolation: isolate;
+}
+
+.modulo-visual::before,
+.modulo-visual::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    z-index: -1;
+}
+
+.modulo-visual::before {
+    width: 90%;
+    max-width: 380px;
+
+    border: 1px solid var(--acento);
+    opacity: 0.25;
+}
+
+.modulo-visual::after {
+    width: 73%;
+    max-width: 310px;
+
+    border: 1px dashed var(--acento);
+    opacity: 0.5;
+
+    animation: girar 35s linear infinite;
+}
+
+.modulo-circulo {
+    width: min(52%, 220px);
+    aspect-ratio: 1;
+
+    display: grid;
+    place-items: center;
+
+    border: 2px solid var(--acento);
+    border-radius: 50%;
+
+    background: var(--superficie);
+
+    box-shadow: 0 0 65px color-mix(in srgb, var(--acento) 20%, transparent);
+
+    animation: flotar 5s ease-in-out infinite;
+}
+
+.modulo-circulo span {
+    color: var(--acento);
+    font-size: clamp(45px, 6vw, 85px);
+    font-weight: 800;
+}
+
+/* ==========================================
+   04. BOTONES DE CADA MÓDULO
+========================================== */
+
+.pagina-modulo .btn-primario {
+    background: var(--acento);
+    border-color: var(--acento);
+    color: #080f20;
+}
+
+.pagina-modulo .btn-primario:hover {
+    background: var(--acento);
+    filter: brightness(1.08);
+
+    box-shadow: 0 8px 25px color-mix(in srgb, var(--acento) 25%, transparent);
+}
+
+/* ==========================================
+   05. ÍNDICE DE CONTENIDOS
+========================================== */
+
+.indice-modulo {
+    background: var(--superficie);
+    border-top: 1px solid var(--borde);
+    border-bottom: 1px solid var(--borde);
+}
+
+.indice-modulo .contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-block: 16px;
+}
+
+.indice-modulo a {
+    padding: 9px 15px;
+
+    color: var(--texto-secundario);
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 8px;
+
+    transition: var(--transicion);
+}
+
+.indice-modulo a:hover {
+    background: var(--superficie-secundaria);
+    color: var(--acento);
+}
+
+/* ==========================================
+   06. BLOQUES DE CONTENIDO
+========================================== */
+
+.bloque-contenido {
+    max-width: 1000px;
+    margin-inline: auto;
+
+    padding: 35px;
+
+    background: var(--fondo);
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+}
+
+.bloque-contenido p {
+    color: var(--texto-secundario);
+    font-size: 16px;
+    line-height: 1.85;
+}
+
+.bloque-contenido h3 {
+    margin: 0 0 15px;
+    color: var(--texto);
+    font-size: 23px;
+}
+
+.bloque-contenido p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==========================================
+   07. LISTAS DE APRENDIZAJE
+========================================== */
+
+.lista-aprendizaje {
+    padding-left: 25px;
+    margin: 10px 0;
+}
+
+.lista-aprendizaje li {
+    padding: 12px 5px;
+    color: var(--texto-secundario);
+    line-height: 1.7;
+}
+
+.lista-aprendizaje li::marker {
+    color: var(--acento);
+    font-weight: bold;
+}
+
+/* ==========================================
+   08. DATOS DESTACADOS
+========================================== */
+
+.dato-destacado {
+    padding: 24px;
+    margin-top: 30px;
+
+    background: var(--superficie-secundaria);
+
+    border: 1px solid var(--borde);
+    border-left: 4px solid var(--acento);
+    border-radius: 12px;
+}
+
+.dato-destacado h3 {
+    margin: 0 0 10px;
+    color: var(--acento);
+    font-size: 19px;
+}
+
+.dato-destacado p {
+    margin: 0;
+    color: var(--texto-secundario);
+    line-height: 1.8;
+}
+
+/* ==========================================
+   09. DISTRIBUCIÓN DE TARJETAS
+========================================== */
+
+.proceso-grid,
+.aplicaciones-grid,
+.recursos-grid,
+.comparacion-grid {
+    display: grid;
+    gap: 24px;
+}
+
+.proceso-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.aplicaciones-grid,
+.recursos-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.comparacion-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.tarjeta-contenido {
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    border: 1px solid var(--borde);
+    border-radius: var(--radio);
+
+    background: var(--fondo);
+
+    transition: var(--transicion);
+}
+
+.tarjeta-contenido:hover {
+    transform: translateY(-5px);
+    border-color: var(--acento);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+.tarjeta-contenido h3 {
+    font-size: 21px;
+    margin: 12px 0;
+}
+
+.tarjeta-contenido p {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+/* ==========================================
+   10. PROCESOS E ICONOS
+========================================== */
+
+.paso-numero,
+.icono-aplicacion {
+    display: grid;
+    place-items: center;
+
+    width: 60px;
+    height: 60px;
+
+    border: 1px solid var(--borde);
+    border-radius: 15px;
+
+    background: var(--superficie-secundaria);
+
+    color: var(--acento);
+    font-size: 24px;
+    font-weight: 800;
+}
+
+/* ==========================================
+   11. BENEFICIOS Y RIESGOS
+========================================== */
+
+.comparacion-grid .bloque-contenido {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+}
+
+.beneficios {
+    border-top: 4px solid var(--verde);
+}
+
+.riesgos {
+    border-top: 4px solid var(--coral);
+}
+
+.beneficios h3 {
+    color: var(--verde);
+}
+
+.riesgos h3 {
+    color: var(--coral);
+}
+
+.comparacion-grid ul {
+    padding-left: 22px;
+}
+
+.comparacion-grid li {
+    padding: 8px 0;
+    color: var(--texto-secundario);
+}
+
+.beneficios li::marker {
+    color: var(--verde);
+}
+
+.riesgos li::marker {
+    color: var(--coral);
+}
+
+/* ==========================================
+   12. RECURSOS MULTIMEDIA
+========================================== */
+
+.estado-recurso {
+    display: inline-block;
+
+    margin-top: auto;
+    padding: 8px 14px;
+
+    border: 1px solid var(--borde);
+    border-radius: 30px;
+
+    color: var(--texto-secundario);
+    background: var(--superficie-secundaria);
+
+    font-size: 11px;
+}
+
+.recurso-imagen {
+    width: 100%;
+    height: auto;
+
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.video-contenedor {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    overflow: hidden;
+
+    border-radius: 12px;
+    background: #000000;
+}
+
+.video-contenedor iframe,
+.video-contenedor video {
+    width: 100%;
+    height: 100%;
+    border: none;
+    display: block;
+}
+
+.tarjeta-contenido audio {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* ==========================================
+   13. ACTIVIDADES EDUCATIVAS
+========================================== */
+
+#actividad .bloque-contenido {
+    border-top: 4px solid var(--acento);
+}
+
+#actividad .bloque-contenido h3:not(:first-child) {
+    margin-top: 30px;
+}
+
+#actividadPensar:not(:empty) {
+    margin-top: 30px;
+}
+
+/* ==========================================
+   14. REFLEXIÓN FINAL
+========================================== */
+
+.pagina-modulo .laboratorio-banner {
+    border-color: color-mix(in srgb, var(--acento) 40%, var(--borde));
+
+    background: radial-gradient(
+        ellipse at 50% 0%,
+        color-mix(in srgb, var(--acento) 12%, transparent),
+        var(--superficie)
+    );
+}
+
+/* ==========================================
+   15. NAVEGACIÓN ENTRE MÓDULOS
+========================================== */
+
+.navegacion-modulos {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 15px;
+
+    padding-block: 25px 50px;
+}
+
+/* ==========================================
+   16. MODO CLARO
+========================================== */
+
+html[data-theme="light"] .pagina-modulo .btn-primario {
+    color: #ffffff;
+}
+
+html[data-theme="light"] .bloque-contenido,
+html[data-theme="light"] .tarjeta-contenido {
+    background: #ffffff;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.04);
+}
+
+html[data-theme="light"] .modulo-circulo {
+    background: #ffffff;
+}
+
+html[data-theme="light"] .tarjeta-contenido:hover {
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+}
+
+/* ==========================================
+   17. RESPONSIVE - TABLETAS
+========================================== */
+
+@media (max-width: 900px) {
+    .modulo-hero {
+        padding: 55px 0;
+    }
+
+    .modulo-hero-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .modulo-hero-contenido > p {
+        margin-inline: auto;
+    }
+
+    .modulo-informacion {
+        justify-content: center;
+    }
+
+    .modulo-visual {
+        width: min(100%, 420px);
+        min-height: 360px;
+        margin-inline: auto;
+    }
+
+    .proceso-grid,
+    .aplicaciones-grid,
+    .recursos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .indice-modulo .contenedor {
+        gap: 5px;
+    }
+
+    .bloque-contenido {
+        padding: 28px;
+    }
+}
+
+/* ==========================================
+   18. RESPONSIVE - CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+    .modulo-hero {
+        padding: 40px 0;
+    }
+
+    .modulo-hero h1 {
+        font-size: 58px;
+        letter-spacing: -2px;
+    }
+
+    .modulo-hero h2 {
+        font-size: 25px;
+    }
+
+    .modulo-hero-contenido > p:not(.etiqueta) {
+        font-size: 16px;
+    }
+
+    .modulo-hero-contenido .btn {
+        width: 100%;
+    }
+
+    .modulo-visual {
+        min-height: 300px;
+    }
+
+    .modulo-informacion {
+        gap: 8px;
+    }
+
+    .modulo-informacion span {
+        font-size: 11px;
+    }
+
+    .indice-modulo .contenedor {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+    }
+
+    .indice-modulo a {
+        flex-shrink: 0;
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .proceso-grid,
+    .aplicaciones-grid,
+    .recursos-grid,
+    .comparacion-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .bloque-contenido,
+    .tarjeta-contenido {
+        padding: 22px;
+    }
+
+    .bloque-contenido p {
+        font-size: 15px;
+    }
+
+    .dato-destacado {
+        padding: 18px;
+    }
+
+    .navegacion-modulos {
+        flex-direction: column;
+    }
+
+    .navegacion-modulos .btn {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   19. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .modulo-visual::after,
+    .modulo-circulo {
+        animation: none;
+    }
+
+    .tarjeta-contenido {
+        transition: none;
+    }
+}
+
+/* ==========================================
+   20. INFOGRAFÍAS Y RECURSOS DESCARGABLES
+========================================== */
+
+.figura-recurso {
+    width: 100%;
+    margin: 15px 0 20px;
+}
+
+.figura-recurso a {
+    display: block;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.figura-recurso .recurso-imagen {
+    width: 100%;
+    height: auto;
+    margin: 0;
+    border: 1px solid var(--borde);
+    transition: transform var(--transicion);
+}
+
+.figura-recurso a:hover .recurso-imagen {
+    transform: scale(1.025);
+}
+
+.figura-recurso figcaption {
+    color: var(--texto-secundario);
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+.acciones-recurso {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    margin-top: auto;
+}
+
+.acciones-recurso .btn {
+    width: 100%;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* ==========================================
+   FIN DE ESTILOS MULTIMEDIA COMPLEMENTARIOS
+========================================== */
+
+/* ==========================================
+   21. VIDEOS Y CRÉDITOS MULTIMEDIA
+========================================== */
+
+.video-contenedor {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    position: relative;
+    overflow: hidden;
+
+    border-radius: 12px;
+    border: 1px solid var(--borde);
+    background: #000000;
+
+    margin: 15px 0;
+}
+
+.video-contenedor iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* CRÉDITOS DEL RECURSO */
+
+.credito-recurso {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0 20px;
+
+    background: var(--superficie-secundaria);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.credito-recurso p {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 5px 0;
+}
+
+.credito-recurso strong {
+    color: var(--acento);
+}
+
+/* REFLEXIÓN SOBRE EL RECURSO */
+
+.pregunta-recurso {
+    width: 100%;
+    padding: 16px;
+    margin-bottom: 20px;
+
+    background: var(--superficie-secundaria);
+    border-left: 3px solid var(--acento);
+    border-radius: 10px;
+}
+
+.pregunta-recurso h4 {
+    color: var(--acento);
+    font-size: 14px;
+    margin: 0 0 10px;
+}
+
+.pregunta-recurso p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* AJUSTE DE TARJETAS MULTIMEDIA */
+
+.recursos-grid > .tarjeta-contenido {
+    min-width: 0;
+}
+
+.recursos-grid .video-contenedor {
+    flex-shrink: 0;
+}
+
+/* ==========================================
+   FIN DE ESTILOS DE VIDEO
+========================================== */
+
+/* ==========================================
+   22. IDENTIDAD VISUAL DEL MÓDULO SENTIR
+========================================== */
+
+/* ICONO PRINCIPAL */
+
+.modulo-sentir .icono-emocional {
+    width: 65%;
+    height: auto;
+
+    display: block;
+
+    color: var(--acento);
+
+    overflow: visible;
+
+    filter: drop-shadow(
+        0 0 15px color-mix(in srgb, var(--acento) 25%, transparent)
+    );
+}
+
+/* ANIMACIÓN SUAVE DEL CORAZÓN */
+
+.modulo-sentir .icono-emocional {
+    animation: latidoEmocional 3s ease-in-out infinite;
+}
+
+@keyframes latidoEmocional {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    15% {
+        transform: scale(1.08);
+    }
+
+    30% {
+        transform: scale(1);
+    }
+
+    45% {
+        transform: scale(1.05);
+    }
+
+    60% {
+        transform: scale(1);
+    }
+}
+
+/* TARJETAS DE LAS DIMENSIONES */
+
+.modulo-sentir #dimensiones .icono-aplicacion {
+    width: 65px;
+    height: 65px;
+
+    font-size: 30px;
+
+    background: color-mix(in srgb, var(--acento) 10%, var(--superficie));
+
+    border-color: color-mix(in srgb, var(--acento) 30%, var(--borde));
+}
+
+/* ENLACES DE APRENDIZAJE */
+
+.modulo-sentir #dimensiones .enlace-modulo {
+    color: var(--acento);
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-top: auto;
+    padding-top: 15px;
+}
+
+.modulo-sentir #dimensiones .enlace-modulo:hover {
+    text-decoration: underline;
+}
+
+/* SEPARACIÓN DE LOS BLOQUES EDUCATIVOS */
+
+.modulo-sentir #autorregulacion .proceso-grid,
+.modulo-sentir #entornos-digitales .comparacion-grid {
+    margin-top: 30px;
+}
+
+/* REFLEXIÓN FINAL */
+
+.modulo-sentir .laboratorio-banner {
+    background: radial-gradient(
+        ellipse at 50% 0%,
+        color-mix(in srgb, var(--acento) 15%, transparent),
+        var(--superficie)
+    );
+
+    border-color: color-mix(in srgb, var(--acento) 35%, var(--borde));
+}
+
+/* ==========================================
+   23. RESPONSIVE DEL MÓDULO SENTIR
+========================================== */
+
+@media (max-width: 600px) {
+    .modulo-sentir .icono-emocional {
+        width: 60%;
+    }
+
+    .modulo-sentir #dimensiones .icono-aplicacion {
+        width: 55px;
+        height: 55px;
+        font-size: 26px;
+    }
+}
+
+/* ==========================================
+   24. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .modulo-sentir .icono-emocional {
+        animation: none;
+    }
+}
+
+/* ==========================================
+   FIN DE ESTILOS DEL MÓDULO SENTIR
+========================================== */
+
+/* ==========================================
+   25. IDENTIDAD VISUAL DEL MÓDULO CREAR
+========================================== */
+
+/* ICONO PRINCIPAL */
+
+.modulo-crear .icono-creativo {
+    display: block;
+
+    width: 70%;
+    height: auto;
+
+    color: var(--acento);
+
+    overflow: visible;
+
+    filter: drop-shadow(
+        0 0 18px color-mix(in srgb, var(--acento) 25%, transparent)
+    );
+
+    animation: flotarCreatividad 5s ease-in-out infinite;
+}
+
+/* ANIMACIÓN DE LA PALETA */
+
+@keyframes flotarCreatividad {
+    0%,
+    100% {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    50% {
+        transform: translateY(-7px) rotate(3deg);
+    }
+}
+
+/* ANIMACIÓN DE LOS DESTELLOS */
+
+.modulo-crear .destellos-creativos {
+    animation: brilloCreativo 3s ease-in-out infinite;
+}
+
+@keyframes brilloCreativo {
+    0%,
+    100% {
+        opacity: 0.4;
+    }
+
+    50% {
+        opacity: 1;
+    }
+}
+
+/* ==========================================
+   26. ICONOS EDUCATIVOS
+========================================== */
+
+.modulo-crear #fundamentos .icono-aplicacion,
+.modulo-crear #herramientas .icono-aplicacion {
+    width: 65px;
+    height: 65px;
+
+    font-size: 30px;
+
+    background: color-mix(in srgb, var(--acento) 10%, var(--superficie));
+
+    border-color: color-mix(in srgb, var(--acento) 30%, var(--borde));
+}
+
+/* SEPARACIÓN DE LOS CONTENIDOS */
+
+.modulo-crear .aplicaciones-grid + .dato-destacado,
+.modulo-crear .proceso-grid + .dato-destacado,
+.modulo-crear .comparacion-grid + .dato-destacado {
+    margin-top: 30px;
+}
+
+/* ==========================================
+   27. COMPARACIÓN CREATIVIDAD E IA
+========================================== */
+
+.modulo-crear #comparacion .comparacion-grid > article:first-child {
+    border-top: 3px solid var(--coral);
+}
+
+.modulo-crear #comparacion .comparacion-grid > article:last-child {
+    border-top: 3px solid var(--cian);
+}
+
+.modulo-crear #comparacion .comparacion-grid > article:first-child h3 {
+    color: var(--coral);
+}
+
+.modulo-crear #comparacion .comparacion-grid > article:last-child h3 {
+    color: var(--cian);
+}
+
+/* ==========================================
+   28. IDENTIDAD CROMÁTICA BEYONDSENTIA
+========================================== */
+
+.modulo-crear #diseno-emociones .aplicaciones-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    margin-top: 30px;
+}
+
+.modulo-crear .identidad-pensar {
+    --identidad: var(--cian);
+}
+
+.modulo-crear .identidad-sentir {
+    --identidad: var(--coral);
+}
+
+.modulo-crear .identidad-crear {
+    --identidad: var(--violeta);
+}
+
+.modulo-crear .identidad-conectar {
+    --identidad: var(--verde);
+}
+
+/* DISEÑO DE LAS TARJETAS */
+
+.modulo-crear #diseno-emociones .tarjeta-contenido {
+    border-top: 4px solid var(--identidad);
+
+    background: linear-gradient(
+        145deg,
+        color-mix(in srgb, var(--identidad) 7%, var(--superficie)),
+        var(--superficie)
+    );
+}
+
+.modulo-crear #diseno-emociones .tarjeta-contenido h3 {
+    color: var(--identidad);
+}
+
+.modulo-crear #diseno-emociones .icono-aplicacion {
+    color: var(--identidad);
+
+    background: color-mix(in srgb, var(--identidad) 12%, var(--superficie));
+
+    border-color: color-mix(in srgb, var(--identidad) 35%, var(--borde));
+}
+
+.modulo-crear #diseno-emociones .tarjeta-contenido:hover {
+    border-color: var(--identidad);
+}
+
+/* ==========================================
+   29. REFLEXIÓN FINAL
+========================================== */
+
+.modulo-crear .laboratorio-banner {
+    background: radial-gradient(
+        ellipse at 50% 0%,
+
+        color-mix(in srgb, var(--acento) 15%, transparent),
+        var(--superficie)
+    );
+
+    border-color: color-mix(in srgb, var(--acento) 35%, var(--borde));
+}
+
+/* ==========================================
+   30. RESPONSIVE DEL MÓDULO CREAR
+========================================== */
+
+@media (max-width: 600px) {
+    .modulo-crear .icono-creativo {
+        width: 65%;
+    }
+
+    .modulo-crear #fundamentos .icono-aplicacion,
+    .modulo-crear #herramientas .icono-aplicacion {
+        width: 55px;
+        height: 55px;
+
+        font-size: 26px;
+    }
+
+    .modulo-crear #diseno-emociones .aplicaciones-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================
+   31. ACCESIBILIDAD
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .modulo-crear .icono-creativo,
+    .modulo-crear .destellos-creativos {
+        animation: none;
+    }
+}
+
+/* ==========================================
+   FIN DE ESTILOS DEL MÓDULO CREAR
+========================================== */
+
+/* =========================================
+   MÓDULO 04: CONECTAR
+   BeyondSentIA
+   Identidad visual: Verde esmeralda
+========================================= */
+
+.modulo-conectar {
+    --conectar-primario: #10b981;
+    --conectar-secundario: #34d399;
+    --conectar-oscuro: #064e3b;
+    --conectar-fondo: #0f172a;
+
+    --conectar-borde: rgba(16, 185, 129, 0.25);
+    --conectar-superficie: rgba(16, 185, 129, 0.04);
+
+    line-height: 1.7;
+}
+
+/* =========================================
+   PRESENTACIÓN PRINCIPAL
+========================================= */
+
+.modulo-conectar .conectar-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 90px 0;
+
+    background:
+        radial-gradient(
+            ellipse at top right,
+            rgba(16, 185, 129, 0.23),
+            transparent 55%
+        ),
+        linear-gradient(135deg, #0f172a 0%, #102b2c 60%, #064e3b 100%);
+
+    color: #f8fafc;
+
+    border-bottom: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.modulo-conectar .conectar-hero h1 {
+    max-width: 850px;
+    margin: 20px 0;
+    color: #ffffff;
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+.modulo-conectar .conectar-hero p {
+    max-width: 780px;
+    margin-bottom: 25px;
+    color: #cbd5e1;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.modulo-conectar .modulo-etiqueta {
+    display: inline-block;
+    padding: 8px 16px;
+
+    color: #6ee7b7;
+    background: rgba(16, 185, 129, 0.12);
+
+    border: 1px solid rgba(52, 211, 153, 0.35);
+
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.modulo-conectar .modulo-metadatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0 32px;
+}
+
+.modulo-conectar .modulo-metadatos span {
+    padding: 8px 14px;
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+
+.modulo-conectar .btn-primario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 24px;
+
+    background: #10b981;
+    color: #052e24;
+
+    border: 1px solid #10b981;
+    border-radius: 10px;
+
+    font-weight: 700;
+    text-decoration: none;
+    text-align: center;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.modulo-conectar .btn-primario:hover {
+    background: #34d399;
+    color: #052e24;
+    transform: translateY(-2px);
+}
+
+.modulo-conectar .btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 24px;
+
+    border: 1px solid var(--conectar-primario);
+
+    border-radius: 10px;
+    color: inherit;
+    background: transparent;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* =========================================
+   ÍNDICE DE NAVEGACIÓN
+========================================= */
+
+.modulo-conectar .indice-modulo {
+    padding: 25px 0;
+    background: var(--conectar-superficie);
+    border-bottom: 1px solid var(--conectar-borde);
+}
+
+.modulo-conectar .indice-modulo h2 {
+    margin-bottom: 18px;
+    font-size: 1.25rem;
+}
+
+.modulo-conectar .indice-modulo ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.modulo-conectar .indice-modulo a {
+    display: inline-block;
+    padding: 8px 15px;
+
+    color: inherit;
+    background: var(--conectar-superficie);
+
+    border: 1px solid var(--conectar-borde);
+
+    border-radius: 8px;
+    font-size: 0.9rem;
+    text-decoration: none;
+
+    transition: background 0.25s ease;
+}
+
+.modulo-conectar .indice-modulo a:hover {
+    background: rgba(16, 185, 129, 0.18);
+    border-color: var(--conectar-primario);
+}
+
+/* =========================================
+   SECCIONES EDUCATIVAS
+========================================= */
+
+.modulo-conectar .seccion-modulo {
+    padding: 45px 0;
+    scroll-margin-top: 110px;
+}
+
+.modulo-conectar .seccion-modulo h2 {
+    position: relative;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.4;
+}
+
+.modulo-conectar .seccion-modulo h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    margin-top: 12px;
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.modulo-conectar .seccion-modulo p {
+    margin-bottom: 18px;
+    line-height: 1.8;
+}
+
+.modulo-conectar #objetivos-conectar ul {
+    padding-left: 25px;
+}
+
+.modulo-conectar #objetivos-conectar li {
+    margin-bottom: 10px;
+    padding-left: 5px;
+}
+
+.modulo-conectar li::marker {
+    color: var(--conectar-primario);
+}
+
+/* =========================================
+   DISTRIBUCIÓN DE TARJETAS
+========================================= */
+
+.modulo-conectar .conectar-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+    margin-top: 28px;
+
+    align-items: stretch;
+}
+
+.modulo-conectar #etica-digital .conectar-grid,
+.modulo-conectar #recursos-conectar .conectar-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* =========================================
+   TARJETAS EDUCATIVAS
+========================================= */
+
+.modulo-conectar .conectar-tarjeta {
+    min-width: 0;
+    height: 100%;
+    box-sizing: border-box;
+
+    padding: 28px;
+
+    background: var(--conectar-superficie);
+    border: 1px solid var(--conectar-borde);
+
+    border-radius: 18px;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.modulo-conectar .conectar-tarjeta:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--conectar-primario);
+
+    box-shadow: 0 10px 30px rgba(16, 185, 129, 0.1);
+}
+
+.modulo-conectar .conectar-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    margin-bottom: 18px;
+
+    background: rgba(16, 185, 129, 0.12);
+
+    border: 1px solid var(--conectar-borde);
+
+    border-radius: 15px;
+    font-size: 1.8rem;
+}
+
+.modulo-conectar .conectar-tarjeta h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.modulo-conectar .conectar-tarjeta p {
+    margin-bottom: 0;
+    line-height: 1.8;
+}
+
+.modulo-conectar .conectar-tarjeta ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.modulo-conectar .conectar-tarjeta li {
+    margin-bottom: 9px;
+}
+
+/* =========================================
+   MENSAJES DESTACADOS
+========================================= */
+
+.modulo-conectar .conectar-destacado {
+    margin: 30px 0 0;
+    padding: 25px;
+
+    background: rgba(16, 185, 129, 0.08);
+
+    border-left: 5px solid var(--conectar-primario);
+
+    border-radius: 0 12px 12px 0;
+    font-size: 1.1rem;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+/* =========================================
+   TABLA COMPARATIVA
+========================================= */
+
+.modulo-conectar .conectar-tabla {
+    max-width: 100%;
+    margin-top: 30px;
+    overflow-x: auto;
+
+    border: 1px solid var(--conectar-borde);
+
+    border-radius: 12px;
+}
+
+.modulo-conectar .conectar-tabla table {
+    width: 100%;
+    min-width: 620px;
+
+    border-collapse: collapse;
+}
+
+.modulo-conectar .conectar-tabla caption {
+    padding: 15px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-align: center;
+}
+
+.modulo-conectar .conectar-tabla thead {
+    background: #064e3b;
+    color: #ffffff;
+}
+
+.modulo-conectar .conectar-tabla th,
+.modulo-conectar .conectar-tabla td {
+    padding: 17px 20px;
+    text-align: left;
+
+    border-bottom: 1px solid var(--conectar-borde);
+}
+
+.modulo-conectar .conectar-tabla th {
+    font-weight: 700;
+}
+
+.modulo-conectar .conectar-tabla tbody tr:nth-child(even) {
+    background: var(--conectar-superficie);
+}
+
+.modulo-conectar .conectar-tabla tbody tr:hover {
+    background: rgba(16, 185, 129, 0.1);
+}
+
+.modulo-conectar .conectar-tabla tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* =========================================
+   CASO PRÁCTICO
+========================================= */
+
+.modulo-conectar .conectar-caso {
+    padding: 30px;
+
+    background: var(--conectar-superficie);
+
+    border: 1px solid var(--conectar-borde);
+
+    border-left: 5px solid var(--conectar-primario);
+
+    border-radius: 15px;
+}
+
+.modulo-conectar .conectar-caso h3 {
+    margin-bottom: 18px;
+    font-size: 1.5rem;
+}
+
+.modulo-conectar .conectar-caso h4 {
+    margin: 25px 0 15px;
+    font-size: 1.15rem;
+}
+
+.modulo-conectar .conectar-caso ol {
+    padding-left: 25px;
+    margin-bottom: 25px;
+}
+
+.modulo-conectar .conectar-caso li {
+    margin-bottom: 12px;
+}
+
+/* =========================================
+   SOLUCIÓN DESPLEGABLE
+========================================= */
+
+.modulo-conectar .conectar-caso details {
+    margin-top: 25px;
+
+    border: 1px solid var(--conectar-borde);
+
+    border-radius: 10px;
+    overflow: hidden;
+
+    background: rgba(16, 185, 129, 0.04);
+}
+
+.modulo-conectar .conectar-caso summary {
+    padding: 16px 20px;
+
+    background: rgba(16, 185, 129, 0.12);
+
+    cursor: pointer;
+    font-weight: 700;
+    line-height: 1.6;
+}
+
+.modulo-conectar .conectar-caso summary:hover {
+    background: rgba(16, 185, 129, 0.2);
+}
+
+.modulo-conectar .conectar-caso details[open] summary {
+    border-bottom: 1px solid var(--conectar-borde);
+}
+
+.modulo-conectar .conectar-caso details p {
+    padding: 0 20px;
+    margin: 18px 0;
+}
+
+/* =========================================
+   RECURSOS MULTIMEDIA
+========================================= */
+
+.modulo-conectar #recursos-conectar .conectar-tarjeta {
+    min-height: 190px;
+}
+
+.modulo-conectar #recursos-conectar img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.modulo-conectar #recursos-conectar iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+
+    border: 0;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.modulo-conectar #recursos-conectar audio {
+    display: block;
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* =========================================
+   REFLEXIÓN FINAL
+========================================= */
+
+.modulo-conectar .conectar-reflexion > .contenedor {
+    padding: clamp(24px, 5vw, 45px);
+
+    background: linear-gradient(135deg, #0f172a, #064e3b);
+
+    border: 1px solid rgba(52, 211, 153, 0.3);
+
+    border-radius: 22px;
+    color: #f8fafc;
+    text-align: center;
+}
+
+.modulo-conectar .conectar-reflexion h2 {
+    color: #ffffff;
+}
+
+.modulo-conectar .conectar-reflexion h2::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.modulo-conectar .conectar-reflexion blockquote {
+    max-width: 850px;
+    margin: 25px auto;
+
+    color: #6ee7b7;
+    font-size: clamp(1.2rem, 3vw, 1.7rem);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.7;
+}
+
+.modulo-conectar .conectar-reflexion p {
+    max-width: 800px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    color: #e2e8f0;
+}
+
+/* =========================================
+   NAVEGACIÓN FINAL
+========================================= */
+
+.modulo-conectar .conectar-navegacion > .contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+.modulo-conectar a:focus-visible,
+.modulo-conectar button:focus-visible,
+.modulo-conectar summary:focus-visible {
+    outline: 3px solid #10b981;
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .modulo-conectar *,
+    .modulo-conectar *::before,
+    .modulo-conectar *::after {
+        transition: none;
+        animation: none;
+    }
+
+    .modulo-conectar .conectar-tarjeta:hover,
+    .modulo-conectar .btn-primario:hover {
+        transform: none;
+    }
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 992px) {
+    .modulo-conectar .conectar-hero {
+        padding: 65px 0;
+    }
+
+    .modulo-conectar .conectar-grid {
+        gap: 18px;
+    }
+
+    .modulo-conectar #etica-digital .conectar-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .modulo-conectar #recursos-conectar .conectar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modulo-conectar .conectar-tarjeta {
+        padding: 22px;
+    }
+}
+
+/* =========================================
+   DISEÑO RESPONSIVE - MÓVILES
+========================================= */
+
+@media (max-width: 600px) {
+    .modulo-conectar .conectar-hero {
+        padding: 45px 0;
+    }
+
+    .modulo-conectar .conectar-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .modulo-conectar .conectar-hero p {
+        font-size: 1rem;
+    }
+
+    .modulo-conectar .modulo-metadatos {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .modulo-conectar .seccion-modulo {
+        padding: 30px 0;
+    }
+
+    .modulo-conectar .indice-modulo ul {
+        gap: 8px;
+    }
+
+    .modulo-conectar .indice-modulo a {
+        font-size: 0.8rem;
+        padding: 7px 10px;
+    }
+
+    .modulo-conectar .conectar-grid,
+    .modulo-conectar #etica-digital .conectar-grid,
+    .modulo-conectar #recursos-conectar .conectar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modulo-conectar .conectar-tarjeta,
+    .modulo-conectar .conectar-caso {
+        padding: 20px;
+    }
+
+    .modulo-conectar .conectar-destacado {
+        padding: 18px;
+        font-size: 1rem;
+    }
+
+    .modulo-conectar .conectar-navegacion > .contenedor {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .modulo-conectar .conectar-navegacion .btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* FIN DE LOS ESTILOS DEL MÓDULO CONECTAR */
+
+/* =========================================
+   CONECTAR - INFOGRAFÍA EDUCATIVA
+========================================= */
+
+/* Distribución de recursos multimedia */
+
+.modulo-conectar #recursos-conectar .conectar-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Tarjeta principal de la infografía */
+
+.modulo-conectar .conectar-infografia {
+    grid-column: 1 / -1;
+    text-align: center;
+}
+
+.modulo-conectar .conectar-infografia h4 {
+    margin: 15px 0;
+    font-size: 1.25rem;
+}
+
+.modulo-conectar .conectar-infografia > p {
+    max-width: 780px;
+    margin: 15px auto 25px;
+    line-height: 1.8;
+}
+
+/* Contenedor de la imagen */
+
+.modulo-conectar .conectar-figura {
+    max-width: 650px;
+
+    margin: 25px auto;
+}
+
+.modulo-conectar .conectar-figura a {
+    display: block;
+}
+
+.modulo-conectar .conectar-figura img {
+    display: block;
+    width: 100%;
+    height: auto;
+
+    margin: 0 auto;
+
+    border: 1px solid rgba(16, 185, 129, 0.3);
+
+    border-radius: 15px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+
+    cursor: zoom-in;
+
+    transition: box-shadow 0.3s ease;
+}
+
+.modulo-conectar .conectar-figura img:hover {
+    box-shadow: 0 12px 35px rgba(16, 185, 129, 0.2);
+}
+
+/* Descripción de la imagen */
+
+.modulo-conectar .conectar-figura figcaption {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    font-style: italic;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* Botones de la infografía */
+
+.modulo-conectar .conectar-acciones-infografia {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 768px) {
+    .modulo-conectar #recursos-conectar .conectar-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modulo-conectar .conectar-figura {
+        max-width: 100%;
+    }
+
+    .modulo-conectar .conectar-acciones-infografia {
+        flex-direction: column;
+    }
+
+    .modulo-conectar .conectar-acciones-infografia .btn {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* FIN DE LOS ESTILOS DE LA INFOGRAFÍA */
+
+/* =========================================
+   CONECTAR - VIDEO EDUCATIVO
+========================================= */
+
+.modulo-conectar .conectar-video {
+    grid-column: 1 / -1;
+}
+
+.modulo-conectar .conectar-video h4 {
+    margin: 15px 0;
+    font-size: 1.25rem;
+}
+
+/* Contenedor del reproductor */
+
+.modulo-conectar .conectar-video-contenedor {
+    position: relative;
+
+    width: 100%;
+    max-width: 900px;
+    aspect-ratio: 16 / 9;
+
+    margin: 25px auto;
+
+    background: #0f172a;
+
+    border: 1px solid rgba(16, 185, 129, 0.3);
+
+    border-radius: 15px;
+    overflow: hidden;
+    box-sizing: border-box;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Reproductor de YouTube */
+
+.modulo-conectar #recursos-conectar .conectar-video-contenedor iframe {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+}
+
+/* Fuente del video */
+
+.modulo-conectar .conectar-video-fuente {
+    margin: 15px 0 25px;
+
+    font-size: 0.9rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Preguntas de reflexión */
+
+.modulo-conectar .conectar-preguntas-video {
+    margin: 25px 0;
+    padding: 25px;
+
+    background: rgba(16, 185, 129, 0.06);
+
+    border: 1px solid rgba(16, 185, 129, 0.2);
+
+    border-left: 4px solid #10b981;
+    border-radius: 12px;
+}
+
+.modulo-conectar .conectar-preguntas-video h4 {
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.modulo-conectar .conectar-preguntas-video ol {
+    margin-bottom: 0;
+    padding-left: 25px;
+}
+
+.modulo-conectar .conectar-preguntas-video li {
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+/* Pódcast: conservar una distribución equilibrada */
+
+.modulo-conectar #podcast-conectar {
+    grid-column: 1 / -1;
+}
+
+/* Diseño responsive */
+
+@media (max-width: 600px) {
+    .modulo-conectar .conectar-video-contenedor {
+        margin: 15px auto;
+        border-radius: 10px;
+    }
+
+    .modulo-conectar .conectar-preguntas-video {
+        padding: 18px;
+    }
+
+    .modulo-conectar .conectar-video > .btn {
+        display: flex;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+/* FIN DEL VIDEO EDUCATIVO CONECTAR */

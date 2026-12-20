@@ -1,0 +1,2714 @@
+/* ==================================================
+   BeyondSentIA
+   BIBLIOTECA DIGITAL - RECURSOS EDUCATIVOS
+
+   Archivo: recursos.css
+================================================== */
+
+/* ==================================================
+   01. VARIABLES Y CONFIGURACIÓN GENERAL
+================================================== */
+
+.recursos-biblioteca {
+    --rec-fondo: #0c1322;
+    --rec-superficie: #111b2b;
+    --rec-tarjeta: #151f31;
+    --rec-borde: #2c374b;
+
+    --rec-texto: #f1f5f9;
+    --rec-secundario: #a8b8ce;
+
+    --rec-cian: #22d3ee;
+    --rec-rosa: #f472b6;
+    --rec-violeta: #c084fc;
+    --rec-verde: #2dd4bf;
+    --rec-dorado: #fbbf24;
+    --rec-azul: #60a5fa;
+
+    width: 100%;
+    max-width: 1440px;
+
+    margin-inline: auto;
+    padding-inline: 30px;
+    padding-bottom: 60px;
+
+    box-sizing: border-box;
+    color: var(--rec-texto);
+}
+
+.recursos-biblioteca *,
+.recursos-biblioteca *::before,
+.recursos-biblioteca *::after {
+    box-sizing: border-box;
+}
+
+.recursos-biblioteca section[id] {
+    scroll-margin-top: 110px;
+}
+
+.recursos-biblioteca h1,
+.recursos-biblioteca h2,
+.recursos-biblioteca h3 {
+    color: var(--rec-texto);
+}
+
+.recursos-biblioteca p {
+    color: var(--rec-secundario);
+    line-height: 1.8;
+}
+
+.recursos-biblioteca button,
+.recursos-biblioteca input,
+.recursos-biblioteca select {
+    font: inherit;
+}
+
+.recursos-biblioteca [hidden] {
+    display: none !important;
+}
+
+/* ==================================================
+   02. ENCABEZADO PRINCIPAL - HERO
+================================================== */
+
+.recursos-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    min-height: 370px;
+    margin: 35px 0;
+    padding: 55px;
+
+    background: linear-gradient(135deg, #111b2b 0%, #172b43 55%, #211c3a 100%);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 25px;
+}
+
+.recursos-hero::before {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 400px;
+    height: 400px;
+
+    top: -150px;
+    right: -100px;
+
+    background: radial-gradient(
+        circle,
+        rgba(34, 211, 238, 0.2),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+.recursos-hero::after {
+    content: "";
+
+    position: absolute;
+    z-index: -1;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -150px;
+    right: 15%;
+
+    background: radial-gradient(
+        circle,
+        rgba(192, 132, 252, 0.18),
+        transparent 70%
+    );
+
+    pointer-events: none;
+}
+
+.recursos-hero-contenido {
+    position: relative;
+    max-width: 860px;
+}
+
+.recursos-etiqueta {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    font-size: 0.85rem;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+
+    color: var(--rec-cian);
+}
+
+.recursos-hero h1 {
+    max-width: 850px;
+
+    margin: 0 0 22px;
+
+    font-size: clamp(2.2rem, 4.5vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.recursos-hero h1 span {
+    color: var(--rec-cian);
+}
+
+.recursos-hero p {
+    max-width: 730px;
+
+    margin: 0 0 30px;
+
+    font-size: 1.08rem;
+    line-height: 1.8;
+}
+
+/* ==================================================
+   03. INTRODUCCIÓN
+================================================== */
+
+.recursos-introduccion {
+    padding: 35px;
+    margin-bottom: 40px;
+
+    background: var(--rec-superficie);
+
+    border: 1px solid var(--rec-borde);
+    border-left: 4px solid var(--rec-cian);
+    border-radius: 18px;
+}
+
+.recursos-introduccion h2 {
+    margin: 0 0 18px;
+
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.recursos-introduccion p {
+    margin: 0 0 15px;
+}
+
+.recursos-introduccion p:last-child {
+    margin-bottom: 0;
+}
+
+/* ==================================================
+   04. SECCIONES GENERALES
+================================================== */
+
+.recursos-seccion {
+    margin: 0 0 40px;
+    padding: 35px;
+
+    background: var(--rec-superficie);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 20px;
+}
+
+.recursos-encabezado {
+    margin-bottom: 28px;
+}
+
+.recursos-encabezado h2 {
+    margin: 0 0 12px;
+
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 750;
+    line-height: 1.3;
+}
+
+.recursos-encabezado p {
+    margin: 0;
+
+    color: var(--rec-secundario);
+    line-height: 1.7;
+}
+
+/* ==================================================
+   05. CUADRÍCULA DE CATEGORÍAS
+================================================== */
+
+.recursos-categorias {
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 22px;
+}
+
+/* ==================================================
+   06. TARJETAS DE CATEGORÍAS
+================================================== */
+
+.recurso-categoria {
+    --categoria-color: var(--rec-cian);
+
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    padding: 28px;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 18px;
+
+    text-decoration: none;
+    color: var(--rec-texto);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.recurso-categoria h3 {
+    margin: 18px 0 12px;
+
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    color: var(--rec-texto);
+}
+
+.recurso-categoria p {
+    margin: 0;
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+@media (hover: hover) {
+    .recurso-categoria:hover {
+        transform: translateY(-5px);
+
+        border-color: var(--categoria-color);
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+        text-decoration: none;
+    }
+
+    .recurso-categoria:hover h3 {
+        color: var(--categoria-color);
+    }
+}
+
+/* ==================================================
+   07. COLORES DE LAS CATEGORÍAS
+================================================== */
+
+.categoria-infografias {
+    --categoria-color: var(--rec-cian);
+}
+
+.categoria-videos {
+    --categoria-color: var(--rec-rosa);
+}
+
+.categoria-podcasts {
+    --categoria-color: var(--rec-violeta);
+}
+
+.categoria-lecturas {
+    --categoria-color: var(--rec-dorado);
+}
+
+.categoria-herramientas {
+    --categoria-color: var(--rec-verde);
+}
+
+.categoria-referencias {
+    --categoria-color: var(--rec-azul);
+}
+
+/* ==================================================
+   08. ICONOS DE LAS CATEGORÍAS
+================================================== */
+
+.recurso-icono {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 65px;
+    height: 65px;
+
+    flex-shrink: 0;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--categoria-color);
+    border-radius: 16px;
+
+    color: var(--categoria-color);
+
+    font-size: 1.8rem;
+    line-height: 1;
+}
+
+/* ==================================================
+   09. CUADRÍCULA DE MÓDULOS
+================================================== */
+
+.recursos-modulos-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 20px;
+}
+
+/* ==================================================
+   10. TARJETAS DE LOS MÓDULOS
+================================================== */
+
+.recurso-modulo {
+    --modulo-color: var(--rec-cian);
+
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: 24px;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-top: 4px solid var(--modulo-color);
+    border-radius: 16px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.recurso-modulo-nombre {
+    display: inline-block;
+
+    margin: 0 0 15px;
+
+    font-size: 1.65rem;
+    font-weight: 800;
+
+    color: var(--modulo-color);
+}
+
+.recurso-modulo h3 {
+    margin: 0 0 15px;
+
+    font-size: 1.2rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.recurso-modulo p {
+    margin: 0 0 18px;
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+@media (hover: hover) {
+    .recurso-modulo:hover {
+        transform: translateY(-4px);
+        border-color: var(--modulo-color);
+    }
+}
+
+/* ==================================================
+   11. COLORES DE LOS MÓDULOS
+================================================== */
+
+.recurso-pensar {
+    --modulo-color: var(--rec-cian);
+}
+
+.recurso-sentir {
+    --modulo-color: var(--rec-rosa);
+}
+
+.recurso-crear {
+    --modulo-color: var(--rec-violeta);
+}
+
+.recurso-conectar {
+    --modulo-color: var(--rec-verde);
+}
+
+/* ==================================================
+   12. LISTAS DE RECURSOS
+================================================== */
+
+.recurso-modulo ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+    margin: 0 0 25px;
+    padding: 0;
+
+    list-style: none;
+}
+
+.recurso-modulo li {
+    position: relative;
+
+    padding-left: 23px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.88rem;
+    line-height: 1.6;
+}
+
+.recurso-modulo li::before {
+    content: "\2713";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    font-weight: 800;
+    color: var(--modulo-color);
+}
+
+/* ==================================================
+   13. BOTONES DE LOS RECURSOS
+================================================== */
+
+.recursos-biblioteca .btn {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 14px 23px;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+
+    text-align: center;
+    text-decoration: none;
+
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.recursos-biblioteca .btn-primary {
+    background: var(--rec-cian);
+    color: #0b1322;
+}
+
+.recursos-biblioteca .btn-secondary {
+    background: transparent;
+
+    color: var(--rec-texto);
+
+    border-color: var(--rec-borde);
+}
+
+.recursos-biblioteca .recurso-modulo .btn {
+    width: 100%;
+
+    margin-top: auto;
+
+    padding: 13px 10px;
+
+    background: transparent;
+
+    color: var(--modulo-color);
+
+    border: 1px solid var(--modulo-color);
+
+    font-size: 0.85rem;
+}
+
+@media (hover: hover) {
+    .recursos-biblioteca .btn-primary:hover {
+        background: #67e8f9;
+        color: #0b1322;
+    }
+
+    .recursos-biblioteca .btn-secondary:hover {
+        background: var(--rec-tarjeta);
+        border-color: var(--rec-cian);
+    }
+
+    .recursos-biblioteca .recurso-modulo .btn:hover {
+        background: var(--modulo-color);
+        color: #0b1322;
+    }
+}
+
+/* ==================================================
+   14. CUADRÍCULAS MULTIMEDIA
+================================================== */
+
+.recursos-grid {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+.recursos-grid > * {
+    min-width: 0;
+}
+
+/* ==================================================
+   15. MENSAJES DE RECURSOS PENDIENTES
+================================================== */
+
+.recursos-aviso {
+    grid-column: 1 / -1;
+
+    margin: 0;
+    padding: 35px 25px;
+
+    background: var(--rec-fondo);
+
+    border: 1px dashed var(--rec-borde);
+    border-radius: 12px;
+
+    text-align: center;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* ==================================================
+   16. REFERENCIAS BIBLIOGRÁFICAS
+================================================== */
+
+.recursos-referencias {
+    display: flex;
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.recursos-referencias a {
+    color: var(--rec-cian);
+    overflow-wrap: anywhere;
+}
+
+/* ==================================================
+   17. SECCIÓN CONTINUAR APRENDIENDO
+================================================== */
+
+.recursos-continuar {
+    margin-top: 45px;
+    padding: 45px 30px;
+
+    text-align: center;
+
+    background: linear-gradient(135deg, #132738, #211b38);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 22px;
+}
+
+.recursos-continuar h2 {
+    margin: 0 0 18px;
+
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 750;
+}
+
+.recursos-continuar p {
+    max-width: 750px;
+
+    margin: 0 auto 30px;
+
+    line-height: 1.8;
+}
+
+.recursos-acciones {
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+}
+
+/* ==================================================
+   18. ACCESIBILIDAD
+================================================== */
+
+.recursos-biblioteca a:focus-visible,
+.recursos-biblioteca button:focus-visible,
+.recursos-biblioteca input:focus-visible,
+.recursos-biblioteca select:focus-visible {
+    outline: 3px solid var(--rec-cian);
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .recursos-biblioteca *,
+    .recursos-biblioteca *::before,
+    .recursos-biblioteca *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .recursos-biblioteca .recurso-categoria:hover,
+    .recursos-biblioteca .recurso-modulo:hover {
+        transform: none;
+    }
+}
+/* ==================================================
+   19. MODO CLARO
+================================================== */
+
+html[data-theme="light"] .recursos-biblioteca {
+    --rec-fondo: #f1f5f9;
+    --rec-superficie: #ffffff;
+    --rec-tarjeta: #f8fafc;
+    --rec-borde: #dbe3ee;
+
+    --rec-texto: #0f172a;
+    --rec-secundario: #475569;
+
+    --rec-cian: #0e7490;
+    --rec-rosa: #be185d;
+    --rec-violeta: #7e22ce;
+    --rec-verde: #0f766e;
+    --rec-dorado: #92400e;
+    --rec-azul: #1d4ed8;
+}
+
+html[data-theme="light"] .recursos-hero {
+    background: linear-gradient(135deg, #ffffff, #e0f2fe 55%, #f3e8ff);
+}
+
+html[data-theme="light"] .recursos-continuar {
+    background: linear-gradient(135deg, #ecfeff, #f3e8ff);
+}
+
+html[data-theme="light"] .recursos-biblioteca .btn-primary {
+    background: var(--rec-cian);
+    color: #ffffff;
+}
+
+html[data-theme="light"] .recursos-biblioteca .recurso-modulo .btn {
+    background: transparent;
+    color: var(--modulo-color);
+}
+
+@media (hover: hover) {
+    html[data-theme="light"] .recursos-biblioteca .btn-primary:hover {
+        background: #155e75;
+        color: #ffffff;
+    }
+
+    html[data-theme="light"] .recursos-biblioteca .recurso-modulo .btn:hover {
+        background: var(--modulo-color);
+        color: #ffffff;
+    }
+}
+/* ==================================================
+   20. RESPONSIVE - COMPUTADORAS PORTÁTILES
+================================================== */
+
+@media (max-width: 1200px) {
+    .recursos-modulos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recursos-hero {
+        padding: 45px;
+    }
+}
+
+/* ==================================================
+   21. RESPONSIVE - TABLETAS
+================================================== */
+
+@media (max-width: 900px) {
+    .recursos-biblioteca {
+        padding-inline: 20px;
+    }
+
+    .recursos-categorias {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recursos-modulos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .recursos-hero {
+        min-height: 320px;
+
+        margin-top: 25px;
+        padding: 35px;
+    }
+
+    .recursos-seccion,
+    .recursos-introduccion {
+        padding: 25px;
+    }
+
+    .recurso-categoria {
+        padding: 23px;
+    }
+}
+
+/* ==================================================
+   22. RESPONSIVE - TELÉFONOS MÓVILES
+================================================== */
+
+@media (max-width: 600px) {
+    .recursos-biblioteca {
+        padding-inline: 15px;
+        padding-bottom: 30px;
+    }
+
+    .recursos-hero {
+        min-height: auto;
+
+        margin: 20px 0 25px;
+        padding: 30px 20px;
+
+        border-radius: 18px;
+    }
+
+    .recursos-hero h1 {
+        font-size: 2rem;
+    }
+
+    .recursos-hero p {
+        font-size: 0.95rem;
+    }
+
+    .recursos-etiqueta {
+        font-size: 0.75rem;
+    }
+
+    .recursos-introduccion,
+    .recursos-seccion {
+        margin-bottom: 25px;
+        padding: 20px;
+
+        border-radius: 15px;
+    }
+
+    .recursos-introduccion h2,
+    .recursos-encabezado h2 {
+        font-size: 1.5rem;
+    }
+
+    .recursos-categorias,
+    .recursos-modulos-grid,
+    .recursos-grid {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 18px;
+    }
+
+    .recurso-categoria,
+    .recurso-modulo {
+        padding: 20px;
+    }
+
+    .recurso-icono {
+        width: 55px;
+        height: 55px;
+
+        font-size: 1.5rem;
+        border-radius: 12px;
+    }
+
+    .recursos-aviso {
+        padding: 25px 15px;
+    }
+
+    .recursos-continuar {
+        margin-top: 25px;
+
+        padding: 30px 20px;
+
+        border-radius: 16px;
+    }
+
+    .recursos-acciones {
+        flex-direction: column;
+    }
+
+    .recursos-biblioteca .btn {
+        width: 100%;
+    }
+}
+/* ==================================================
+   GALERÍA INTERACTIVA DE INFOGRAFÍAS
+================================================== */
+
+/* ==================================================
+   01. CUADRÍCULA DE INFOGRAFÍAS
+================================================== */
+
+.galeria-infografias {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* ==================================================
+   02. TARJETAS
+================================================== */
+
+.infografia-tarjeta {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+@media (hover: hover) {
+    .infografia-tarjeta:hover {
+        transform: translateY(-4px);
+        border-color: var(--modulo-color);
+    }
+}
+
+/* ==================================================
+   03. MINIATURAS
+================================================== */
+
+.infografia-imagen {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    height: 340px;
+
+    padding: 18px;
+
+    background: var(--rec-fondo);
+
+    border-bottom: 1px solid var(--rec-borde);
+}
+
+.infografia-imagen img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+/* ==================================================
+   04. CONTENIDO DE LAS TARJETAS
+================================================== */
+
+.infografia-contenido {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 25px;
+}
+
+.infografia-etiqueta {
+    align-self: flex-start;
+
+    margin-bottom: 12px;
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+
+    color: var(--modulo-color);
+}
+
+.infografia-contenido h3 {
+    margin: 0 0 12px;
+
+    font-size: 1.4rem;
+    line-height: 1.4;
+
+    color: var(--rec-texto);
+}
+
+.infografia-contenido p {
+    margin: 0 0 25px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* ==================================================
+   05. BOTONES
+================================================== */
+
+.infografia-acciones {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-top: auto;
+}
+
+.infografia-acciones .btn {
+    padding: 13px 10px;
+
+    font-size: 0.9rem;
+}
+
+.recursos-biblioteca .infografia-ampliar {
+    background: var(--modulo-color);
+
+    color: #0b1322;
+}
+
+@media (hover: hover) {
+    .recursos-biblioteca .infografia-ampliar:hover {
+        filter: brightness(1.1);
+    }
+}
+
+/* ==================================================
+   06. ENLACE HACIA EL MÓDULO
+================================================== */
+
+.infografia-enlace {
+    display: inline-block;
+
+    align-self: flex-start;
+
+    margin-top: 20px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.infografia-enlace:hover {
+    text-decoration: underline;
+}
+
+/* ==================================================
+   07. VENTANA MODAL
+================================================== */
+
+.infografia-modal {
+    position: fixed;
+
+    inset: 0;
+
+    width: min(92vw, 1000px);
+    max-width: none;
+
+    max-height: 90vh;
+    max-height: 90dvh;
+
+    margin: auto;
+    padding: 0;
+
+    overflow: auto;
+
+    background: var(--rec-superficie);
+
+    color: var(--rec-texto);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 20px;
+}
+
+.infografia-modal:not([open]) {
+    display: none;
+}
+
+.infografia-modal::backdrop {
+    background: rgba(0, 0, 0, 0.8);
+
+    backdrop-filter: blur(5px);
+}
+
+/* ==================================================
+   08. ENCABEZADO DEL MODAL
+================================================== */
+
+.infografia-modal-encabezado {
+    position: sticky;
+
+    top: 0;
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    padding: 20px 25px;
+
+    background: var(--rec-superficie);
+
+    border-bottom: 1px solid var(--rec-borde);
+}
+
+.infografia-modal-encabezado h2 {
+    margin: 0;
+
+    font-size: 1.3rem;
+    line-height: 1.4;
+}
+
+/* ==================================================
+   09. BOTÓN CERRAR
+================================================== */
+
+.infografia-modal-cerrar {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 44px;
+    height: 44px;
+
+    padding: 0;
+
+    background: var(--rec-tarjeta);
+
+    color: var(--rec-texto);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 10px;
+
+    font-size: 1.8rem;
+
+    cursor: pointer;
+}
+
+.infografia-modal-cerrar:hover {
+    border-color: var(--rec-cian);
+    color: var(--rec-cian);
+}
+
+/* ==================================================
+   10. IMAGEN AMPLIADA
+================================================== */
+
+.infografia-modal-contenido {
+    display: flex;
+
+    justify-content: center;
+
+    padding: 25px;
+
+    background: var(--rec-fondo);
+}
+
+.infografia-modal-contenido img {
+    display: block;
+
+    max-width: 100%;
+    width: auto;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* ==================================================
+   11. ACCIONES DEL MODAL
+================================================== */
+
+.infografia-modal-acciones {
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    background: var(--rec-superficie);
+
+    border-top: 1px solid var(--rec-borde);
+}
+
+/* ==================================================
+   12. MODO CLARO
+================================================== */
+
+html[data-theme="light"] .recursos-biblioteca .infografia-ampliar {
+    color: #ffffff;
+}
+
+/* ==================================================
+   13. RESPONSIVE - MÓVILES
+================================================== */
+
+@media (max-width: 600px) {
+    .galeria-infografias {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .infografia-imagen {
+        height: 280px;
+        padding: 12px;
+    }
+
+    .infografia-contenido {
+        padding: 20px;
+    }
+
+    .infografia-contenido h3 {
+        font-size: 1.2rem;
+    }
+
+    .infografia-acciones {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .infografia-modal {
+        width: 95vw;
+        border-radius: 12px;
+    }
+
+    .infografia-modal-encabezado {
+        padding: 15px;
+    }
+
+    .infografia-modal-encabezado h2 {
+        font-size: 1.05rem;
+    }
+
+    .infografia-modal-contenido {
+        padding: 10px;
+    }
+
+    .infografia-modal-acciones {
+        flex-direction: column;
+
+        padding: 15px;
+    }
+}
+
+/* ==================================================
+   14. MOVIMIENTO REDUCIDO
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .infografia-tarjeta {
+        transition: none;
+    }
+
+    .infografia-tarjeta:hover {
+        transform: none;
+    }
+}
+/* ==================================================
+   VIDEOTECA EDUCATIVA - BEYONDSENTIA
+================================================== */
+
+/* ==================================================
+   01. CUADRÍCULA DE VIDEOS
+================================================== */
+
+.galeria-videos {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* ==================================================
+   02. TARJETAS MULTIMEDIA
+================================================== */
+
+.video-tarjeta {
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+@media (hover: hover) {
+    .video-tarjeta:hover {
+        transform: translateY(-4px);
+
+        border-color: var(--modulo-color);
+    }
+}
+
+/* ==================================================
+   03. REPRODUCTOR DE VIDEO
+================================================== */
+
+.video-reproductor {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+
+    aspect-ratio: 16 / 9;
+
+    background: #000000;
+
+    border-bottom: 1px solid var(--rec-borde);
+}
+
+.video-reproductor iframe {
+    position: absolute;
+
+    inset: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    border: none;
+}
+
+/* ==================================================
+   04. CONTENIDO DE LAS TARJETAS
+================================================== */
+
+.video-contenido {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 25px;
+}
+
+.video-etiqueta {
+    align-self: flex-start;
+
+    margin-bottom: 12px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    text-transform: uppercase;
+}
+
+.video-contenido h3 {
+    margin: 0 0 15px;
+
+    color: var(--rec-texto);
+
+    font-size: 1.4rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.video-contenido p {
+    margin: 0 0 25px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* ==================================================
+   05. ACCIONES DE LOS VIDEOS
+================================================== */
+
+.video-acciones {
+    display: flex;
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 18px;
+
+    margin-top: auto;
+}
+
+.recursos-biblioteca .video-enlace-original {
+    width: 100%;
+
+    background: transparent;
+
+    color: var(--modulo-color);
+
+    border: 1px solid var(--modulo-color);
+
+    text-align: center;
+}
+
+@media (hover: hover) {
+    .recursos-biblioteca .video-enlace-original:hover {
+        background: var(--modulo-color);
+
+        color: #0b1322;
+    }
+}
+
+/* ==================================================
+   06. ENLACE HACIA EL MÓDULO
+================================================== */
+
+.video-enlace-modulo {
+    display: inline-block;
+
+    color: var(--modulo-color);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    line-height: 1.6;
+
+    text-decoration: none;
+}
+
+.video-enlace-modulo:hover {
+    text-decoration: underline;
+}
+
+/* ==================================================
+   07. NOTA DE AUTORÍA
+================================================== */
+
+.videoteca-nota {
+    margin: 25px 0 0;
+
+    padding: 18px 22px;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--rec-borde);
+
+    border-left: 3px solid var(--rec-azul);
+
+    border-radius: 10px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+/* ==================================================
+   08. MODO CLARO
+================================================== */
+
+@media (hover: hover) {
+    html[data-theme="light"] .recursos-biblioteca .video-enlace-original:hover {
+        color: #ffffff;
+    }
+}
+
+/* ==================================================
+   09. RESPONSIVE - TABLETAS
+================================================== */
+
+@media (max-width: 900px) {
+    .galeria-videos {
+        gap: 20px;
+    }
+
+    .video-contenido {
+        padding: 20px;
+    }
+
+    .video-contenido h3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* ==================================================
+   10. RESPONSIVE - TELÉFONOS MÓVILES
+================================================== */
+
+@media (max-width: 600px) {
+    .galeria-videos {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .video-tarjeta {
+        border-radius: 14px;
+    }
+
+    .video-contenido {
+        padding: 20px;
+    }
+
+    .video-contenido h3 {
+        font-size: 1.15rem;
+    }
+
+    .video-contenido p {
+        font-size: 0.9rem;
+    }
+
+    .video-acciones,
+    .video-enlace-original {
+        width: 100%;
+    }
+
+    .videoteca-nota {
+        padding: 15px;
+    }
+}
+
+/* ==================================================
+   11. MOVIMIENTO REDUCIDO
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .video-tarjeta {
+        transition: none;
+    }
+
+    .video-tarjeta:hover {
+        transform: none;
+    }
+}
+/* ==================================================
+   BIBLIOTECA DE PÓDCAST - BEYONDSENTIA
+================================================== */
+
+/* 01. CUADRÍCULA DE EPISODIOS */
+
+.galeria-podcasts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* 02. TARJETAS DE PÓDCAST */
+
+.podcast-tarjeta {
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    overflow: hidden;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease;
+}
+
+@media (hover: hover) {
+    .podcast-tarjeta:hover {
+        transform: translateY(-4px);
+        border-color: var(--modulo-color);
+    }
+}
+
+/* 03. PORTADA DEL EPISODIO */
+
+.podcast-portada {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 220px;
+    padding: 25px;
+
+    background: radial-gradient(ellipse at center, #23304a 0%, #0b1322 80%);
+
+    border-bottom: 3px solid var(--modulo-color);
+
+    text-align: center;
+}
+
+.podcast-marca {
+    margin-bottom: 15px;
+
+    color: #cbd5e1;
+
+    font-size: 0.75rem;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.podcast-portada strong {
+    margin-top: 15px;
+
+    color: var(--modulo-color);
+
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+/* 04. ONDAS DE SONIDO DECORATIVAS */
+
+.podcast-ondas {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+    height: 95px;
+}
+
+.podcast-ondas span {
+    display: block;
+
+    width: 7px;
+    height: 30px;
+
+    background: var(--modulo-color);
+
+    border-radius: 15px;
+}
+
+.podcast-ondas span:nth-child(1),
+.podcast-ondas span:nth-child(9) {
+    height: 25px;
+    opacity: 0.5;
+}
+
+.podcast-ondas span:nth-child(2),
+.podcast-ondas span:nth-child(8) {
+    height: 50px;
+    opacity: 0.7;
+}
+
+.podcast-ondas span:nth-child(3),
+.podcast-ondas span:nth-child(7) {
+    height: 70px;
+    opacity: 0.85;
+}
+
+.podcast-ondas span:nth-child(4),
+.podcast-ondas span:nth-child(6) {
+    height: 45px;
+}
+
+.podcast-ondas span:nth-child(5) {
+    height: 90px;
+}
+
+/* 05. CONTENIDO DEL EPISODIO */
+
+.podcast-contenido {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 25px;
+}
+
+.podcast-etiqueta {
+    margin-bottom: 12px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.podcast-contenido h3 {
+    margin: 0 0 15px;
+
+    color: var(--rec-texto);
+
+    font-size: 1.4rem;
+    line-height: 1.4;
+}
+
+.podcast-contenido p {
+    margin: 0 0 20px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* 06. ESTADO DE DISPONIBILIDAD */
+
+.podcast-disponibilidad {
+    margin-top: auto;
+    padding: 18px;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--rec-borde);
+    border-radius: 12px;
+}
+
+.podcast-estado {
+    display: inline-block;
+
+    margin-bottom: 10px;
+    padding: 6px 13px;
+
+    background: rgba(251, 191, 36, 0.1);
+
+    color: var(--rec-dorado);
+
+    border: 1px solid var(--rec-dorado);
+    border-radius: 30px;
+
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.podcast-disponibilidad p {
+    margin: 0;
+
+    font-size: 0.85rem;
+}
+
+/* 07. PREPARACIÓN DEL REPRODUCTOR DE AUDIO */
+
+.podcast-disponibilidad audio {
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    margin-top: 15px;
+}
+
+.podcast-estado.disponible {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--rec-verde);
+    border-color: var(--rec-verde);
+}
+
+/* 08. ENLACE HACIA EL MÓDULO */
+
+.podcast-enlace {
+    display: inline-block;
+
+    align-self: flex-start;
+
+    margin-top: 22px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    text-decoration: none;
+}
+
+.podcast-enlace:hover {
+    text-decoration: underline;
+}
+
+/* 09. MODO CLARO */
+
+html[data-theme="light"] .podcast-portada {
+    background: radial-gradient(ellipse at center, #e0f2fe, #f1f5f9);
+}
+
+html[data-theme="light"] .podcast-marca {
+    color: #475569;
+}
+
+/* 10. RESPONSIVE - TABLETAS */
+
+@media (max-width: 900px) {
+    .galeria-podcasts {
+        gap: 20px;
+    }
+
+    .podcast-contenido {
+        padding: 20px;
+    }
+
+    .podcast-contenido h3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* 11. RESPONSIVE - TELÉFONOS MÓVILES */
+
+@media (max-width: 600px) {
+    .galeria-podcasts {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+    }
+
+    .podcast-portada {
+        min-height: 190px;
+        padding: 20px;
+    }
+
+    .podcast-contenido {
+        padding: 20px;
+    }
+
+    .podcast-contenido h3 {
+        font-size: 1.15rem;
+    }
+
+    .podcast-tarjeta {
+        border-radius: 14px;
+    }
+}
+
+/* 12. MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+    .podcast-tarjeta {
+        transition: none;
+    }
+
+    .podcast-tarjeta:hover {
+        transform: none;
+    }
+}
+/* ==================================================
+   LECTURAS COMPLEMENTARIAS Y HERRAMIENTAS DIGITALES
+   BeyondSentIA
+================================================== */
+
+/* 01. CUADRÍCULAS */
+
+.galeria-lecturas,
+.galeria-herramientas {
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+}
+
+/* 02. TARJETAS DE RECURSOS */
+
+.material-tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    min-width: 0;
+    padding: 28px;
+
+    background: var(--rec-tarjeta);
+
+    border: 1px solid var(--rec-borde);
+    border-top: 4px solid var(--modulo-color);
+    border-radius: 18px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+@media (hover: hover) {
+    .material-tarjeta:hover {
+        transform: translateY(-4px);
+
+        border-color: var(--modulo-color);
+
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+}
+
+/* 03. ICONOS */
+
+.material-icono {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    margin-bottom: 20px;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--modulo-color);
+    border-radius: 15px;
+
+    color: var(--modulo-color);
+
+    font-size: 1.9rem;
+}
+
+/* 04. IDENTIFICACIÓN DEL MÓDULO */
+
+.material-etiqueta {
+    margin-bottom: 12px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.8rem;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+/* 05. TÍTULOS Y DESCRIPCIONES */
+
+.material-tarjeta h3 {
+    margin: 0 0 12px;
+
+    color: var(--rec-texto);
+
+    font-size: 1.4rem;
+    font-weight: 700;
+
+    line-height: 1.4;
+}
+
+.material-institucion {
+    display: block;
+
+    margin-bottom: 18px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    line-height: 1.5;
+}
+
+.material-tarjeta > p {
+    margin: 0 0 25px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+/* 06. INFORMACIÓN DEL RECURSO */
+
+.material-meta {
+    width: 100%;
+
+    margin-top: auto;
+    margin-bottom: 18px;
+    padding-top: 15px;
+
+    border-top: 1px solid var(--rec-borde);
+
+    color: var(--rec-secundario);
+
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+
+/* 07. BOTONES */
+
+.recursos-biblioteca .material-boton {
+    width: 100%;
+
+    background: transparent;
+
+    color: var(--modulo-color);
+
+    border: 1px solid var(--modulo-color);
+
+    text-align: center;
+}
+
+.recursos-biblioteca .galeria-herramientas .material-boton {
+    background: var(--modulo-color);
+    color: #0b1322;
+}
+
+@media (hover: hover) {
+    .recursos-biblioteca .material-boton:hover {
+        background: var(--modulo-color);
+        color: #0b1322;
+    }
+
+    .recursos-biblioteca .galeria-herramientas .material-boton:hover {
+        filter: brightness(1.08);
+    }
+}
+
+/* 08. DESAFÍOS EDUCATIVOS */
+
+.material-reto {
+    width: 100%;
+
+    margin-bottom: 22px;
+    padding: 18px;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--rec-borde);
+    border-left: 3px solid var(--modulo-color);
+    border-radius: 10px;
+}
+
+.material-reto strong {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: var(--modulo-color);
+
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.material-reto p {
+    margin: 0;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.88rem;
+    line-height: 1.7;
+}
+
+/* 09. RECOMENDACIONES DE USO RESPONSABLE */
+
+.herramientas-recomendacion {
+    margin-top: 30px;
+    padding: 25px;
+
+    background: var(--rec-fondo);
+
+    border: 1px solid var(--rec-borde);
+    border-left: 4px solid var(--rec-verde);
+    border-radius: 14px;
+}
+
+.herramientas-recomendacion h3 {
+    margin: 0 0 18px;
+
+    color: var(--rec-verde);
+
+    font-size: 1.25rem;
+}
+
+.herramientas-recomendacion ul {
+    margin: 0 0 20px;
+    padding-left: 22px;
+}
+
+.herramientas-recomendacion li {
+    margin-bottom: 10px;
+
+    color: var(--rec-secundario);
+
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.herramientas-recomendacion li::marker {
+    color: var(--rec-verde);
+}
+
+.herramientas-recomendacion p {
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+/* 10. MODO CLARO */
+
+html[data-theme="light"]
+    .recursos-biblioteca
+    .galeria-herramientas
+    .material-boton {
+    color: #ffffff;
+}
+
+@media (hover: hover) {
+    html[data-theme="light"] .recursos-biblioteca .material-boton:hover {
+        color: #ffffff;
+    }
+}
+
+/* 11. RESPONSIVE - TABLETAS */
+
+@media (max-width: 900px) {
+    .galeria-lecturas,
+    .galeria-herramientas {
+        gap: 20px;
+    }
+
+    .material-tarjeta {
+        padding: 22px;
+    }
+
+    .material-tarjeta h3 {
+        font-size: 1.2rem;
+    }
+}
+
+/* 12. RESPONSIVE - TELÉFONOS MÓVILES */
+
+@media (max-width: 600px) {
+    .galeria-lecturas,
+    .galeria-herramientas {
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 20px;
+    }
+
+    .material-tarjeta {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .material-tarjeta h3 {
+        font-size: 1.15rem;
+    }
+
+    .material-icono {
+        width: 55px;
+        height: 55px;
+
+        font-size: 1.6rem;
+    }
+
+    .material-reto {
+        padding: 15px;
+    }
+
+    .herramientas-recomendacion {
+        padding: 20px;
+    }
+}
+
+/* 13. MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+    .material-tarjeta {
+        transition: none;
+    }
+
+    .material-tarjeta:hover {
+        transform: none;
+    }
+}
+
+/* ==================================================
+   REFERENCIAS BIBLIOGRÁFICAS Y CRÉDITOS
+================================================== */
+
+.referencias-grupo {
+    padding: 32px;
+    margin-bottom: 8px;
+    background: var(--rec-tarjeta);
+    border: 1px solid var(--rec-borde);
+    border-radius: 18px;
+    min-width: 0;
+}
+
+.referencias-grupo h3 {
+    color: var(--rec-texto);
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+
+.referencias-descripcion {
+    color: var(--rec-secundario);
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* LISTADO BIBLIOGRÁFICO */
+
+.referencias-lista {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.referencia-entrada {
+    padding: 20px 24px;
+    border-left: 3px solid var(--rec-cian);
+    border-radius: 10px;
+    background: var(--rec-fondo);
+    color: var(--rec-texto);
+    font-size: 0.98rem;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.referencia-entrada cite {
+    font-style: italic;
+}
+
+.referencia-entrada a {
+    display: block;
+    width: fit-content;
+    margin-top: 10px;
+    color: var(--rec-cian);
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.referencia-entrada a:hover {
+    color: var(--rec-violeta);
+    text-decoration: underline;
+}
+
+.referencia-entrada a:focus-visible {
+    outline: 2px solid var(--rec-cian);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+/* TARJETAS DEL EQUIPO */
+
+.referencias-equipo {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin: 25px 0;
+}
+
+.referencias-integrante {
+    background: var(--rec-fondo);
+    border: 1px solid var(--rec-borde);
+    border-top: 4px solid var(--credito-color);
+    padding: 28px 20px;
+    border-radius: 16px;
+    text-align: center;
+    transition: transform 0.25s ease;
+}
+
+.referencias-integrante:hover {
+    transform: translateY(-4px);
+}
+
+.credito-pensar {
+    --credito-color: var(--rec-cian);
+}
+
+.credito-crear {
+    --credito-color: var(--rec-violeta);
+}
+
+.credito-sentir {
+    --credito-color: var(--rec-rosa);
+}
+
+.referencias-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border: 1px solid var(--credito-color);
+    border-radius: 50%;
+    background: var(--rec-superficie);
+    font-size: 2rem;
+    margin-bottom: 18px;
+}
+
+.referencias-integrante h4 {
+    color: var(--rec-texto);
+    font-size: 1.15rem;
+    margin-bottom: 8px;
+}
+
+.referencias-especialidad {
+    display: inline-block;
+    color: var(--credito-color);
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+.referencias-integrante p {
+    color: var(--rec-secundario);
+    line-height: 1.7;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* INFORMACIÓN INSTITUCIONAL */
+
+.referencias-institucion {
+    background: var(--rec-fondo);
+    border: 1px solid var(--rec-borde);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.referencias-institucion h4 {
+    color: var(--rec-texto);
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.referencias-institucion ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.referencias-institucion li {
+    color: var(--rec-secundario);
+    line-height: 1.7;
+}
+
+.referencias-institucion strong {
+    color: var(--rec-texto);
+}
+
+/* TRANSPARENCIA Y DERECHOS DE AUTOR */
+
+.referencias-etica {
+    border-left: 4px solid var(--rec-verde);
+}
+
+.referencias-etica p {
+    color: var(--rec-secundario);
+    line-height: 1.8;
+    margin: 12px 0;
+}
+
+.referencias-derechos {
+    background: var(--rec-fondo);
+    border-left: 3px solid var(--rec-dorado);
+    border-radius: 10px;
+    padding: 22px;
+    margin-top: 25px;
+}
+
+.referencias-derechos h4 {
+    color: var(--rec-texto);
+    margin-bottom: 12px;
+}
+
+.referencias-derechos p:last-child {
+    margin-bottom: 0;
+}
+
+/* RESPONSIVE - TABLETAS */
+
+@media (max-width: 900px) {
+    .referencias-equipo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .referencias-integrante:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .referencias-grupo {
+        padding: 25px;
+    }
+}
+
+/* RESPONSIVE - DISPOSITIVOS MÓVILES */
+
+@media (max-width: 600px) {
+    .referencias-grupo {
+        padding: 20px;
+    }
+
+    .referencias-equipo {
+        grid-template-columns: 1fr;
+    }
+
+    .referencias-integrante:last-child {
+        grid-column: auto;
+    }
+
+    .referencias-institucion ul {
+        grid-template-columns: 1fr;
+    }
+
+    .referencia-entrada {
+        padding: 16px;
+        font-size: 0.9rem;
+    }
+
+    .referencias-institucion,
+    .referencias-derechos {
+        padding: 18px;
+    }
+
+    .referencias-grupo h3 {
+        font-size: 1.15rem;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .referencias-integrante,
+    .referencia-entrada a {
+        transition: none;
+    }
+
+    .referencias-integrante:hover {
+        transform: none;
+    }
+}
+
+/* ==================================================
+   BUSCADOR Y FILTROS INTERACTIVOS
+================================================== */
+
+.bsi-buscador-panel {
+    padding: 32px;
+    margin: 30px 0 40px;
+    background: var(--rec-tarjeta);
+    border: 1px solid var(--rec-borde);
+    border-radius: 20px;
+}
+
+.bsi-buscador-encabezado h2 {
+    color: var(--rec-texto);
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+}
+
+.bsi-buscador-encabezado p {
+    color: var(--rec-secundario);
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* CAMPO DE BÚSQUEDA */
+
+.bsi-buscador-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.bsi-buscador-campo label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--rec-texto);
+}
+
+#bsi-buscar-recurso {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid var(--rec-borde);
+    border-radius: 12px;
+    background: var(--rec-fondo);
+    color: var(--rec-texto);
+    padding: 19px 22px;
+    font-family: inherit;
+    font-size: 1rem;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+#bsi-buscar-recurso::placeholder {
+    color: var(--rec-secundario);
+}
+
+#bsi-buscar-recurso:focus {
+    border-color: var(--rec-cian);
+    box-shadow: 0 0 0 3px rgba(34, 211, 238, 0.12);
+}
+
+/* CONTENEDOR DE FILTROS */
+
+.bsi-filtros-recursos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES DE CATEGORÍAS */
+
+.bsi-filtro {
+    padding: 12px 22px;
+    border: 1px solid var(--rec-borde);
+    border-radius: 30px;
+    background: var(--rec-fondo);
+    color: var(--rec-texto);
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.bsi-filtro:hover {
+    border-color: var(--rec-cian);
+    color: var(--rec-cian);
+}
+
+.bsi-filtro.activo {
+    background: #22d3ee;
+    color: #0b1220;
+    border-color: #22d3ee;
+}
+
+/* INFORMACIÓN DE RESULTADOS */
+
+.bsi-buscador-informacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rec-borde);
+}
+
+#bsi-contador-recursos {
+    color: var(--rec-cian);
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* BOTÓN RESTABLECER */
+
+.bsi-restablecer {
+    padding: 11px 18px;
+    background: transparent;
+    color: var(--rec-texto);
+    border: 1px solid var(--rec-borde);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+.bsi-restablecer:hover {
+    border-color: var(--rec-cian);
+    color: var(--rec-cian);
+}
+
+/* MENSAJE SIN RESULTADOS */
+
+.bsi-sin-resultados {
+    padding: 45px 20px 25px;
+    text-align: center;
+}
+
+.bsi-sin-resultados span {
+    display: block;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.bsi-sin-resultados h3 {
+    color: var(--rec-texto);
+    font-size: 1.4rem;
+    margin-bottom: 12px;
+}
+
+.bsi-sin-resultados p {
+    color: var(--rec-secundario);
+    line-height: 1.7;
+    margin-bottom: 22px;
+}
+
+/* OCULTAR RECURSOS Y SECCIONES FILTRADOS */
+
+.bsi-recurso-oculto,
+.bsi-seccion-oculta,
+.bsi-sin-resultados[hidden] {
+    display: none !important;
+}
+
+/* ACCESIBILIDAD */
+
+.bsi-filtro:focus-visible,
+.bsi-restablecer:focus-visible {
+    outline: 2px solid var(--rec-cian);
+    outline-offset: 4px;
+}
+
+/* MODO CLARO */
+
+html[data-theme="light"] .bsi-filtro.activo {
+    background: #0891b2;
+    border-color: #0891b2;
+    color: #ffffff;
+}
+
+/* RESPONSIVE - TABLETAS */
+
+@media (max-width: 900px) {
+    .bsi-buscador-panel {
+        padding: 25px;
+    }
+
+    .bsi-filtros-recursos {
+        gap: 10px;
+    }
+
+    .bsi-filtro {
+        padding: 10px 18px;
+    }
+}
+
+/* RESPONSIVE - MÓVILES */
+
+@media (max-width: 600px) {
+    .bsi-buscador-panel {
+        padding: 20px;
+        margin: 20px 0 30px;
+    }
+
+    .bsi-buscador-encabezado h2 {
+        font-size: 1.35rem;
+    }
+
+    .bsi-filtros-recursos {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .bsi-filtro {
+        width: 100%;
+        padding: 12px 8px;
+        font-size: 0.85rem;
+    }
+
+    .bsi-buscador-informacion {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .bsi-restablecer {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .bsi-sin-resultados {
+        padding: 30px 10px 15px;
+    }
+}
+
+/* REDUCCIÓN DE MOVIMIENTO */
+
+@media (prefers-reduced-motion: reduce) {
+    .bsi-filtro,
+    .bsi-restablecer,
+    #bsi-buscar-recurso {
+        transition: none;
+    }
+}

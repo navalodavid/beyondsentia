@@ -1,0 +1,1663 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta
+            name="description"
+            content="Inteligencia emocional | BeyondSentIA"
+        />
+
+        <title>Sentir | BeyondSentIA</title>
+
+        <link rel="stylesheet" href="css/estilos.css" />
+        <link rel="stylesheet" href="css/temas.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="css/modulos.css" />
+        <link rel="stylesheet" href="css/actividades.css" />
+        <link rel="stylesheet" href="css/progreso.css" />
+
+        <script src="js/main.js" defer></script>
+        <script src="js/actividades.js" defer></script>
+        <script src="js/progreso.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#contenido"> Saltar al contenido </a>
+
+        <header class="header">
+            <div class="contenedor navbar">
+                <a href="index.html" class="logo">
+                    Beyond<span class="sent">Sent</span
+                    ><span class="ia">IA</span>
+                </a>
+
+                <nav
+                    class="nav-menu"
+                    id="navMenu"
+                    aria-label="Navegacion principal"
+                >
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#modulos" class="activo">Aprender</a>
+                    <a href="laboratorio.html">Laboratorio</a>
+                    <a href="evaluacion.html">Evaluación</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="nosotros.html">Nosotros</a>
+                </nav>
+
+                <div class="nav-acciones">
+                    <button
+                        id="btnTema"
+                        class="btn-icono"
+                        aria-label="Activar modo claro"
+                        type="button"
+                    >
+                        &#9728;
+                    </button>
+
+                    <button
+                        id="btnMenu"
+                        class="btn-icono btn-menu"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="navMenu"
+                        type="button"
+                    >
+                        &#9776;
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="contenido" class="pagina-modulo modulo-sentir">
+            <!-- ======================================
+         01. PORTADA DEL MÓDULO
+    ======================================= -->
+
+            <section class="modulo-hero">
+                <div class="contenedor modulo-hero-grid">
+                    <div class="modulo-hero-contenido">
+                        <a href="index.html#modulos" class="ruta-modulo">
+                            Inicio / Aprender / Sentir
+                        </a>
+
+                        <p class="etiqueta">MÓDULO 02 · PSICOLOGÍA</p>
+
+                        <h1>Sentir<span>.</span></h1>
+
+                        <h2>Inteligencia emocional</h2>
+
+                        <p>
+                            Descubre el valor de tus emociones y desarrolla
+                            habilidades para comprenderte a ti mismo,
+                            relacionarte con los demás y afrontar los desafíos
+                            de un mundo cada vez más digital.
+                        </p>
+
+                        <div class="modulo-informacion">
+                            <span>Nivel: Educación Media</span>
+
+                            <span>Duración estimada: 25 minutos</span>
+                        </div>
+
+                        <a href="#objetivos" class="btn btn-primario">
+                            Iniciar aprendizaje →
+                        </a>
+                    </div>
+
+                    <div class="modulo-visual" aria-hidden="true">
+                        <div class="modulo-circulo">
+                            <svg
+                                class="icono-emocional"
+                                viewBox="0 0 100 100"
+                                fill="none"
+                                xmlns="http://www.w3.org/2000/svg"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    class="corazon-emocional"
+                                    d="M50 82
+           C35 69 12 53 12 33
+           C12 10 38 6 50 27
+           C62 6 88 10 88 33
+           C88 53 65 69 50 82Z"
+                                    fill="currentColor"
+                                    fill-opacity="0.12"
+                                    stroke="currentColor"
+                                    stroke-width="3"
+                                    stroke-linejoin="round"
+                                />
+
+                                <path
+                                    class="pulso-emocional"
+                                    d="M12 45
+           H31
+           L40 31
+           L51 61
+           L62 39
+           L70 45
+           H88"
+                                    stroke="currentColor"
+                                    stroke-width="3"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="seccion-progreso">
+                <div class="contenedor">
+                    <div
+                        class="panel-progreso"
+                        id="panelProgresoModulo"
+                        data-modulo="sentir"
+                    >
+                        >
+                        <!-- ENCABEZADO -->
+
+                        <div class="panel-progreso-encabezado">
+                            <div
+                                class="panel-progreso-icono"
+                                aria-hidden="true"
+                            >
+                                &#8599;
+                            </div>
+
+                            <div class="panel-progreso-titulo">
+                                <span class="etiqueta"> MI APRENDIZAJE </span>
+
+                                <h2>Tu progreso en Sentir</h2>
+
+                                <p>Inteligencia emocional</p>
+                            </div>
+
+                            <span
+                                id="panelEstadoModulo"
+                                class="estado-modulo pendiente"
+                            >
+                                Pendiente
+                            </span>
+                        </div>
+
+                        <!-- ESTADÍSTICAS -->
+
+                        <div class="panel-progreso-datos">
+                            <article class="panel-progreso-dato">
+                                <span>Mejor puntuación</span>
+
+                                <strong id="panelMejorNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Última puntuación</span>
+
+                                <strong id="panelUltimaNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Intentos realizados</span>
+
+                                <strong id="panelIntentos"> 0 </strong>
+
+                                <small>Actividades finalizadas</small>
+                            </article>
+                        </div>
+
+                        <!-- BARRA DE RENDIMIENTO -->
+
+                        <div class="panel-progreso-info">
+                            <span>Mejor rendimiento</span>
+
+                            <strong id="panelPorcentaje"> 0% </strong>
+                        </div>
+
+                        <div
+                            id="panelBarraContenedor"
+                            class="panel-progreso-barra"
+                            role="progressbar"
+                            aria-label="Mejor rendimiento del módulo"
+                            aria-valuemin="0"
+                            aria-valuemax="100"
+                            aria-valuenow="0"
+                        >
+                            <div id="panelBarraRelleno"></div>
+                        </div>
+
+                        <!-- MENSAJE DEL SISTEMA -->
+
+                        <div
+                            class="panel-progreso-mensaje"
+                            role="status"
+                            aria-live="polite"
+                        >
+                            <p id="panelMensajeProgreso">
+                                Realiza la actividad formativa para comenzar.
+                            </p>
+                        </div>
+
+                        <p
+                            id="panelUltimaActividad"
+                            class="panel-progreso-fecha"
+                        >
+                            Todavía no hay actividades registradas.
+                        </p>
+
+                        <div class="panel-progreso-pie">
+                            <small id="panelNotaAlmacenamiento">
+                                Tu progreso se almacena en este navegador.
+                            </small>
+
+                            <a href="#actividad" class="btn btn-secundario">
+                                Ir a la actividad →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         02. ÍNDICE DEL MÓDULO
+    ======================================= -->
+
+            <nav class="indice-modulo" aria-label="Contenido del módulo Sentir">
+                <div class="contenedor">
+                    <a href="#objetivos">Objetivos</a>
+
+                    <a href="#concepto">Concepto</a>
+
+                    <a href="#dimensiones">Dimensiones</a>
+
+                    <a href="#autoconocimiento">Autoconocimiento</a>
+
+                    <a href="#autorregulacion">Autorregulación</a>
+
+                    <a href="#motivacion">Motivación</a>
+
+                    <a href="#empatia">Empatía</a>
+
+                    <a href="#habilidades-sociales">Habilidades sociales</a>
+
+                    <a href="#entornos-digitales">Entornos digitales</a>
+
+                    <a href="#multimedia">Multimedia</a>
+
+                    <a href="#actividad">Actividad</a>
+                </div>
+            </nav>
+
+            <!-- ======================================
+         03. OBJETIVOS DE APRENDIZAJE
+    ======================================= -->
+
+            <section class="seccion" id="objetivos">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 01 · APRENDIZAJE </span>
+
+                        <h2>Objetivos de aprendizaje</h2>
+
+                        <p>Al finalizar este módulo serás capaz de:</p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <ul class="lista-aprendizaje">
+                            <li>
+                                Comprender el concepto de inteligencia
+                                emocional.
+                            </li>
+
+                            <li>
+                                Reconocer las emociones propias y comprender su
+                                influencia en el comportamiento.
+                            </li>
+
+                            <li>
+                                Aplicar estrategias saludables de
+                                autorregulación emocional.
+                            </li>
+
+                            <li>
+                                Desarrollar la empatía y las habilidades de
+                                comunicación.
+                            </li>
+
+                            <li>
+                                Promover relaciones respetuosas en los entornos
+                                presenciales y digitales.
+                            </li>
+
+                            <li>
+                                Diferenciar las capacidades emocionales humanas
+                                de las respuestas generadas por sistemas de
+                                inteligencia artificial.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         04. CONCEPTO DE INTELIGENCIA EMOCIONAL
+    ======================================= -->
+
+            <section class="seccion" id="concepto">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 02 · CONOCE </span>
+
+                        <h2>¿Qué es la inteligencia emocional?</h2>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            La inteligencia emocional es un conjunto de
+                            capacidades relacionadas con la identificación,
+                            comprensión y regulación de las emociones propias y
+                            ajenas.
+                        </p>
+
+                        <p>
+                            Estas capacidades nos ayudan a interpretar nuestras
+                            experiencias, tomar decisiones, afrontar situaciones
+                            difíciles y establecer relaciones saludables con
+                            otras personas.
+                        </p>
+
+                        <p>
+                            Los investigadores Peter Salovey y John Mayer
+                            formularon un modelo de inteligencia emocional
+                            centrado en las capacidades para percibir, utilizar,
+                            comprender y regular las emociones.
+                        </p>
+
+                        <p>
+                            Posteriormente, Daniel Goleman contribuyó a
+                            popularizar el concepto mediante un enfoque que
+                            incorpora competencias personales y sociales.
+                        </p>
+
+                        <aside class="dato-destacado">
+                            <h3>¿Sabías que?</h3>
+
+                            <p>
+                                Tener inteligencia emocional no significa estar
+                                feliz todo el tiempo. Significa aprender a
+                                reconocer nuestras emociones y responder ante
+                                ellas de manera saludable y responsable.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         05. DIMENSIONES DE LA IE
+    ======================================= -->
+
+            <section class="seccion" id="dimensiones">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 03 · EXPLORA </span>
+
+                        <h2>Dimensiones de la inteligencia emocional</h2>
+
+                        <p>
+                            Una forma de estudiar la inteligencia emocional es
+                            mediante las cinco dimensiones popularizadas por
+                            Daniel Goleman.
+                        </p>
+                    </div>
+
+                    <div class="aplicaciones-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                🧠
+                            </span>
+
+                            <h3>Autoconocimiento</h3>
+
+                            <p>
+                                Reconocer nuestras emociones, fortalezas,
+                                limitaciones y reacciones.
+                            </p>
+
+                            <a href="#autoconocimiento" class="enlace-modulo">
+                                Aprender más →
+                            </a>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                🛡️
+                            </span>
+
+                            <h3>Autorregulación</h3>
+
+                            <p>
+                                Gestionar nuestras emociones y responder de
+                                manera reflexiva ante diferentes situaciones.
+                            </p>
+
+                            <a href="#autorregulacion" class="enlace-modulo">
+                                Aprender más →
+                            </a>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                🎯
+                            </span>
+
+                            <h3>Motivación</h3>
+
+                            <p>
+                                Orientar nuestros esfuerzos hacia objetivos
+                                personales y superar dificultades mediante la
+                                perseverancia.
+                            </p>
+
+                            <a href="#motivacion" class="enlace-modulo">
+                                Aprender más →
+                            </a>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                🤝
+                            </span>
+
+                            <h3>Empatía</h3>
+
+                            <p>
+                                Comprender las emociones, experiencias y
+                                perspectivas de otras personas.
+                            </p>
+
+                            <a href="#empatia" class="enlace-modulo">
+                                Aprender más →
+                            </a>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                👥
+                            </span>
+
+                            <h3>Habilidades sociales</h3>
+
+                            <p>
+                                Comunicarnos respetuosamente, colaborar y
+                                resolver conflictos de manera constructiva.
+                            </p>
+
+                            <a
+                                href="#habilidades-sociales"
+                                class="enlace-modulo"
+                            >
+                                Aprender más →
+                            </a>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion" aria-hidden="true">
+                                📱
+                            </span>
+
+                            <h3>Aplicación digital</h3>
+
+                            <p>
+                                Aplicar nuestras habilidades emocionales al uso
+                                responsable de las redes sociales y la
+                                tecnología.
+                            </p>
+
+                            <a href="#entornos-digitales" class="enlace-modulo">
+                                Aprender más →
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         06. AUTOCONOCIMIENTO EMOCIONAL
+    ======================================= -->
+
+            <section class="seccion" id="autoconocimiento">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 04 · RECONOCE </span>
+
+                        <h2>Autoconocimiento emocional</h2>
+
+                        <p>
+                            El primer paso para gestionar nuestras emociones es
+                            aprender a reconocerlas.
+                        </p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            El autoconocimiento emocional consiste en
+                            identificar lo que sentimos, comprender las posibles
+                            causas de nuestras emociones y reconocer cómo
+                            influyen en nuestras decisiones.
+                        </p>
+
+                        <h3>Preguntas para conocerte mejor</h3>
+
+                        <ul class="lista-aprendizaje">
+                            <li>¿Qué emoción estoy experimentando?</li>
+
+                            <li>¿Qué situación pudo provocarla?</li>
+
+                            <li>¿Cómo se manifiesta en mi cuerpo?</li>
+
+                            <li>¿Cómo influye en mi comportamiento?</li>
+
+                            <li>¿Qué necesito en este momento?</li>
+                        </ul>
+
+                        <aside class="dato-destacado">
+                            <h3>Ejemplo cotidiano</h3>
+
+                            <p>
+                                Antes de una exposición escolar, puedes sentir
+                                nerviosismo. Reconocer esa emoción te permite
+                                prepararte, practicar y buscar estrategias para
+                                afrontar la situación.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         07. AUTORREGULACIÓN EMOCIONAL
+    ======================================= -->
+
+            <section class="seccion" id="autorregulacion">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 05 · GESTIONA </span>
+
+                        <h2>Autorregulación emocional</h2>
+
+                        <p>
+                            No siempre podemos elegir lo que sentimos, pero
+                            podemos aprender a gestionar nuestras respuestas.
+                        </p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            La autorregulación emocional implica gestionar
+                            nuestras reacciones de manera consciente, sin negar
+                            ni reprimir necesariamente lo que sentimos.
+                        </p>
+
+                        <p>
+                            Ante una situación difícil, podemos aplicar una
+                            estrategia sencilla de cuatro pasos:
+                        </p>
+                    </div>
+
+                    <div class="proceso-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">01</span>
+
+                            <h3>Detente</h3>
+
+                            <p>
+                                Evita responder inmediatamente cuando
+                                experimentes una emoción intensa.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">02</span>
+
+                            <h3>Respira</h3>
+
+                            <p>
+                                Realiza respiraciones lentas y permite que
+                                disminuya la tensión del momento.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">03</span>
+
+                            <h3>Reflexiona</h3>
+
+                            <p>
+                                Identifica lo que sientes y considera las
+                                consecuencias de tus posibles respuestas.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="paso-numero">04</span>
+
+                            <h3>Actúa</h3>
+
+                            <p>
+                                Elige una respuesta respetuosa, segura y
+                                coherente con tus valores.
+                            </p>
+                        </article>
+                    </div>
+
+                    <aside class="dato-destacado">
+                        <h3>Recuerda</h3>
+
+                        <p>
+                            Pedir ayuda a una persona de confianza, a un docente
+                            o a un profesional también es una estrategia válida
+                            cuando una situación emocional resulta difícil de
+                            manejar.
+                        </p>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- ======================================
+         08. MOTIVACIÓN PERSONAL
+    ======================================= -->
+
+            <section class="seccion" id="motivacion">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 06 · SUPÉRATE </span>
+
+                        <h2>Motivación personal</h2>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            La motivación nos impulsa a iniciar actividades,
+                            mantener nuestros esfuerzos y avanzar hacia
+                            objetivos significativos.
+                        </p>
+
+                        <p>
+                            Dentro del enfoque de competencias emocionales, la
+                            motivación personal se relaciona con la
+                            perseverancia, la iniciativa y la capacidad de
+                            afrontar dificultades.
+                        </p>
+
+                        <h3>¿Cómo fortalecer tu motivación?</h3>
+
+                        <ul class="lista-aprendizaje">
+                            <li>Establece objetivos claros y alcanzables.</li>
+
+                            <li>
+                                Divide las tareas grandes en pequeños pasos.
+                            </li>
+
+                            <li>Reconoce tus avances y esfuerzos.</li>
+
+                            <li>Aprende de los errores sin desvalorizarte.</li>
+
+                            <li>Busca apoyo cuando lo necesites.</li>
+                        </ul>
+
+                        <aside class="dato-destacado">
+                            <h3>Reflexión</h3>
+
+                            <p>
+                                Obtener una calificación baja no define tus
+                                capacidades. Puedes identificar qué necesitas
+                                mejorar, establecer una estrategia y volver a
+                                intentarlo.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         09. EMPATÍA
+    ======================================= -->
+
+            <section class="seccion" id="empatia">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 07 · COMPRENDE </span>
+
+                        <h2>Empatía: comprender a los demás</h2>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            La empatía es la capacidad de comprender las
+                            emociones y perspectivas de otras personas,
+                            considerando sus experiencias y circunstancias.
+                        </p>
+
+                        <p>
+                            Ser empático no significa estar de acuerdo con todo
+                            lo que otra persona piensa o hace. Implica escuchar,
+                            intentar comprender su experiencia y responder con
+                            respeto.
+                        </p>
+
+                        <h3>Acciones que fortalecen la empatía</h3>
+
+                        <ul class="lista-aprendizaje">
+                            <li>Escuchar atentamente sin interrumpir.</li>
+
+                            <li>Evitar juzgar apresuradamente.</li>
+
+                            <li>
+                                Preguntar cómo se siente la otra persona sin
+                                presionarla.
+                            </li>
+
+                            <li>
+                                Respetar opiniones y experiencias diferentes.
+                            </li>
+
+                            <li>Ofrecer apoyo cuando sea apropiado.</li>
+                        </ul>
+
+                        <aside class="dato-destacado">
+                            <h3>Ejemplo práctico</h3>
+
+                            <p>
+                                Un compañero obtiene una mala calificación. En
+                                lugar de burlarte o minimizar su tristeza,
+                                puedes escucharlo y preguntarle si necesita
+                                ayuda para estudiar.
+                            </p>
+                        </aside>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         10. HABILIDADES SOCIALES
+    ======================================= -->
+
+            <section class="seccion" id="habilidades-sociales">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 08 · CONVIVE </span>
+
+                        <h2>Habilidades sociales</h2>
+
+                        <p>
+                            Aprender a convivir es tan importante como adquirir
+                            conocimientos académicos.
+                        </p>
+                    </div>
+
+                    <div class="aplicaciones-grid">
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">01</span>
+
+                            <h3>Comunicación asertiva</h3>
+
+                            <p>
+                                Expresar nuestras ideas, necesidades y emociones
+                                de manera clara y respetuosa.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">02</span>
+
+                            <h3>Escucha activa</h3>
+
+                            <p>
+                                Prestar atención a los demás y procurar
+                                comprender lo que desean comunicar.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">03</span>
+
+                            <h3>Trabajo colaborativo</h3>
+
+                            <p>
+                                Compartir responsabilidades, respetar diferentes
+                                ideas y alcanzar objetivos comunes.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">04</span>
+
+                            <h3>Resolución de conflictos</h3>
+
+                            <p>
+                                Buscar soluciones constructivas mediante el
+                                diálogo y el respeto mutuo.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">05</span>
+
+                            <h3>Respeto y tolerancia</h3>
+
+                            <p>
+                                Reconocer la dignidad de las personas y valorar
+                                sus diferencias.
+                            </p>
+                        </article>
+
+                        <article class="tarjeta-contenido">
+                            <span class="icono-aplicacion">06</span>
+
+                            <h3>Establecimiento de límites</h3>
+
+                            <p>
+                                Comunicar nuestros límites personales y respetar
+                                los límites de los demás.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         11. INTELIGENCIA EMOCIONAL DIGITAL
+    ======================================= -->
+
+            <section class="seccion" id="entornos-digitales">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 09 · CONECTA </span>
+
+                        <h2>
+                            Inteligencia emocional en los entornos digitales
+                        </h2>
+
+                        <p>
+                            Nuestras emociones también influyen en la manera en
+                            que utilizamos la tecnología.
+                        </p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <p>
+                            Las redes sociales, los videojuegos, los chats y las
+                            herramientas de inteligencia artificial forman parte
+                            de nuestra vida cotidiana.
+                        </p>
+
+                        <p>
+                            Aplicar habilidades emocionales en estos espacios
+                            nos ayuda a comunicarnos de manera responsable,
+                            reconocer situaciones de riesgo y construir
+                            relaciones digitales saludables.
+                        </p>
+                    </div>
+
+                    <div class="comparacion-grid">
+                        <article class="bloque-contenido beneficios">
+                            <h3>Prácticas saludables</h3>
+
+                            <ul>
+                                <li>
+                                    Pensar antes de publicar o responder un
+                                    mensaje.
+                                </li>
+
+                                <li>
+                                    Respetar las emociones y opiniones de los
+                                    demás.
+                                </li>
+
+                                <li>
+                                    Establecer límites en el uso de la
+                                    tecnología.
+                                </li>
+
+                                <li>
+                                    Pedir ayuda ante situaciones de acoso
+                                    digital.
+                                </li>
+
+                                <li>
+                                    Mantener relaciones y actividades
+                                    significativas fuera de Internet.
+                                </li>
+                            </ul>
+                        </article>
+
+                        <article class="bloque-contenido riesgos">
+                            <h3>Conductas que debemos evitar</h3>
+
+                            <ul>
+                                <li>
+                                    Publicar mensajes ofensivos impulsados por
+                                    el enojo.
+                                </li>
+
+                                <li>
+                                    Compararnos constantemente con otras
+                                    personas.
+                                </li>
+
+                                <li>
+                                    Participar en situaciones de ciberacoso.
+                                </li>
+
+                                <li>
+                                    Compartir información privada sin considerar
+                                    sus consecuencias.
+                                </li>
+
+                                <li>
+                                    Sustituir completamente las relaciones
+                                    humanas por interacciones con máquinas.
+                                </li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <aside class="dato-destacado">
+                        <h3>Inteligencia artificial y emociones</h3>
+
+                        <p>
+                            Algunos sistemas de inteligencia artificial pueden
+                            analizar expresiones, textos y otras señales
+                            relacionadas con las emociones. También pueden
+                            generar respuestas que parecen empáticas.
+                        </p>
+
+                        <p>
+                            Sin embargo, reconocer patrones emocionales o
+                            producir respuestas empáticas no demuestra que estos
+                            sistemas experimenten emociones de la misma manera
+                            que los seres humanos.
+                        </p>
+
+                        <p>
+                            Además, sus interpretaciones pueden ser incorrectas,
+                            porque las emociones dependen del contexto, la
+                            cultura y las experiencias individuales.
+                        </p>
+                    </aside>
+                </div>
+            </section>
+
+            <!-- ======================================
+         12. RECURSOS MULTIMEDIA
+    ======================================= -->
+
+            <section class="seccion" id="multimedia">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 10 · DESCUBRE </span>
+
+                        <h2>Aprende con recursos multimedia</h2>
+
+                        <p>
+                            Explora diferentes materiales para fortalecer tus
+                            habilidades emocionales.
+                        </p>
+                    </div>
+
+                    <div class="recursos-grid">
+                        <!-- RECURSO 01: INFOGRAFÍA EDUCATIVA -->
+
+                        <article class="tarjeta-contenido">
+                            <span class="etiqueta"> RECURSO 01 · VISUAL </span>
+
+                            <h3>
+                                Las cinco dimensiones de la inteligencia
+                                emocional
+                            </h3>
+
+                            <p>
+                                Aprende a reconocer, comprender y gestionar tus
+                                emociones mediante esta infografía educativa.
+                            </p>
+
+                            <!-- IMAGEN EDUCATIVA -->
+
+                            <figure class="figura-recurso">
+                                <a
+                                    href="assets/img/infografia-ie.png"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ampliar la infografía de inteligencia emocional"
+                                >
+                                    <img
+                                        src="assets/img/infografia-ie.png"
+                                        class="recurso-imagen"
+                                        alt="Infografía sobre autoconocimiento,
+                     autorregulación, motivación, empatía
+                     y habilidades sociales, con recomendaciones
+                     para aplicar estas capacidades al mundo digital."
+                                        width="1086"
+                                        height="1448"
+                                        loading="lazy"
+                                    />
+                                </a>
+
+                                <figcaption>
+                                    Figura 2. Las cinco dimensiones de la
+                                    inteligencia emocional.
+                                </figcaption>
+                            </figure>
+
+                            <!-- ACCIONES DEL RECURSO -->
+
+                            <div class="acciones-recurso">
+                                <a
+                                    href="assets/img/infografia-ie.png"
+                                    class="btn btn-primario"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Ampliar imagen ↗
+                                </a>
+
+                                <a
+                                    href="assets/img/infografia-ie.png"
+                                    class="btn btn-secundario"
+                                    download="BeyondSentIA-Infografia-IE.png"
+                                >
+                                    Descargar infografía ↓
+                                </a>
+                            </div>
+
+                            <!-- CRÉDITOS DEL RECURSO -->
+
+                            <p class="credito-recurso">
+                                Elaboración del equipo BeyondSentIA (2026), y
+                                contenido basado en el enfoque de Daniel Goleman
+                                (1995).
+                            </p>
+
+                            <!-- PREGUNTA DE REFLEXIÓN -->
+
+                            <aside class="pregunta-recurso">
+                                <h4>Reflexiona</h4>
+
+                                <p>
+                                    ¿Cuál de las cinco dimensiones de la
+                                    inteligencia emocional consideras que
+                                    necesitas fortalecer y cómo podrías
+                                    aplicarla en tu vida cotidiana?
+                                </p>
+                            </aside>
+                        </article>
+
+                        <!-- FIN DEL RECURSO 01 -->
+
+                        <!-- RECURSO 02: VIDEO EDUCATIVO -->
+
+                        <article class="tarjeta-contenido">
+                            <span class="etiqueta">
+                                RECURSO 02 · AUDIOVISUAL
+                            </span>
+
+                            <h3>La importancia de la inteligencia emocional</h3>
+
+                            <p>
+                                Descubre junto a Daniel Goleman cómo la
+                                inteligencia emocional contribuye al
+                                aprendizaje, la empatía, el autocontrol y las
+                                relaciones humanas.
+                            </p>
+
+                            <!-- REPRODUCTOR DE VIDEO -->
+
+                            <div class="video-contenedor">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/k6Op1gHtdoo"
+                                    title="Los beneficios de la inteligencia emocional para nuestros hijos | Daniel Goleman"
+                                    loading="lazy"
+                                    allow="
+                                        accelerometer;
+                                        autoplay;
+                                        clipboard-write;
+                                        encrypted-media;
+                                        gyroscope;
+                                        picture-in-picture;
+                                        web-share;
+                                    "
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allowfullscreen
+                                >
+                                </iframe>
+                            </div>
+
+                            <!-- ACCIONES DEL RECURSO -->
+
+                            <div class="acciones-recurso">
+                                <a
+                                    href="https://www.youtube.com/watch?v=k6Op1gHtdoo"
+                                    class="btn btn-secundario"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    Ver en YouTube ↗
+                                </a>
+                            </div>
+
+                            <!-- CRÉDITOS DEL VIDEO -->
+
+                            <p class="credito-recurso">
+                                Fuente: Aprendemos Juntos BBVA (2018). Los
+                                beneficios de la inteligencia emocional para
+                                nuestros hijos. Daniel Goleman.
+                            </p>
+
+                            <!-- ACTIVIDAD DE REFLEXIÓN -->
+
+                            <aside class="pregunta-recurso">
+                                <h4>Observa y reflexiona</h4>
+
+                                <p>
+                                    Después de observar el video, reflexiona
+                                    sobre las siguientes preguntas:
+                                </p>
+
+                                <ol class="lista-aprendizaje">
+                                    <li>
+                                        ¿Por qué es importante desarrollar la
+                                        inteligencia emocional desde la
+                                        infancia?
+                                    </li>
+
+                                    <li>
+                                        ¿Cómo contribuyen la atención y el
+                                        autocontrol al aprendizaje?
+                                    </li>
+
+                                    <li>
+                                        ¿Cómo puedes aplicar la empatía en tus
+                                        relaciones escolares y digitales?
+                                    </li>
+                                </ol>
+                            </aside>
+                        </article>
+
+                        <!-- FIN DEL RECURSO 02 -->
+
+                        <article class="tarjeta-contenido">
+                            <span class="etiqueta">
+                                RECURSO 03 · AUDITIVO
+                            </span>
+
+                            <h3>Podcast educativo</h3>
+
+                            <p>
+                                Escucha una reflexión sobre la empatía, las
+                                emociones y las relaciones humanas.
+                            </p>
+
+                            <audio
+                                controls
+                                preload="none"
+                                class="podcast-reproductor"
+                            >
+                                <source
+                                    src="assets/audio/podcast-sentir.mp3"
+                                    type="audio/mpeg"
+                                />
+                                Tu navegador no admite la reproducción de audio.
+                            </audio>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         13. ACTIVIDAD FORMATIVA
+    ======================================= -->
+
+            <section class="seccion" id="actividad">
+                <div class="contenedor">
+                    <div class="encabezado-seccion">
+                        <span class="etiqueta"> 11 · APLICA </span>
+
+                        <h2>Conecta con tus emociones</h2>
+
+                        <p>
+                            Aplica los conocimientos adquiridos mediante una
+                            situación cotidiana.
+                        </p>
+                    </div>
+
+                    <div class="bloque-contenido">
+                        <h3>Situación de aprendizaje</h3>
+
+                        <p>
+                            Durante la elaboración de un proyecto escolar en
+                            equipo, un estudiante descubre que sus compañeros
+                            tomaron una decisión sin consultar su opinión.
+                        </p>
+
+                        <p>
+                            Se siente molesto y escribe un mensaje ofensivo en
+                            el grupo de WhatsApp. Antes de enviarlo, decide
+                            detenerse y reflexionar sobre lo que está sintiendo
+                            y las posibles consecuencias de su mensaje.
+                        </p>
+
+                        <h3>Reflexiona:</h3>
+
+                        <ol class="lista-aprendizaje">
+                            <li>
+                                ¿Qué emociones podría estar experimentando el
+                                estudiante?
+                            </li>
+
+                            <li>
+                                ¿Qué estrategia de autorregulación podría
+                                utilizar?
+                            </li>
+
+                            <li>
+                                ¿Cómo podría comunicar su molestia de manera
+                                asertiva?
+                            </li>
+
+                            <li>
+                                ¿De qué manera sus compañeros podrían demostrar
+                                empatía?
+                            </li>
+
+                            <li>
+                                ¿Qué papel podría desempeñar la tecnología para
+                                facilitar una comunicación respetuosa?
+                            </li>
+                        </ol>
+
+                        <p>
+                            Analiza la situación y comparte tus propuestas con
+                            tus compañeros o docente.
+                        </p>
+
+                        <!-- CUESTIONARIO INTERACTIVO PENDIENTE -->
+
+                        <!-- ======================================
+     CUESTIONARIO INTERACTIVO DEL MÓDULO SENTIR
+======================================= -->
+
+                        <div
+                            id="actividadSentir"
+                            class="quiz"
+                            data-modulo="sentir"
+                        >
+                            <!-- ENCABEZADO DEL CUESTIONARIO -->
+
+                            <div class="quiz-encabezado">
+                                <div class="quiz-icono" aria-hidden="true">
+                                    IE
+                                </div>
+
+                                <div>
+                                    <span class="etiqueta">
+                                        EVALUACIÓN FORMATIVA
+                                    </span>
+
+                                    <h3>Conecta con tus emociones</h3>
+
+                                    <p>
+                                        Pon a prueba tus conocimientos sobre
+                                        inteligencia emocional.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- ==================================
+         PANTALLA 01: BIENVENIDA
+    =================================== -->
+
+                            <div id="quizInicio" class="quiz-pantalla">
+                                <h3>¿Estás preparado?</h3>
+
+                                <p>
+                                    Responde cinco preguntas relacionadas con la
+                                    inteligencia emocional y su aplicación en
+                                    situaciones cotidianas.
+                                </p>
+
+                                <div class="quiz-datos">
+                                    <div class="quiz-dato">
+                                        <strong>5</strong>
+
+                                        <span>Preguntas</span>
+                                    </div>
+
+                                    <div class="quiz-dato">
+                                        <strong>100</strong>
+
+                                        <span>Puntos máximos</span>
+                                    </div>
+
+                                    <div class="quiz-dato">
+                                        <strong>80</strong>
+
+                                        <span>Para superar</span>
+                                    </div>
+                                </div>
+
+                                <p>
+                                    Cada respuesta correcta vale 20 puntos.
+                                    Puedes repetir el cuestionario para mejorar
+                                    tu aprendizaje.
+                                </p>
+
+                                <button
+                                    id="btnIniciarQuiz"
+                                    class="btn btn-primario"
+                                    type="button"
+                                >
+                                    Iniciar cuestionario →
+                                </button>
+                            </div>
+
+                            <!-- ==================================
+         PANTALLA 02: PREGUNTAS
+    =================================== -->
+
+                            <div
+                                id="quizPreguntas"
+                                class="quiz-pantalla"
+                                hidden
+                            >
+                                <!-- CONTADOR Y PUNTUACIÓN -->
+
+                                <div class="quiz-progreso-info">
+                                    <span id="quizContador">
+                                        Pregunta 1 de 5
+                                    </span>
+
+                                    <strong id="quizPuntuacion">
+                                        0 puntos
+                                    </strong>
+                                </div>
+
+                                <!-- BARRA DE PROGRESO -->
+
+                                <div
+                                    id="quizBarraContenedor"
+                                    class="quiz-barra-contenedor"
+                                    role="progressbar"
+                                    aria-label="Progreso del cuestionario"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                    aria-valuenow="0"
+                                >
+                                    <div
+                                        id="quizBarraProgreso"
+                                        class="quiz-barra-progreso"
+                                    ></div>
+                                </div>
+
+                                <!-- PREGUNTA ACTUAL -->
+
+                                <h3 id="quizPregunta" tabindex="-1">
+                                    Pregunta del cuestionario
+                                </h3>
+
+                                <!-- OPCIONES DE RESPUESTA -->
+
+                                <fieldset id="quizOpcionesGrupo">
+                                    <legend>Selecciona una respuesta</legend>
+
+                                    <div
+                                        id="quizOpciones"
+                                        class="quiz-opciones"
+                                    >
+                                        <!-- Opciones generadas con JavaScript -->
+                                    </div>
+                                </fieldset>
+
+                                <!-- RETROALIMENTACIÓN -->
+
+                                <div
+                                    id="quizRetroalimentacion"
+                                    class="quiz-retroalimentacion"
+                                    role="status"
+                                    aria-live="polite"
+                                    hidden
+                                >
+                                    <strong id="quizMensaje"></strong>
+
+                                    <p id="quizExplicacion"></p>
+                                </div>
+
+                                <!-- BOTONES DE CONTROL -->
+
+                                <div class="quiz-acciones">
+                                    <button
+                                        id="btnComprobarQuiz"
+                                        class="btn btn-primario"
+                                        type="button"
+                                        disabled
+                                    >
+                                        Comprobar respuesta
+                                    </button>
+
+                                    <button
+                                        id="btnSiguienteQuiz"
+                                        class="btn btn-secundario"
+                                        type="button"
+                                        hidden
+                                    >
+                                        Siguiente pregunta →
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- ==================================
+         PANTALLA 03: RESULTADOS
+    =================================== -->
+
+                            <div
+                                id="quizResultados"
+                                class="quiz-pantalla quiz-resultados"
+                                hidden
+                            >
+                                <span class="etiqueta"> RESULTADO FINAL </span>
+
+                                <h3 id="quizTituloResultado" tabindex="-1">
+                                    Resultado del cuestionario
+                                </h3>
+
+                                <!-- CÍRCULO DE PUNTUACIÓN -->
+
+                                <div
+                                    id="quizCirculoResultado"
+                                    class="quiz-circulo-resultado"
+                                >
+                                    <div class="quiz-circulo-interior">
+                                        <strong id="quizNotaFinal"> 0 </strong>
+
+                                        <span>DE 100 PUNTOS</span>
+                                    </div>
+                                </div>
+
+                                <p id="quizMensajeFinal"></p>
+
+                                <!-- ESTADÍSTICAS -->
+
+                                <div class="quiz-datos">
+                                    <div class="quiz-dato">
+                                        <strong id="quizTotalCorrectas">
+                                            0
+                                        </strong>
+
+                                        <span>Correctas</span>
+                                    </div>
+
+                                    <div class="quiz-dato">
+                                        <strong id="quizTotalIncorrectas">
+                                            0
+                                        </strong>
+
+                                        <span>Incorrectas</span>
+                                    </div>
+                                </div>
+
+                                <!-- INFORMACIÓN DEL PROGRESO -->
+
+                                <div
+                                    class="quiz-progreso-final"
+                                    role="status"
+                                    aria-live="polite"
+                                >
+                                    <p id="quizEstadoProgreso">
+                                        El progreso se actualizará al finalizar
+                                        la actividad.
+                                    </p>
+
+                                    <p id="quizMejorPuntuacion"></p>
+                                </div>
+
+                                <!-- ACCIONES FINALES -->
+
+                                <div class="quiz-acciones">
+                                    <button
+                                        id="btnRepetirQuiz"
+                                        class="btn btn-secundario"
+                                        type="button"
+                                    >
+                                        Repetir cuestionario
+                                    </button>
+
+                                    <a
+                                        href="crear.html"
+                                        class="btn btn-primario"
+                                    >
+                                        Continuar a Crear →
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- FIN DEL CUESTIONARIO INTERACTIVO -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         14. REFLEXIÓN FINAL
+    ======================================= -->
+
+            <section class="seccion">
+                <div class="contenedor">
+                    <div class="laboratorio-banner">
+                        <span class="etiqueta"> MÁS ALLÁ DEL ALGORITMO </span>
+
+                        <h2>
+                            Comprender nuestras emociones también es una forma
+                            de inteligencia.
+                        </h2>
+
+                        <p>
+                            La tecnología puede ayudarnos a resolver problemas,
+                            pero nuestras capacidades emocionales, sociales y
+                            creativas son fundamentales para construir
+                            relaciones significativas y una sociedad más humana.
+                        </p>
+
+                        <p>
+                            Continúa tu recorrido y descubre cómo la creatividad
+                            humana puede complementarse con las herramientas
+                            digitales.
+                        </p>
+
+                        <a href="crear.html" class="btn btn-primario">
+                            Siguiente módulo: Crear →
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ======================================
+         15. NAVEGACIÓN ENTRE MÓDULOS
+    ======================================= -->
+
+            <div class="contenedor navegacion-modulos">
+                <a href="pensar.html" class="btn btn-secundario">
+                    ← Módulo anterior: Pensar
+                </a>
+
+                <a href="index.html#modulos" class="btn btn-secundario">
+                    Todos los módulos
+                </a>
+
+                <a href="crear.html" class="btn btn-primario">
+                    Siguiente: Crear →
+                </a>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="contenedor footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        Beyond<span class="sent">Sent</span
+                        ><span class="ia">IA</span>
+                    </a>
+
+                    <p>Más allá del algoritmo.</p>
+
+                    <p>
+                        Pensar &middot; Sentir &middot; Crear &middot; Conectar
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+
+                    <a href="pensar.html">Inteligencia artificial</a>
+
+                    <a href="sentir.html">Inteligencia emocional</a>
+
+                    <a href="crear.html">Creatividad y diseño</a>
+
+                    <a href="conectar.html">IA vs. IE</a>
+                </div>
+
+                <div>
+                    <h3>Proyecto académico</h3>
+
+                    <p>Universidad del Istmo</p>
+
+                    <p>David &middot; Ismael &middot; Melissa</p>
+
+                    <a href="nosotros.html">Conoce al equipo</a>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <p>
+                    &copy; 2026 BeyondSentIA | Proyecto educativo universitario.
+                </p>
+            </div>
+        </footer>
+
+        <button
+            id="btnArriba"
+            class="btn-arriba"
+            aria-label="Volver arriba"
+            type="button"
+            hidden
+        >
+            &uarr;
+        </button>
+    </body>
+</html>

@@ -1,0 +1,1089 @@
+/* ==================================================
+   BEYONDSENTIA
+   PÁGINA NOSOTROS
+================================================== */
+
+/* 01. VARIABLES DE IDENTIDAD VISUAL */
+
+.nosotros-pagina {
+    --nos-fondo: #0b1120;
+    --nos-superficie: #111b2c;
+    --nos-tarjeta: #151f30;
+    --nos-borde: #2c394e;
+    --nos-texto: #f1f5f9;
+    --nos-secundario: #a8b6ca;
+
+    --nos-cian: #22d3ee;
+    --nos-rosa: #f472b6;
+    --nos-violeta: #c084fc;
+    --nos-verde: #2dd4bf;
+    --nos-dorado: #fbbf24;
+
+    color: var(--nos-texto);
+}
+
+.nosotros-pagina * {
+    box-sizing: border-box;
+}
+
+/* 02. MODO CLARO */
+
+html[data-theme="light"] .nosotros-pagina {
+    --nos-fondo: #f1f5f9;
+    --nos-superficie: #f8fafc;
+    --nos-tarjeta: #ffffff;
+    --nos-borde: #d8e1ec;
+    --nos-texto: #0f172a;
+    --nos-secundario: #475569;
+
+    --nos-cian: #0e7490;
+    --nos-rosa: #be185d;
+    --nos-violeta: #7e22ce;
+    --nos-verde: #0f766e;
+    --nos-dorado: #92400e;
+}
+
+/* 03. CONTENEDORES GENERALES */
+
+.nosotros-contenedor {
+    width: min(1200px, 100%);
+    margin-inline: auto;
+}
+
+.nosotros-seccion {
+    padding: 65px 25px;
+    scroll-margin-top: 110px;
+}
+
+.nosotros-pagina h1,
+.nosotros-pagina h2,
+.nosotros-pagina h3,
+.nosotros-pagina h4 {
+    color: var(--nos-texto);
+    line-height: 1.3;
+}
+
+.nosotros-pagina p {
+    color: var(--nos-secundario);
+    line-height: 1.8;
+}
+
+.nosotros-encabezado {
+    max-width: 780px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.nosotros-encabezado h2 {
+    font-size: clamp(1.65rem, 3vw, 2.3rem);
+    margin: 0 0 15px;
+}
+
+.nosotros-encabezado p {
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.nosotros-grid-dos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* 04. HERO PRINCIPAL */
+
+.nosotros-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 85px 25px 65px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at 15% 25%,
+            rgba(34, 211, 238, 0.09),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 25%,
+            rgba(192, 132, 252, 0.12),
+            transparent 45%
+        ),
+        var(--nos-fondo);
+
+    border-bottom: 1px solid var(--nos-borde);
+}
+
+.nosotros-etiqueta {
+    display: inline-block;
+    color: var(--nos-cian);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.nosotros-hero h1 {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+    font-size: clamp(2rem, 5vw, 3.8rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.nosotros-hero h1 span {
+    display: block;
+    margin-top: 12px;
+    color: var(--nos-violeta);
+
+    background: linear-gradient(
+        90deg,
+        var(--nos-cian),
+        var(--nos-violeta),
+        var(--nos-rosa)
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.nosotros-introduccion {
+    max-width: 780px;
+    margin: 0 auto 35px;
+    font-size: clamp(1rem, 2vw, 1.15rem);
+}
+
+/* 05. ESPECIALIDADES DEL HERO */
+
+.nosotros-hero-especialidades {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 670px;
+    margin: 40px auto;
+}
+
+.area-informatica {
+    --area-color: var(--nos-cian);
+}
+
+.area-diseno {
+    --area-color: var(--nos-violeta);
+}
+
+.area-psicologia {
+    --area-color: var(--nos-rosa);
+}
+
+.nosotros-area {
+    padding: 15px 8px;
+    text-align: center;
+}
+
+.nosotros-area span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 15px;
+    border: 2px solid var(--area-color);
+    border-radius: 50%;
+    background: var(--nos-tarjeta);
+    font-size: 2.2rem;
+    transition: transform 0.25s ease;
+}
+
+.nosotros-area:hover span {
+    transform: translateY(-5px);
+}
+
+.nosotros-area h3 {
+    margin: 0;
+    color: var(--area-color);
+    font-size: 1rem;
+}
+
+/* 06. BOTONES */
+
+.nosotros-hero-acciones {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+.nosotros-pagina .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 24px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+    text-align: center;
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.nosotros-pagina .btn:hover {
+    transform: translateY(-3px);
+}
+
+.nosotros-pagina .btn-primary {
+    background: #22d3ee;
+    color: #0b1120;
+    border: 1px solid #22d3ee;
+}
+
+.nosotros-pagina .btn-secondary {
+    background: transparent;
+    color: var(--nos-texto);
+    border: 1px solid var(--nos-violeta);
+}
+
+.nosotros-pagina .btn-secondary:hover {
+    background: var(--nos-superficie);
+}
+
+.nosotros-pagina a:focus-visible {
+    outline: 3px solid var(--nos-cian);
+    outline-offset: 5px;
+}
+
+/* 07. CIFRAS DEL PROYECTO */
+
+.nosotros-cifras {
+    padding: 35px 25px;
+    background: var(--nos-superficie);
+    border-bottom: 1px solid var(--nos-borde);
+}
+
+.nosotros-cifras-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.nosotros-cifra {
+    padding: 25px 15px;
+    background: var(--nos-tarjeta);
+    border: 1px solid var(--nos-borde);
+    border-radius: 14px;
+    text-align: center;
+}
+
+.nosotros-cifra strong {
+    display: block;
+    color: var(--nos-cian);
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    font-weight: 800;
+}
+
+.nosotros-cifra p {
+    font-size: 0.95rem;
+    margin: 10px 0 0;
+}
+
+/* 08. HISTORIA Y PROPÓSITO */
+
+.nosotros-historia,
+.nosotros-justificacion {
+    max-width: 1000px;
+    margin-inline: auto;
+    padding: 35px;
+    border: 1px solid var(--nos-borde);
+    border-radius: 18px;
+    background: var(--nos-tarjeta);
+}
+
+.nosotros-historia p,
+.nosotros-justificacion p {
+    margin: 0 0 18px;
+}
+
+.nosotros-historia p:last-child,
+.nosotros-justificacion p:last-child {
+    margin-bottom: 0;
+}
+
+.nosotros-frase {
+    padding: 25px;
+    margin: 30px 0 0;
+    border-left: 4px solid var(--nos-violeta);
+    border-radius: 10px;
+    color: var(--nos-texto);
+    background: var(--nos-fondo);
+    font-size: 1.15rem;
+    font-style: italic;
+    line-height: 1.8;
+}
+
+/* 09. TARJETAS GENERALES */
+
+.nosotros-tarjeta {
+    --tarjeta-color: var(--nos-cian);
+
+    padding: 30px;
+    min-width: 0;
+    background: var(--nos-tarjeta);
+    border: 1px solid var(--nos-borde);
+    border-top: 3px solid var(--tarjeta-color);
+    border-radius: 16px;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.nosotros-tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.nosotros-icono {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 62px;
+    height: 62px;
+    margin-bottom: 18px;
+    border-radius: 14px;
+    background: var(--nos-fondo);
+    border: 1px solid var(--nos-borde);
+    font-size: 1.8rem;
+}
+
+.nosotros-tarjeta h3 {
+    font-size: 1.25rem;
+    margin: 0 0 12px;
+}
+
+.nosotros-tarjeta p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* 10. MISIÓN Y VISIÓN */
+
+.nosotros-identidad {
+    background: var(--nos-superficie);
+}
+
+.tarjeta-mision {
+    --tarjeta-color: var(--nos-cian);
+}
+
+.tarjeta-vision {
+    --tarjeta-color: var(--nos-violeta);
+}
+
+/* 11. OBJETIVOS EDUCATIVOS */
+
+.nosotros-objetivo-general {
+    background: var(--nos-tarjeta);
+    border: 1px solid var(--nos-borde);
+    border-left: 4px solid var(--nos-cian);
+    border-radius: 14px;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.nosotros-objetivo-general h3 {
+    margin: 0 0 12px;
+    color: var(--nos-cian);
+    font-size: 1.3rem;
+}
+
+.nosotros-objetivo-general p {
+    margin: 0;
+}
+
+.nosotros-objetivos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.objetivo-pensar {
+    --tarjeta-color: var(--nos-cian);
+}
+
+.objetivo-sentir {
+    --tarjeta-color: var(--nos-rosa);
+}
+
+.objetivo-crear {
+    --tarjeta-color: var(--nos-violeta);
+}
+
+.objetivo-conectar {
+    --tarjeta-color: var(--nos-verde);
+}
+
+/* 12. FUNDAMENTO PEDAGÓGICO */
+
+.nosotros-pedagogia {
+    background: var(--nos-superficie);
+}
+
+.nosotros-justificacion {
+    max-width: 100%;
+    margin-bottom: 30px;
+}
+
+.nosotros-pedagogia .nosotros-tarjeta:nth-child(2) {
+    --tarjeta-color: var(--nos-violeta);
+}
+
+.nosotros-pedagogia .nosotros-tarjeta:nth-child(3) {
+    --tarjeta-color: var(--nos-rosa);
+}
+
+.nosotros-pedagogia .nosotros-tarjeta:nth-child(4) {
+    --tarjeta-color: var(--nos-verde);
+}
+
+/* 13. PÚBLICO OBJETIVO */
+
+.nosotros-publico {
+    display: grid;
+    grid-template-columns: minmax(200px, 1fr) 2fr;
+    gap: 35px;
+    align-items: center;
+    padding: 35px;
+    border: 1px solid var(--nos-borde);
+    border-radius: 20px;
+    background: var(--nos-tarjeta);
+}
+
+.nosotros-publico-edad {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 220px;
+    padding: 25px;
+    border: 1px solid var(--nos-borde);
+    border-radius: 16px;
+    background: var(--nos-fondo);
+    text-align: center;
+}
+
+.nosotros-publico-edad strong {
+    color: var(--nos-cian);
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    line-height: 1.2;
+}
+
+.nosotros-publico-edad span {
+    color: var(--nos-secundario);
+    margin-top: 10px;
+}
+
+.nosotros-publico-contenido h2 {
+    margin: 0 0 15px;
+}
+
+.nosotros-publico-contenido ul {
+    padding-left: 22px;
+    color: var(--nos-secundario);
+    line-height: 1.8;
+}
+
+.nosotros-publico-contenido li {
+    margin-bottom: 8px;
+}
+
+/* 14. EQUIPO MULTIDISCIPLINARIO */
+
+.nosotros-equipo {
+    background: var(--nos-superficie);
+}
+
+.nosotros-equipo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.integrante-david {
+    --equipo-color: var(--nos-cian);
+}
+
+.integrante-ismael {
+    --equipo-color: var(--nos-violeta);
+}
+
+.integrante-melissa {
+    --equipo-color: var(--nos-rosa);
+}
+
+.nosotros-integrante {
+    min-width: 0;
+    padding: 30px 25px;
+    border: 1px solid var(--nos-borde);
+    border-top: 4px solid var(--equipo-color);
+    border-radius: 18px;
+    background: var(--nos-tarjeta);
+    text-align: center;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.nosotros-integrante:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.nosotros-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 22px;
+    overflow: hidden;
+    border: 3px solid var(--equipo-color);
+    border-radius: 50%;
+    background: var(--nos-fondo);
+}
+
+.nosotros-avatar span {
+    color: var(--equipo-color);
+    font-size: 2.1rem;
+    font-weight: 800;
+}
+
+.nosotros-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.nosotros-integrante h3 {
+    font-size: 1.25rem;
+    margin: 0 0 10px;
+}
+
+.nosotros-especialidad {
+    display: inline-block;
+    color: var(--equipo-color);
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.nosotros-integrante h4 {
+    margin: 0 0 12px;
+    font-size: 1.05rem;
+}
+
+.nosotros-integrante p {
+    font-size: 0.95rem;
+    margin-bottom: 22px;
+}
+
+.nosotros-responsabilidades {
+    padding: 20px 0 0;
+    margin: 0;
+    border-top: 1px solid var(--nos-borde);
+    list-style: none;
+    text-align: left;
+}
+
+.nosotros-responsabilidades li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 12px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--nos-secundario);
+}
+
+.nosotros-responsabilidades li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--equipo-color);
+    font-weight: 700;
+}
+
+/* 15. INTEGRACIÓN INTERDISCIPLINARIA */
+
+.nosotros-integracion {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.nosotros-conexion {
+    padding: 30px 20px;
+    background: var(--nos-tarjeta);
+    border: 1px solid var(--nos-borde);
+    border-bottom: 3px solid var(--area-color);
+    border-radius: 16px;
+    text-align: center;
+}
+
+.nosotros-conexion span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    border: 1px solid var(--area-color);
+    border-radius: 50%;
+    background: var(--nos-fondo);
+    font-size: 2rem;
+    margin-bottom: 18px;
+}
+
+.nosotros-conexion h3 {
+    color: var(--area-color);
+    margin: 0 0 12px;
+}
+
+.nosotros-conexion p {
+    margin: 0;
+}
+
+/* RESULTADO DE LA INTEGRACIÓN */
+
+.nosotros-resultado-integracion {
+    position: relative;
+    max-width: 800px;
+    margin: 45px auto 0;
+    padding: 35px;
+    border: 1px solid var(--nos-violeta);
+    border-radius: 18px;
+    background: var(--nos-tarjeta);
+    text-align: center;
+}
+
+.nosotros-resultado-integracion::before {
+    content: "";
+    position: absolute;
+    top: -46px;
+    left: 50%;
+    width: 2px;
+    height: 45px;
+    background: var(--nos-violeta);
+}
+
+.nosotros-resultado-integracion h3 {
+    color: var(--nos-violeta);
+    font-size: 1.8rem;
+    margin: 0 0 12px;
+}
+
+.nosotros-resultado-integracion p {
+    margin: 0;
+}
+
+/* 16. VALORES EDUCATIVOS */
+
+.nosotros-valores {
+    background: var(--nos-superficie);
+}
+
+.nosotros-valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.nosotros-valor {
+    padding: 30px 20px;
+    text-align: center;
+    border: 1px solid var(--nos-borde);
+    border-radius: 16px;
+    background: var(--nos-tarjeta);
+    transition: transform 0.25s ease;
+}
+
+.nosotros-valor:hover {
+    transform: translateY(-4px);
+}
+
+.nosotros-valor span {
+    display: block;
+    font-size: 2.25rem;
+    margin-bottom: 15px;
+}
+
+.nosotros-valor h3 {
+    margin: 0 0 10px;
+    font-size: 1.1rem;
+}
+
+.nosotros-valor p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+/* 17. INFORMACIÓN INSTITUCIONAL */
+
+.nosotros-institucion {
+    max-width: 950px;
+    margin-inline: auto;
+    padding: 40px;
+    background: var(--nos-tarjeta);
+    border: 1px solid var(--nos-borde);
+    border-top: 4px solid var(--nos-dorado);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.nosotros-institucion h2 {
+    font-size: clamp(1.4rem, 3vw, 1.9rem);
+    margin: 0 0 20px;
+}
+
+.nosotros-institucion h3 {
+    color: var(--nos-cian);
+    font-size: 1.3rem;
+    margin: 0 0 25px;
+}
+
+.nosotros-datos-institucionales {
+    display: grid;
+    grid-template-columns: minmax(150px, 1fr) 2fr;
+    gap: 18px 25px;
+    padding: 25px;
+    margin: 0 0 30px;
+    border: 1px solid var(--nos-borde);
+    border-radius: 12px;
+    background: var(--nos-fondo);
+    text-align: left;
+}
+
+.nosotros-datos-institucionales dt {
+    color: var(--nos-texto);
+    font-weight: 700;
+    line-height: 1.7;
+}
+
+.nosotros-datos-institucionales dd {
+    margin: 0;
+    color: var(--nos-secundario);
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* 18. INVITACIÓN FINAL */
+
+.nosotros-cierre {
+    padding: 75px 25px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(192, 132, 252, 0.12),
+            transparent 70%
+        ),
+        var(--nos-superficie);
+
+    border-top: 1px solid var(--nos-borde);
+}
+
+.nosotros-cierre h2 {
+    max-width: 800px;
+    margin: 0 auto 20px;
+    font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+.nosotros-cierre h2 span {
+    display: block;
+    color: var(--nos-violeta);
+}
+
+.nosotros-cierre p {
+    max-width: 650px;
+    margin: 0 auto 30px;
+}
+
+/* ==================================================
+   19. RESPONSIVE - TABLETAS
+================================================== */
+
+@media (max-width: 1000px) {
+    .nosotros-objetivos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nosotros-cifras-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nosotros-equipo-grid {
+        gap: 15px;
+    }
+
+    .nosotros-integrante {
+        padding: 25px 18px;
+    }
+
+    .nosotros-seccion {
+        padding: 50px 20px;
+    }
+}
+
+@media (max-width: 800px) {
+    .nosotros-equipo-grid {
+        grid-template-columns: 1fr;
+        max-width: 550px;
+        margin-inline: auto;
+    }
+
+    .nosotros-publico {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-integracion {
+        gap: 15px;
+    }
+
+    .nosotros-conexion {
+        padding: 25px 15px;
+    }
+}
+
+/* ==================================================
+   20. RESPONSIVE - TELÉFONOS MÓVILES
+================================================== */
+
+@media (max-width: 600px) {
+    .nosotros-hero {
+        padding: 50px 18px 40px;
+    }
+
+    .nosotros-seccion {
+        padding: 40px 18px;
+    }
+
+    .nosotros-cierre {
+        padding: 45px 18px;
+    }
+
+    .nosotros-hero h1 {
+        letter-spacing: -0.5px;
+    }
+
+    .nosotros-hero-especialidades {
+        gap: 8px;
+    }
+
+    .nosotros-area span {
+        width: 60px;
+        height: 60px;
+        font-size: 1.5rem;
+    }
+
+    .nosotros-area h3 {
+        font-size: 0.75rem;
+        overflow-wrap: anywhere;
+    }
+
+    .nosotros-hero-acciones {
+        flex-direction: column;
+    }
+
+    .nosotros-hero-acciones .btn {
+        width: 100%;
+    }
+
+    .nosotros-cifras {
+        padding: 25px 18px;
+    }
+
+    .nosotros-cifras-grid {
+        gap: 12px;
+    }
+
+    .nosotros-cifra {
+        padding: 20px 10px;
+    }
+
+    .nosotros-cifra p {
+        font-size: 0.82rem;
+    }
+
+    .nosotros-grid-dos,
+    .nosotros-objetivos-grid,
+    .nosotros-integracion,
+    .nosotros-equipo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nosotros-valores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .nosotros-valor {
+        padding: 22px 12px;
+        overflow-wrap: anywhere;
+    }
+
+    .nosotros-historia,
+    .nosotros-justificacion,
+    .nosotros-objetivo-general,
+    .nosotros-tarjeta,
+    .nosotros-publico,
+    .nosotros-institucion {
+        padding: 22px;
+    }
+
+    .nosotros-frase {
+        padding: 18px;
+        font-size: 1rem;
+    }
+
+    .nosotros-publico {
+        gap: 20px;
+    }
+
+    .nosotros-publico-edad {
+        min-height: 150px;
+    }
+
+    .nosotros-datos-institucionales {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        padding: 18px;
+    }
+
+    .nosotros-datos-institucionales dd {
+        margin-bottom: 14px;
+        padding-bottom: 14px;
+        border-bottom: 1px solid var(--nos-borde);
+    }
+
+    .nosotros-datos-institucionales dd:last-child {
+        margin: 0;
+        padding: 0;
+        border: none;
+    }
+
+    .nosotros-institucion .btn,
+    .nosotros-cierre .btn {
+        width: 100%;
+    }
+}
+
+/* 21. ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .nosotros-pagina *,
+    .nosotros-pagina *::before,
+    .nosotros-pagina *::after {
+        transition: none !important;
+        animation: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .nosotros-pagina *:hover {
+        transform: none !important;
+    }
+}
+
+/* ==================================================
+   22. FOTOGRAFÍAS DEL EQUIPO MULTIDISCIPLINARIO
+================================================== */
+
+.nosotros-avatar {
+    position: relative;
+    isolation: isolate;
+    width: 150px;
+    height: 150px;
+    overflow: hidden;
+    border: 3px solid var(--equipo-color);
+    border-radius: 50%;
+    margin: 0 auto 25px;
+    background: var(--nos-fondo);
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+}
+
+/* INICIALES DE RESPALDO */
+
+.nosotros-avatar span {
+    position: relative;
+    z-index: 1;
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--equipo-color);
+}
+
+/* FOTOGRAFÍA REAL */
+
+.nosotros-avatar .nosotros-foto {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    background: var(--nos-fondo);
+    transition: transform 0.35s ease;
+}
+
+/* OCULTAR FOTOGRAFÍAS NO DISPONIBLES */
+
+.nosotros-avatar .nosotros-foto[hidden] {
+    display: none !important;
+}
+
+/* EFECTO VISUAL */
+
+.nosotros-integrante:hover .nosotros-foto {
+    transform: scale(1.08);
+}
+
+/* COLORES DE LAS ESPECIALIDADES */
+
+.integrante-david .nosotros-avatar {
+    box-shadow: 0 0 25px rgba(34, 211, 238, 0.15);
+}
+
+.integrante-ismael .nosotros-avatar {
+    box-shadow: 0 0 25px rgba(192, 132, 252, 0.15);
+}
+
+.integrante-melissa .nosotros-avatar {
+    box-shadow: 0 0 25px rgba(244, 114, 182, 0.15);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+    .nosotros-avatar {
+        width: 120px;
+        height: 120px;
+    }
+
+    .nosotros-avatar span {
+        font-size: 2.3rem;
+    }
+}
+
+/* ACCESIBILIDAD */
+
+@media (prefers-reduced-motion: reduce) {
+    .nosotros-avatar .nosotros-foto {
+        transition: none;
+    }
+
+    .nosotros-integrante:hover .nosotros-foto {
+        transform: none;
+    }
+}

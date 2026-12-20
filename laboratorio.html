@@ -1,0 +1,1588 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta
+            name="description"
+            content="Explora el Laboratorio Interactivo de BeyondSentIA y
+    desarrolla tus habilidades de pensamiento crítico, empatía,
+    creatividad y responsabilidad digital."
+        />
+
+        <title>Laboratorio interactivo | BeyondSentIA</title>
+
+        <link rel="stylesheet" href="css/estilos.css" />
+        <link rel="stylesheet" href="css/temas.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="css/laboratorio.css" />
+
+        <script src="js/main.js" defer></script>
+        <script src="js/laboratorio-progreso.js" defer></script>
+        <script src="js/laboratorio.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#contenido"> Saltar al contenido </a>
+
+        <header class="header">
+            <div class="contenedor navbar">
+                <a href="index.html" class="logo">
+                    Beyond<span class="sent">Sent</span
+                    ><span class="ia">IA</span>
+                </a>
+
+                <nav
+                    class="nav-menu"
+                    id="navMenu"
+                    aria-label="Navegacion principal"
+                >
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#modulos">Aprender</a>
+                    <a
+                        href="laboratorio.html"
+                        class="activo"
+                        aria-current="page"
+                        >Laboratorio</a
+                    >
+                    <a href="evaluacion.html">Evaluación</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="nosotros.html">Nosotros</a>
+                </nav>
+
+                <div class="nav-acciones">
+                    <button
+                        id="btnTema"
+                        class="btn-icono"
+                        aria-label="Activar modo claro"
+                        type="button"
+                    >
+                        &#9728;
+                    </button>
+
+                    <button
+                        id="btnMenu"
+                        class="btn-icono btn-menu"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="navMenu"
+                        type="button"
+                    >
+                        &#9776;
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- =========================================
+     LABORATORIO INTERACTIVO
+     BeyondSentIA Lab
+========================================== -->
+
+        <div id="contenido" role="main" tabindex="-1" class="laboratorio">
+            <!-- =====================================
+         PRESENTACIÓN PRINCIPAL
+    ====================================== -->
+
+            <section class="lab-hero">
+                <div class="contenedor">
+                    <span class="lab-etiqueta"> BeyondSentIA Lab </span>
+
+                    <h1>Experimenta. Reflexiona. Aprende.</h1>
+
+                    <p>
+                        Pon a prueba tus conocimientos mediante cuatro desafíos
+                        interactivos.
+                    </p>
+
+                    <div class="lab-metadatos">
+                        <span>🧪 4 desafíos interactivos</span>
+
+                        <span>🎓 Educación Media</span>
+
+                        <span>🎯 Aprendizaje activo</span>
+                    </div>
+
+                    <a href="#lab-desafios" class="btn btn-primario">
+                        Explorar desafíos →
+                    </a>
+                </div>
+            </section>
+
+            <!-- =====================================
+         INTRODUCCIÓN Y OBJETIVOS
+    ====================================== -->
+
+            <section id="lab-introduccion" class="lab-seccion">
+                <div class="contenedor">
+                    <h2>Aprende mediante la experiencia</h2>
+
+                    <p>
+                        El Laboratorio Interactivo de BeyondSentIA es un espacio
+                        educativo diseñado para aplicar los conocimientos
+                        adquiridos en los cuatro módulos de aprendizaje.
+                    </p>
+
+                    <p>
+                        A través de diferentes desafíos podrás analizar
+                        información, comprender emociones, desarrollar
+                        propuestas creativas y tomar decisiones responsables en
+                        entornos digitales.
+                    </p>
+
+                    <h3>¿Qué habilidades desarrollarás?</h3>
+
+                    <div class="lab-habilidades">
+                        <article class="lab-habilidad">
+                            <span aria-hidden="true">🧠</span>
+
+                            <h4>Pensamiento crítico</h4>
+
+                            <p>
+                                Analizar información y reconocer posibles
+                                errores o afirmaciones engañosas.
+                            </p>
+                        </article>
+
+                        <article class="lab-habilidad">
+                            <span aria-hidden="true">❤️</span>
+
+                            <h4>Empatía</h4>
+
+                            <p>
+                                Comprender las emociones y considerar las
+                                necesidades de otras personas.
+                            </p>
+                        </article>
+
+                        <article class="lab-habilidad">
+                            <span aria-hidden="true">💡</span>
+
+                            <h4>Creatividad</h4>
+
+                            <p>
+                                Construir propuestas originales que respondan a
+                                un propósito educativo o comunicativo.
+                            </p>
+                        </article>
+
+                        <article class="lab-habilidad">
+                            <span aria-hidden="true">🤝</span>
+
+                            <h4>Responsabilidad digital</h4>
+
+                            <p>
+                                Tomar decisiones que consideren la ética, el
+                                respeto y las consecuencias de nuestras
+                                acciones.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =========================================
+     PANEL DE PROGRESO DEL LABORATORIO
+========================================= -->
+
+            <section id="labPanelProgreso" class="lab-seccion lab-progreso">
+                <div class="contenedor">
+                    <div class="lab-progreso-panel">
+                        <h2>🧪 Mi progreso en el Laboratorio</h2>
+
+                        <p>
+                            Consulta tus resultados y descubre cuánto has
+                            avanzado en tus experiencias prácticas de
+                            aprendizaje.
+                        </p>
+
+                        <!-- ESTADÍSTICAS GENERALES -->
+
+                        <div class="lab-progreso-estadisticas">
+                            <article>
+                                <span>Desafíos completados</span>
+
+                                <strong id="labTotalCompletados"> 0/4 </strong>
+                            </article>
+
+                            <article>
+                                <span>Promedio general</span>
+
+                                <strong id="labPromedioGeneral"> 0 </strong>
+                            </article>
+
+                            <article>
+                                <span>Intentos realizados</span>
+
+                                <strong id="labIntentosTotales"> 0 </strong>
+                            </article>
+
+                            <article>
+                                <span>Progreso práctico</span>
+
+                                <strong id="labPorcentaje"> 0% </strong>
+                            </article>
+                        </div>
+
+                        <!-- BARRA GENERAL -->
+
+                        <h3>Progreso del Laboratorio</h3>
+
+                        <progress
+                            id="labProgresoBarra"
+                            class="lab-progreso-barra"
+                            value="0"
+                            max="100"
+                            aria-label="Progreso general del Laboratorio"
+                        ></progress>
+
+                        <!-- DETALLE DE LOS DESAFÍOS -->
+
+                        <div class="lab-progreso-grid">
+                            <!-- PENSAR -->
+
+                            <article
+                                class="lab-progreso-tarjeta lab-pensar"
+                                data-lab-desafio="pensar"
+                            >
+                                <h3>🔍 Detective de la IA</h3>
+
+                                <span
+                                    class="lab-estado pendiente"
+                                    data-dato="estado"
+                                >
+                                    Pendiente
+                                </span>
+
+                                <div class="lab-progreso-datos">
+                                    <div>
+                                        <span>Mejor nota</span>
+                                        <strong data-dato="mejor">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Última nota</span>
+                                        <strong data-dato="ultima">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Intentos</span>
+                                        <strong data-dato="intentos">0</strong>
+                                    </div>
+                                </div>
+
+                                <small data-dato="fecha">
+                                    Sin actividad registrada
+                                </small>
+                            </article>
+
+                            <!-- SENTIR -->
+
+                            <article
+                                class="lab-progreso-tarjeta lab-sentir"
+                                data-lab-desafio="sentir"
+                            >
+                                <h3>❤️ El desafío de la empatía</h3>
+
+                                <span
+                                    class="lab-estado pendiente"
+                                    data-dato="estado"
+                                >
+                                    Pendiente
+                                </span>
+
+                                <div class="lab-progreso-datos">
+                                    <div>
+                                        <span>Mejor nota</span>
+                                        <strong data-dato="mejor">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Última nota</span>
+                                        <strong data-dato="ultima">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Intentos</span>
+                                        <strong data-dato="intentos">0</strong>
+                                    </div>
+                                </div>
+
+                                <small data-dato="fecha">
+                                    Sin actividad registrada
+                                </small>
+                            </article>
+
+                            <!-- CREAR -->
+
+                            <article
+                                class="lab-progreso-tarjeta lab-crear"
+                                data-lab-desafio="crear"
+                            >
+                                <h3>🎨 Desafío creativo</h3>
+
+                                <span
+                                    class="lab-estado pendiente"
+                                    data-dato="estado"
+                                >
+                                    Pendiente
+                                </span>
+
+                                <div class="lab-progreso-datos">
+                                    <div>
+                                        <span>Mejor nota</span>
+                                        <strong data-dato="mejor">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Última nota</span>
+                                        <strong data-dato="ultima">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Intentos</span>
+                                        <strong data-dato="intentos">0</strong>
+                                    </div>
+                                </div>
+
+                                <small data-dato="fecha">
+                                    Sin actividad registrada
+                                </small>
+                            </article>
+
+                            <!-- CONECTAR -->
+
+                            <article
+                                class="lab-progreso-tarjeta lab-conectar"
+                                data-lab-desafio="conectar"
+                            >
+                                <h3>⚖️ Decisiones inteligentes</h3>
+
+                                <span
+                                    class="lab-estado pendiente"
+                                    data-dato="estado"
+                                >
+                                    Pendiente
+                                </span>
+
+                                <div class="lab-progreso-datos">
+                                    <div>
+                                        <span>Mejor nota</span>
+                                        <strong data-dato="mejor">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Última nota</span>
+                                        <strong data-dato="ultima">0</strong>
+                                    </div>
+
+                                    <div>
+                                        <span>Intentos</span>
+                                        <strong data-dato="intentos">0</strong>
+                                    </div>
+                                </div>
+
+                                <small data-dato="fecha">
+                                    Sin actividad registrada
+                                </small>
+                            </article>
+                        </div>
+
+                        <!-- MENSAJE Y ALMACENAMIENTO -->
+
+                        <p
+                            id="labMensajeProgreso"
+                            class="lab-progreso-mensaje"
+                            role="status"
+                        >
+                            Comienza tu primera experiencia para registrar tu
+                            progreso.
+                        </p>
+
+                        <small id="labNotaAlmacenamiento">
+                            Tu progreso se guarda automáticamente en este
+                            navegador.
+                        </small>
+
+                        <p class="lab-progreso-aclaracion">
+                            Cada desafío se completa al alcanzar una puntuación
+                            mínima de 80 puntos. El promedio general utiliza la
+                            mejor puntuación de cada uno de los cuatro desafíos.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FIN DEL PANEL DE PROGRESO -->
+
+            <!-- =====================================
+         INSTRUCCIONES GENERALES
+    ====================================== -->
+
+            <section class="lab-seccion">
+                <div class="contenedor">
+                    <div class="lab-instrucciones">
+                        <h2>¿Cómo participar?</h2>
+
+                        <ol>
+                            <li>
+                                Selecciona uno de los cuatro desafíos
+                                disponibles.
+                            </li>
+
+                            <li>
+                                Lee atentamente las instrucciones y analiza la
+                                situación presentada.
+                            </li>
+
+                            <li>
+                                Completa la actividad utilizando tus
+                                conocimientos y habilidades.
+                            </li>
+
+                            <li>
+                                Revisa la retroalimentación para fortalecer tu
+                                aprendizaje.
+                            </li>
+
+                            <li>
+                                Repite las actividades cuando desees seguir
+                                practicando.
+                            </li>
+                        </ol>
+
+                        <p>
+                            Puedes explorar los desafíos en el orden que
+                            prefieras.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+         CATÁLOGO DE DESAFÍOS
+    ====================================== -->
+
+            <section id="lab-desafios" class="lab-seccion">
+                <div class="contenedor">
+                    <h2>Elige tu desafío</h2>
+
+                    <p>
+                        Explora las cuatro experiencias educativas y demuestra
+                        cómo puedes aplicar lo aprendido en situaciones reales.
+                    </p>
+
+                    <div class="lab-grid">
+                        <!-- DESAFÍO PENSAR -->
+
+                        <article class="lab-tarjeta lab-pensar">
+                            <div class="lab-icono" aria-hidden="true">🔍</div>
+
+                            <span class="lab-categoria">
+                                Pensar · Inteligencia artificial
+                            </span>
+
+                            <h3>Detective de la IA</h3>
+
+                            <p>
+                                Conviértete en un detective digital. Analiza
+                                afirmaciones, identifica posibles errores y
+                                decide si la información necesita verificarse.
+                            </p>
+
+                            <div class="lab-detalles">
+                                <span>⏱ 5–8 minutos</span>
+
+                                <span>Análisis crítico</span>
+                            </div>
+
+                            <a href="#desafio-pensar" class="lab-boton">
+                                Explorar desafío →
+                            </a>
+                        </article>
+
+                        <!-- DESAFÍO SENTIR -->
+
+                        <article class="lab-tarjeta lab-sentir">
+                            <div class="lab-icono" aria-hidden="true">❤️</div>
+
+                            <span class="lab-categoria">
+                                Sentir · Inteligencia emocional
+                            </span>
+
+                            <h3>El desafío de la empatía</h3>
+
+                            <p>
+                                Analiza situaciones cotidianas, reconoce
+                                posibles emociones y selecciona respuestas que
+                                promuevan el respeto y la comprensión.
+                            </p>
+
+                            <div class="lab-detalles">
+                                <span>⏱ 5–8 minutos</span>
+
+                                <span>Habilidades emocionales</span>
+                            </div>
+
+                            <a href="#desafio-sentir" class="lab-boton">
+                                Explorar desafío →
+                            </a>
+                        </article>
+
+                        <!-- DESAFÍO CREAR -->
+
+                        <article class="lab-tarjeta lab-crear">
+                            <div class="lab-icono" aria-hidden="true">🎨</div>
+
+                            <span class="lab-categoria">
+                                Crear · Creatividad y diseño
+                            </span>
+
+                            <h3>Desafío creativo</h3>
+
+                            <p>
+                                Construye una propuesta visual seleccionando
+                                colores, mensajes y elementos comunicativos
+                                adecuados para un público determinado.
+                            </p>
+
+                            <div class="lab-detalles">
+                                <span>⏱ 8–10 minutos</span>
+
+                                <span>Diseño interactivo</span>
+                            </div>
+
+                            <a href="#desafio-crear" class="lab-boton">
+                                Explorar desafío →
+                            </a>
+                        </article>
+
+                        <!-- DESAFÍO CONECTAR -->
+
+                        <article class="lab-tarjeta lab-conectar">
+                            <div class="lab-icono" aria-hidden="true">⚖️</div>
+
+                            <span class="lab-categoria">
+                                Conectar · Tecnología y humanidad
+                            </span>
+
+                            <h3>Decisiones inteligentes</h3>
+
+                            <p>
+                                Enfrenta situaciones digitales, analiza sus
+                                posibles consecuencias y selecciona alternativas
+                                que integren ética y empatía.
+                            </p>
+
+                            <div class="lab-detalles">
+                                <span>⏱ 5–8 minutos</span>
+
+                                <span>Toma de decisiones</span>
+                            </div>
+
+                            <a href="#desafio-conectar" class="lab-boton">
+                                Explorar desafío →
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+         ACTIVIDAD 01 - PENSAR
+    ====================================== -->
+
+            <section
+                id="desafio-pensar"
+                class="lab-seccion lab-experiencia lab-pensar"
+            >
+                <div class="contenedor">
+                    <div class="lab-encabezado">
+                        <span class="lab-categoria"> Desafío 01 · Pensar </span>
+
+                        <h2>Detective de la IA</h2>
+
+                        <p>
+                            No toda la información generada por inteligencia
+                            artificial es correcta. Utiliza tus habilidades de
+                            análisis para evaluar diferentes afirmaciones.
+                        </p>
+                    </div>
+
+                    <!-- =========================================
+     DETECTIVE DE LA IA
+========================================= -->
+
+                    <div
+                        id="actividadLabPensar"
+                        class="lab-actividad lab-motor"
+                    >
+                        <!-- PANTALLA DE BIENVENIDA -->
+
+                        <div id="detectiveInicio" class="lab-pantalla">
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                🕵️
+                            </div>
+
+                            <h3>Tu misión como detective digital</h3>
+
+                            <p>
+                                Examina cinco casos de información generada o
+                                difundida mediante herramientas digitales.
+                                Compara cada afirmación con la evidencia
+                                disponible antes de tomar una decisión.
+                            </p>
+
+                            <div class="lab-estadisticas">
+                                <div>
+                                    <strong>5</strong>
+                                    <span>Casos</span>
+                                </div>
+
+                                <div>
+                                    <strong>100</strong>
+                                    <span>Puntos máximos</span>
+                                </div>
+
+                                <div>
+                                    <strong>80</strong>
+                                    <span>Meta de aprendizaje</span>
+                                </div>
+                            </div>
+
+                            <button
+                                type="button"
+                                id="detectiveIniciar"
+                                class="lab-boton"
+                            >
+                                🔍 Iniciar investigación
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE INVESTIGACIÓN -->
+
+                        <div id="detectiveJuego" class="lab-pantalla" hidden>
+                            <div class="lab-marcador">
+                                <span id="detectiveContador">
+                                    Caso 1 de 5
+                                </span>
+
+                                <strong id="detectivePuntos"> 0 puntos </strong>
+                            </div>
+
+                            <progress
+                                id="detectiveBarra"
+                                class="lab-barra"
+                                value="0"
+                                max="5"
+                                aria-label="Casos resueltos"
+                            ></progress>
+
+                            <h3 id="detectiveTitulo" tabindex="-1"></h3>
+
+                            <div class="lab-expediente">
+                                <h4>📄 Afirmación</h4>
+
+                                <p id="detectiveAfirmacion"></p>
+                            </div>
+
+                            <div class="lab-evidencia">
+                                <h4>🔎 Evidencia disponible</h4>
+
+                                <p id="detectiveEvidencia"></p>
+                            </div>
+
+                            <h4>¿Cómo clasificarías esta afirmación?</h4>
+
+                            <div id="detectiveOpciones" class="lab-opciones">
+                                <button
+                                    type="button"
+                                    class="lab-opcion lab-respaldada"
+                                    data-respuesta="respaldada"
+                                >
+                                    ✅ Respaldada
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="lab-opcion lab-contradicha"
+                                    data-respuesta="contradicha"
+                                >
+                                    ❌ Contradicha
+                                </button>
+
+                                <button
+                                    type="button"
+                                    class="lab-opcion lab-verificar"
+                                    data-respuesta="verificar"
+                                >
+                                    🔍 Requiere verificación
+                                </button>
+                            </div>
+
+                            <div
+                                id="detectiveFeedback"
+                                class="lab-feedback"
+                                role="status"
+                                aria-live="polite"
+                                tabindex="-1"
+                            ></div>
+
+                            <button
+                                type="button"
+                                id="detectiveSiguiente"
+                                class="lab-boton"
+                                hidden
+                            >
+                                Siguiente caso →
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE RESULTADOS -->
+
+                        <div
+                            id="detectiveResultado"
+                            class="lab-pantalla"
+                            hidden
+                        >
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                🏆
+                            </div>
+
+                            <h3 id="detectiveTituloFinal" tabindex="-1">
+                                Investigación finalizada
+                            </h3>
+
+                            <div class="lab-puntuacion-final">
+                                <strong id="detectiveNota"> 0 </strong>
+
+                                <span>De 100 puntos</span>
+                            </div>
+
+                            <p id="detectiveAciertos"></p>
+
+                            <p id="detectiveMensajeFinal"></p>
+
+                            <div class="lab-acciones">
+                                <button
+                                    type="button"
+                                    id="detectiveReiniciar"
+                                    class="lab-boton"
+                                >
+                                    ↻ Repetir investigación
+                                </button>
+
+                                <a href="#desafio-sentir" class="lab-enlace">
+                                    Continuar al desafío Sentir →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIN DE DETECTIVE DE LA IA -->
+
+                    <a href="pensar.html" class="lab-enlace">
+                        Repasar el módulo Pensar ↗
+                    </a>
+                </div>
+            </section>
+
+            <!-- =====================================
+         ACTIVIDAD 02 - SENTIR
+    ====================================== -->
+
+            <section
+                id="desafio-sentir"
+                class="lab-seccion lab-experiencia lab-sentir"
+            >
+                <div class="contenedor">
+                    <div class="lab-encabezado">
+                        <span class="lab-categoria"> Desafío 02 · Sentir </span>
+
+                        <h2>El desafío de la empatía</h2>
+
+                        <p>
+                            Las personas pueden experimentar diferentes
+                            emociones ante una misma situación. Aprende a
+                            responder considerando sus perspectivas.
+                        </p>
+                    </div>
+
+                    <!-- =========================================
+     EL DESAFÍO DE LA EMPATÍA
+========================================= -->
+
+                    <div
+                        id="actividadLabSentir"
+                        class="lab-actividad lab-motor"
+                    >
+                        <!-- PANTALLA DE BIENVENIDA -->
+
+                        <div id="empatiaInicio" class="lab-pantalla">
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                ❤️
+                            </div>
+
+                            <h3>Tu misión: comprender antes de responder</h3>
+
+                            <p>
+                                Explora cinco situaciones cotidianas, considera
+                                las emociones de las personas involucradas y
+                                selecciona las respuestas que favorezcan la
+                                empatía, el respeto y la convivencia.
+                            </p>
+
+                            <div class="lab-estadisticas">
+                                <div>
+                                    <strong>5</strong>
+                                    <span>Situaciones</span>
+                                </div>
+
+                                <div>
+                                    <strong>100</strong>
+                                    <span>Puntos máximos</span>
+                                </div>
+
+                                <div>
+                                    <strong>80</strong>
+                                    <span>Meta de aprendizaje</span>
+                                </div>
+                            </div>
+
+                            <button
+                                type="button"
+                                id="empatiaIniciar"
+                                class="lab-boton"
+                            >
+                                ❤️ Iniciar desafío
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE SITUACIONES -->
+
+                        <div id="empatiaJuego" class="lab-pantalla" hidden>
+                            <div class="lab-marcador">
+                                <span id="empatiaContador">
+                                    Situación 1 de 5
+                                </span>
+
+                                <strong id="empatiaPuntos"> 0 puntos </strong>
+                            </div>
+
+                            <progress
+                                id="empatiaBarra"
+                                class="lab-barra"
+                                value="0"
+                                max="5"
+                                aria-label="Situaciones resueltas"
+                            ></progress>
+
+                            <h3 id="empatiaTitulo" tabindex="-1"></h3>
+
+                            <div class="lab-expediente">
+                                <h4>💬 Situación</h4>
+
+                                <p id="empatiaSituacion"></p>
+                            </div>
+
+                            <div class="lab-evidencia">
+                                <h4>💭 Considera esta perspectiva</h4>
+
+                                <p id="empatiaPerspectiva"></p>
+                            </div>
+
+                            <h4>¿Cómo actuarías en esta situación?</h4>
+
+                            <div
+                                id="empatiaOpciones"
+                                class="lab-opciones"
+                            ></div>
+
+                            <div
+                                id="empatiaFeedback"
+                                class="lab-feedback"
+                                role="status"
+                                aria-live="polite"
+                                tabindex="-1"
+                            ></div>
+
+                            <button
+                                type="button"
+                                id="empatiaSiguiente"
+                                class="lab-boton"
+                                hidden
+                            >
+                                Siguiente situación →
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE RESULTADOS -->
+
+                        <div id="empatiaResultado" class="lab-pantalla" hidden>
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                🤝
+                            </div>
+
+                            <h3 id="empatiaTituloFinal" tabindex="-1">
+                                Desafío finalizado
+                            </h3>
+
+                            <div class="lab-puntuacion-final">
+                                <strong id="empatiaNota"> 0 </strong>
+
+                                <span>De 100 puntos</span>
+                            </div>
+
+                            <p id="empatiaAciertos"></p>
+
+                            <p id="empatiaMensajeFinal"></p>
+
+                            <div class="lab-acciones">
+                                <button
+                                    type="button"
+                                    id="empatiaReiniciar"
+                                    class="lab-boton"
+                                >
+                                    ↻ Repetir desafío
+                                </button>
+
+                                <a href="#desafio-crear" class="lab-enlace">
+                                    Continuar al desafío Crear →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIN DEL DESAFÍO DE LA EMPATÍA -->
+
+                    <a href="sentir.html" class="lab-enlace">
+                        Repasar el módulo Sentir ↗
+                    </a>
+                </div>
+            </section>
+
+            <!-- =====================================
+         ACTIVIDAD 03 - CREAR
+    ====================================== -->
+
+            <section
+                id="desafio-crear"
+                class="lab-seccion lab-experiencia lab-crear"
+            >
+                <div class="contenedor">
+                    <div class="lab-encabezado">
+                        <span class="lab-categoria"> Desafío 03 · Crear </span>
+
+                        <h2>Desafío creativo</h2>
+
+                        <p>
+                            Toda creación comienza con una idea. Combina
+                            elementos visuales y mensajes para comunicar un
+                            propósito de manera clara y responsable.
+                        </p>
+                    </div>
+
+                    <!-- =========================================
+     EXPERIENCIA 03 - DESAFÍO CREATIVO
+========================================= -->
+
+                    <div id="actividadLabCrear" class="lab-actividad lab-motor">
+                        <div class="lab-pantalla">
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                🎨
+                            </div>
+
+                            <h3>Estudio creativo BeyondSentIA</h3>
+
+                            <p>
+                                Tu misión consiste en diseñar un afiche
+                                educativo que promueva el uso responsable de la
+                                inteligencia artificial entre estudiantes de
+                                Educación Media.
+                            </p>
+
+                            <p>
+                                Selecciona los elementos de tu propuesta y
+                                observa cómo se transforma el diseño en tiempo
+                                real.
+                            </p>
+                        </div>
+
+                        <!-- EDITOR INTERACTIVO -->
+
+                        <div class="lab-editor">
+                            <!-- PANEL DE PERSONALIZACIÓN -->
+
+                            <div class="lab-editor-controles">
+                                <h3>Personaliza tu diseño</h3>
+
+                                <!-- MENSAJE -->
+
+                                <div class="lab-campo">
+                                    <label for="crearMensaje">
+                                        1. Mensaje educativo
+                                    </label>
+
+                                    <select id="crearMensaje">
+                                        <option value="">
+                                            Selecciona un mensaje
+                                        </option>
+
+                                        <option value="pensar">
+                                            Piensa antes de compartir
+                                        </option>
+
+                                        <option value="humanidad">
+                                            Tecnología con humanidad
+                                        </option>
+
+                                        <option value="responsabilidad">
+                                            Crea con responsabilidad
+                                        </option>
+
+                                        <option value="incorrecto">
+                                            La IA nunca se equivoca
+                                        </option>
+                                    </select>
+                                </div>
+
+                                <!-- PALETA -->
+
+                                <div class="lab-campo">
+                                    <label for="crearPaleta">
+                                        2. Paleta cromática
+                                    </label>
+
+                                    <select id="crearPaleta">
+                                        <option value="">
+                                            Selecciona una paleta
+                                        </option>
+
+                                        <option value="violeta">
+                                            Violeta tecnológico
+                                        </option>
+
+                                        <option value="cian">
+                                            Cian digital
+                                        </option>
+
+                                        <option value="verde">
+                                            Verde esmeralda
+                                        </option>
+
+                                        <option value="gris">
+                                            Gris de bajo contraste
+                                        </option>
+                                    </select>
+
+                                    <div
+                                        id="crearMuestras"
+                                        class="lab-muestras"
+                                        aria-hidden="true"
+                                    ></div>
+                                </div>
+
+                                <!-- COMPOSICIÓN -->
+
+                                <div class="lab-campo">
+                                    <label for="crearComposicion">
+                                        3. Composición visual
+                                    </label>
+
+                                    <select id="crearComposicion">
+                                        <option value="">
+                                            Selecciona una composición
+                                        </option>
+
+                                        <option value="centrada">
+                                            Centrada y equilibrada
+                                        </option>
+
+                                        <option value="editorial">
+                                            Editorial alineada a la izquierda
+                                        </option>
+
+                                        <option value="saturada">
+                                            Saturada, sin jerarquía visual
+                                        </option>
+                                    </select>
+                                </div>
+
+                                <!-- ELEMENTO GRÁFICO -->
+
+                                <div class="lab-campo">
+                                    <label for="crearIcono">
+                                        4. Elemento gráfico principal
+                                    </label>
+
+                                    <select id="crearIcono">
+                                        <option value="">
+                                            Selecciona un elemento
+                                        </option>
+
+                                        <option value="cerebro">
+                                            Cerebro - pensamiento crítico
+                                        </option>
+
+                                        <option value="corazon">
+                                            Corazón - empatía
+                                        </option>
+
+                                        <option value="idea">
+                                            Bombilla - creatividad
+                                        </option>
+
+                                        <option value="escudo">
+                                            Escudo - responsabilidad digital
+                                        </option>
+
+                                        <option value="pizza">
+                                            Pizza - elemento sin relación
+                                        </option>
+                                    </select>
+                                </div>
+
+                                <!-- TRANSPARENCIA -->
+
+                                <div class="lab-campo">
+                                    <label for="crearCredito">
+                                        5. Reconocimiento de autoría
+                                    </label>
+
+                                    <select id="crearCredito">
+                                        <option value="">
+                                            Selecciona una opción
+                                        </option>
+
+                                        <option value="transparente">
+                                            Reconocer el apoyo de la IA
+                                        </option>
+
+                                        <option value="ocultar">
+                                            Ocultar el uso de la IA
+                                        </option>
+                                    </select>
+
+                                    <small>
+                                        Para esta simulación, supón que
+                                        utilizaste inteligencia artificial como
+                                        apoyo en tu proceso creativo.
+                                    </small>
+                                </div>
+                            </div>
+
+                            <!-- VISTA PREVIA DEL AFICHE -->
+
+                            <div class="lab-editor-preview">
+                                <h3>Vista previa en tiempo real</h3>
+
+                                <div id="crearAfiche" class="lab-afiche">
+                                    <div class="lab-afiche-marca">
+                                        BeyondSent<span>IA</span>
+                                    </div>
+
+                                    <div class="lab-afiche-contenido">
+                                        <div
+                                            id="crearAficheIcono"
+                                            class="lab-afiche-icono"
+                                            aria-hidden="true"
+                                        >
+                                            🎨
+                                        </div>
+
+                                        <h2 id="crearAficheTitulo">
+                                            Tu mensaje aquí
+                                        </h2>
+
+                                        <div class="lab-afiche-linea"></div>
+
+                                        <p>
+                                            Utiliza la inteligencia artificial
+                                            con criterio, ética y creatividad.
+                                        </p>
+                                    </div>
+
+                                    <div class="lab-afiche-pie">
+                                        <strong>Más allá del algoritmo</strong>
+
+                                        <small id="crearAficheCredito">
+                                            Autoría por definir
+                                        </small>
+                                    </div>
+                                </div>
+
+                                <p class="lab-preview-nota">
+                                    La vista previa cambia automáticamente según
+                                    tus elecciones.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- ACCIONES DEL SIMULADOR -->
+
+                        <div class="lab-editor-acciones">
+                            <button
+                                type="button"
+                                id="crearEvaluar"
+                                class="lab-boton"
+                                disabled
+                            >
+                                Evaluar mi diseño →
+                            </button>
+
+                            <button
+                                type="button"
+                                id="crearReiniciar"
+                                class="lab-boton-secundario"
+                            >
+                                ↻ Reiniciar diseño
+                            </button>
+                        </div>
+
+                        <!-- RESULTADO DE LA EVALUACIÓN -->
+
+                        <div
+                            id="crearResultado"
+                            class="lab-resultado-creativo"
+                            hidden
+                        >
+                            <h3 id="crearTituloResultado" tabindex="-1">
+                                Evaluación de tu propuesta
+                            </h3>
+
+                            <div class="lab-puntuacion-final">
+                                <strong id="crearNota"> 0 </strong>
+
+                                <span>De 100 puntos</span>
+                            </div>
+
+                            <p
+                                id="crearMensajeResultado"
+                                aria-live="polite"
+                            ></p>
+
+                            <h4>Retroalimentación por criterio</h4>
+
+                            <div
+                                id="crearCriterios"
+                                class="lab-criterios"
+                            ></div>
+
+                            <div class="lab-acciones">
+                                <a href="#desafio-conectar" class="lab-enlace">
+                                    Continuar al desafío Conectar →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIN DEL DESAFÍO CREATIVO -->
+
+                    <a href="crear.html" class="lab-enlace">
+                        Repasar el módulo Crear ↗
+                    </a>
+                </div>
+            </section>
+
+            <!-- =====================================
+         ACTIVIDAD 04 - CONECTAR
+    ====================================== -->
+
+            <section
+                id="desafio-conectar"
+                class="lab-seccion lab-experiencia lab-conectar"
+            >
+                <div class="contenedor">
+                    <div class="lab-encabezado">
+                        <span class="lab-categoria">
+                            Desafío 04 · Conectar
+                        </span>
+
+                        <h2>Decisiones inteligentes</h2>
+
+                        <p>
+                            Utilizar la tecnología implica tomar decisiones que
+                            pueden afectar a otras personas. Analiza cada
+                            situación y reflexiona sobre tus elecciones.
+                        </p>
+                    </div>
+
+                    <!-- =========================================
+     EXPERIENCIA 04 - DECISIONES INTELIGENTES
+========================================= -->
+
+                    <div
+                        id="actividadLabConectar"
+                        class="lab-actividad lab-motor"
+                    >
+                        <!-- PANTALLA DE BIENVENIDA -->
+
+                        <div id="decisionesInicio" class="lab-pantalla">
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                ⚖️
+                            </div>
+
+                            <h3>Tu misión: decide con responsabilidad</h3>
+
+                            <p>
+                                Enfrenta cinco dilemas relacionados con la
+                                inteligencia artificial y analiza las
+                                consecuencias de tus decisiones. Considera la
+                                privacidad, la honestidad, la empatía y la
+                                responsabilidad digital.
+                            </p>
+
+                            <div class="lab-estadisticas">
+                                <div>
+                                    <strong>5</strong>
+                                    <span>Dilemas éticos</span>
+                                </div>
+
+                                <div>
+                                    <strong>100</strong>
+                                    <span>Puntos máximos</span>
+                                </div>
+
+                                <div>
+                                    <strong>80</strong>
+                                    <span>Meta de aprendizaje</span>
+                                </div>
+                            </div>
+
+                            <button
+                                type="button"
+                                id="decisionesIniciar"
+                                class="lab-boton"
+                            >
+                                ⚖️ Iniciar desafío
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE DILEMAS -->
+
+                        <div id="decisionesJuego" class="lab-pantalla" hidden>
+                            <div class="lab-marcador">
+                                <span id="decisionesContador">
+                                    Dilema 1 de 5
+                                </span>
+
+                                <strong id="decisionesPuntos">
+                                    0 puntos
+                                </strong>
+                            </div>
+
+                            <progress
+                                id="decisionesBarra"
+                                class="lab-barra"
+                                value="0"
+                                max="5"
+                                aria-label="Dilemas resueltos"
+                            ></progress>
+
+                            <h3 id="decisionesTitulo" tabindex="-1"></h3>
+
+                            <div class="lab-expediente">
+                                <h4>📋 Situación</h4>
+
+                                <p id="decisionesSituacion"></p>
+                            </div>
+
+                            <div class="lab-evidencia">
+                                <h4>⚖️ Principio ético</h4>
+
+                                <p id="decisionesPrincipio"></p>
+                            </div>
+
+                            <h4>¿Qué decisión tomarías?</h4>
+
+                            <div
+                                id="decisionesOpciones"
+                                class="lab-opciones"
+                            ></div>
+
+                            <div
+                                id="decisionesFeedback"
+                                class="lab-feedback"
+                                role="status"
+                                aria-live="polite"
+                                tabindex="-1"
+                            ></div>
+
+                            <button
+                                type="button"
+                                id="decisionesSiguiente"
+                                class="lab-boton"
+                                hidden
+                            >
+                                Siguiente dilema →
+                            </button>
+                        </div>
+
+                        <!-- PANTALLA DE RESULTADOS -->
+
+                        <div
+                            id="decisionesResultado"
+                            class="lab-pantalla"
+                            hidden
+                        >
+                            <div class="lab-mision-icono" aria-hidden="true">
+                                🌐
+                            </div>
+
+                            <h3 id="decisionesTituloFinal" tabindex="-1">
+                                Desafío finalizado
+                            </h3>
+
+                            <div class="lab-puntuacion-final">
+                                <strong id="decisionesNota"> 0 </strong>
+
+                                <span>De 100 puntos</span>
+                            </div>
+
+                            <p id="decisionesMensajeFinal"></p>
+
+                            <h4>Resumen de tus decisiones</h4>
+
+                            <div
+                                id="decisionesResumen"
+                                class="lab-criterios"
+                            ></div>
+
+                            <div class="lab-acciones">
+                                <button
+                                    type="button"
+                                    id="decisionesReiniciar"
+                                    class="lab-boton"
+                                >
+                                    ↻ Repetir desafío
+                                </button>
+
+                                <a href="#lab-desafios" class="lab-enlace">
+                                    Volver a los desafíos ↑
+                                </a>
+
+                                <a href="evaluacion.html" class="lab-enlace">
+                                    Ir a la Evaluación Final →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIN DE DECISIONES INTELIGENTES -->
+
+                    <a href="conectar.html" class="lab-enlace">
+                        Repasar el módulo Conectar ↗
+                    </a>
+                </div>
+            </section>
+
+            <!-- =====================================
+         REFLEXIÓN FINAL
+    ====================================== -->
+
+            <section id="lab-reflexion" class="lab-seccion">
+                <div class="contenedor">
+                    <div class="lab-reflexion">
+                        <h2>Aprender es poner en práctica</h2>
+
+                        <p>
+                            Cada experiencia del Laboratorio representa una
+                            oportunidad para fortalecer tus conocimientos,
+                            habilidades y valores.
+                        </p>
+
+                        <blockquote>
+                            El verdadero aprendizaje ocurre cuando somos capaces
+                            de transformar lo que sabemos en decisiones
+                            conscientes y responsables.
+                        </blockquote>
+
+                        <p>
+                            Continúa explorando, cuestionando, creando y
+                            conectando con los demás.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- =====================================
+         NAVEGACIÓN FINAL
+    ====================================== -->
+
+            <section class="lab-seccion lab-navegacion">
+                <div class="contenedor">
+                    <a href="conectar.html" class="btn btn-secundario">
+                        ← Volver a Conectar
+                    </a>
+
+                    <a href="#lab-desafios" class="btn btn-secundario">
+                        Explorar desafíos ↑
+                    </a>
+
+                    <a href="evaluacion.html" class="btn btn-primario">
+                        Ir a la Evaluación Final →
+                    </a>
+                </div>
+            </section>
+        </div>
+
+        <!-- FIN DEL LABORATORIO INTERACTIVO -->
+
+        <footer class="footer">
+            <div class="contenedor footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        Beyond<span class="sent">Sent</span
+                        ><span class="ia">IA</span>
+                    </a>
+
+                    <p>Más allá del algoritmo.</p>
+
+                    <p>
+                        Pensar &middot; Sentir &middot; Crear &middot; Conectar
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+
+                    <a href="pensar.html">Inteligencia artificial</a>
+
+                    <a href="sentir.html">Inteligencia emocional</a>
+
+                    <a href="crear.html">Creatividad y diseño</a>
+
+                    <a href="conectar.html">IA vs. IE</a>
+                </div>
+
+                <div>
+                    <h3>Proyecto académico</h3>
+
+                    <p>Universidad del Istmo</p>
+
+                    <p>David &middot; Ismael &middot; Melissa</p>
+
+                    <a href="nosotros.html">Conoce al equipo</a>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <p>
+                    &copy; 2026 BeyondSentIA | Proyecto educativo universitario.
+                </p>
+            </div>
+        </footer>
+
+        <button
+            id="btnArriba"
+            class="btn-arriba"
+            aria-label="Volver arriba"
+            type="button"
+            hidden
+        >
+            &uarr;
+        </button>
+    </body>
+</html>

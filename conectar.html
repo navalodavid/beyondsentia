@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="es" data-theme="dark">
+    <head>
+        <meta charset="UTF-8" />
+
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+        <meta
+            name="description"
+            content="Inteligencia artificial vs. inteligencia emocional | BeyondSentIA"
+        />
+
+        <title>Conectar | BeyondSentIA</title>
+
+        <link rel="stylesheet" href="css/estilos.css" />
+        <link rel="stylesheet" href="css/temas.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="stylesheet" href="css/modulos.css" />
+        <link rel="stylesheet" href="css/actividades.css" />
+        <link rel="stylesheet" href="css/progreso.css" />
+
+        <script src="js/main.js" defer></script>
+        <script src="js/actividades.js" defer></script>
+        <script src="js/progreso.js" defer></script>
+    </head>
+
+    <body>
+        <a class="skip-link" href="#contenido"> Saltar al contenido </a>
+
+        <header class="header">
+            <div class="contenedor navbar">
+                <a href="index.html" class="logo">
+                    Beyond<span class="sent">Sent</span
+                    ><span class="ia">IA</span>
+                </a>
+
+                <nav
+                    class="nav-menu"
+                    id="navMenu"
+                    aria-label="Navegacion principal"
+                >
+                    <a href="index.html">Inicio</a>
+                    <a href="index.html#modulos" class="activo">Aprender</a>
+                    <a href="laboratorio.html">Laboratorio</a>
+                    <a href="evaluacion.html">Evaluación</a>
+                    <a href="recursos.html">Recursos</a>
+                    <a href="nosotros.html">Nosotros</a>
+                </nav>
+
+                <div class="nav-acciones">
+                    <button
+                        id="btnTema"
+                        class="btn-icono"
+                        aria-label="Activar modo claro"
+                        type="button"
+                    >
+                        &#9728;
+                    </button>
+
+                    <button
+                        id="btnMenu"
+                        class="btn-icono btn-menu"
+                        aria-label="Abrir menu"
+                        aria-expanded="false"
+                        aria-controls="navMenu"
+                        type="button"
+                    >
+                        &#9776;
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- =========================================
+     MÓDULO 04: CONECTAR
+     BeyondSentIA
+========================================== -->
+
+        <div
+            id="contenido"
+            role="main"
+            tabindex="-1"
+            class="modulo-contenido modulo-conectar"
+        >
+            <!-- PRESENTACIÓN DEL MÓDULO -->
+
+            <section class="modulo-hero conectar-hero">
+                <div class="contenedor">
+                    <span class="modulo-etiqueta"> Módulo 04 · Conectar </span>
+
+                    <h1>Tecnología con humanidad</h1>
+
+                    <p>
+                        Descubre cómo la inteligencia artificial y la
+                        inteligencia emocional pueden complementarse para
+                        construir un futuro más humano, responsable y
+                        consciente.
+                    </p>
+
+                    <div class="modulo-metadatos">
+                        <span>⏱ 25–30 minutos</span>
+                        <span>🎓 Educación Media</span>
+                        <span>🎯 Aprendizaje autónomo</span>
+                    </div>
+
+                    <a href="#objetivos-conectar" class="btn btn-primario">
+                        Comenzar aprendizaje
+                    </a>
+                </div>
+            </section>
+
+            <section class="seccion-progreso">
+                <div class="contenedor">
+                    <div
+                        class="panel-progreso"
+                        id="panelProgresoModulo"
+                        data-modulo="conectar"
+                    >
+                        <!-- ENCABEZADO -->
+
+                        <div class="panel-progreso-encabezado">
+                            <div
+                                class="panel-progreso-icono"
+                                aria-hidden="true"
+                            >
+                                &#8599;
+                            </div>
+
+                            <div class="panel-progreso-titulo">
+                                <span class="etiqueta"> MI APRENDIZAJE </span>
+
+                                <h2>Tu progreso en Conectar</h2>
+
+                                <p>
+                                    Creatividad humana e inteligencia artificial
+                                </p>
+                            </div>
+
+                            <span
+                                id="panelEstadoModulo"
+                                class="estado-modulo pendiente"
+                            >
+                                Pendiente
+                            </span>
+                        </div>
+
+                        <!-- ESTADÍSTICAS -->
+
+                        <div class="panel-progreso-datos">
+                            <article class="panel-progreso-dato">
+                                <span>Mejor puntuación</span>
+
+                                <strong id="panelMejorNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Última puntuación</span>
+
+                                <strong id="panelUltimaNota"> 0 </strong>
+
+                                <small>De 100 puntos</small>
+                            </article>
+
+                            <article class="panel-progreso-dato">
+                                <span>Intentos realizados</span>
+
+                                <strong id="panelIntentos"> 0 </strong>
+
+                                <small>Actividades finalizadas</small>
+                            </article>
+                        </div>
+
+                        <!-- BARRA DE RENDIMIENTO -->
+
+                        <div class="panel-progreso-info">
+                            <span>Mejor rendimiento</span>
+
+                            <strong id="panelPorcentaje"> 0% </strong>
+                        </div>
+
+                        <div
+                            id="panelBarraContenedor"
+                            class="panel-progreso-barra"
+                            role="progressbar"
+                            aria-label="Mejor rendimiento del módulo"
+                            aria-valuemin="0"
+                            aria-valuemax="100"
+                            aria-valuenow="0"
+                        >
+                            <div id="panelBarraRelleno"></div>
+                        </div>
+
+                        <!-- MENSAJE DEL SISTEMA -->
+
+                        <div
+                            class="panel-progreso-mensaje"
+                            role="status"
+                            aria-live="polite"
+                        >
+                            <p id="panelMensajeProgreso">
+                                Realiza la actividad formativa para comenzar.
+                            </p>
+                        </div>
+
+                        <p
+                            id="panelUltimaActividad"
+                            class="panel-progreso-fecha"
+                        >
+                            Todavía no hay actividades registradas.
+                        </p>
+
+                        <div class="panel-progreso-pie">
+                            <small id="panelNotaAlmacenamiento">
+                                Tu progreso se almacena en este navegador.
+                            </small>
+
+                            <a
+                                href="#actividadConectar"
+                                class="btn btn-secundario"
+                            >
+                                Ir a la actividad →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ÍNDICE DEL MÓDULO -->
+
+            <nav class="indice-modulo" aria-label="Índice del módulo Conectar">
+                <div class="contenedor">
+                    <h2>Contenido del módulo</h2>
+
+                    <ul>
+                        <li><a href="#objetivos-conectar">Objetivos</a></li>
+                        <li>
+                            <a href="#dos-inteligencias">Dos inteligencias</a>
+                        </li>
+                        <li>
+                            <a href="#complementariedad">Complementariedad</a>
+                        </li>
+                        <li><a href="#vida-cotidiana">Vida cotidiana</a></li>
+                        <li><a href="#etica-digital">Ética digital</a></li>
+                        <li><a href="#equilibrio-humano">Equilibrio</a></li>
+                        <li><a href="#caso-practico">Caso práctico</a></li>
+                        <li>
+                            <a href="#recursos-conectar">Recursos multimedia</a>
+                        </li>
+                        <li>
+                            <a href="#actividadConectar"
+                                >Actividad interactiva</a
+                            >
+                        </li>
+                        <li>
+                            <a href="#reflexion-conectar">Reflexión final</a>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- OBJETIVOS DE APRENDIZAJE -->
+
+            <section id="objetivos-conectar" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>Objetivos de aprendizaje</h2>
+
+                    <p>Al finalizar este módulo podrás:</p>
+
+                    <ul>
+                        <li>
+                            Diferenciar las capacidades de la inteligencia
+                            artificial y la inteligencia emocional.
+                        </li>
+
+                        <li>
+                            Reconocer cómo ambas pueden complementarse en
+                            diferentes situaciones.
+                        </li>
+
+                        <li>
+                            Aplicar principios éticos en el uso de herramientas
+                            digitales.
+                        </li>
+
+                        <li>
+                            Valorar la empatía, la creatividad y el pensamiento
+                            crítico.
+                        </li>
+
+                        <li>
+                            Promover una convivencia digital respetuosa y
+                            responsable.
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 01 -->
+
+            <section id="dos-inteligencias" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>01. Dos formas de inteligencia</h2>
+
+                    <p>
+                        La inteligencia artificial permite que los sistemas
+                        tecnológicos procesen información, identifiquen patrones
+                        y generen respuestas. La inteligencia emocional, por su
+                        parte, comprende capacidades humanas relacionadas con el
+                        reconocimiento, la comprensión y la regulación de las
+                        emociones.
+                    </p>
+
+                    <p>
+                        Aunque cumplen funciones diferentes, ambas pueden
+                        contribuir a resolver problemas cuando la tecnología se
+                        utiliza con criterio y responsabilidad humana.
+                    </p>
+
+                    <div class="conectar-grid">
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >🤖</span
+                            >
+
+                            <h3>Inteligencia artificial</h3>
+
+                            <ul>
+                                <li>Procesa información.</li>
+                                <li>Identifica patrones.</li>
+                                <li>Automatiza tareas.</li>
+                                <li>Genera propuestas y contenidos.</li>
+                                <li>Apoya la resolución de problemas.</li>
+                            </ul>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >❤️</span
+                            >
+
+                            <h3>Inteligencia emocional</h3>
+
+                            <ul>
+                                <li>Reconoce emociones.</li>
+                                <li>Favorece la empatía.</li>
+                                <li>Facilita la autorregulación.</li>
+                                <li>Fortalece las relaciones humanas.</li>
+                                <li>Orienta decisiones responsables.</li>
+                            </ul>
+                        </article>
+                    </div>
+
+                    <blockquote class="conectar-destacado">
+                        La inteligencia artificial puede generar respuestas
+                        sobre las emociones, pero eso no significa que las
+                        experimente como los seres humanos.
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 02 -->
+
+            <section id="complementariedad" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>02. Dos inteligencias que se complementan</h2>
+
+                    <p>
+                        La tecnología puede facilitar nuestras actividades,
+                        mientras que las capacidades humanas nos permiten
+                        valorar el contexto, comprender a otras personas y
+                        considerar las consecuencias de nuestras decisiones.
+                    </p>
+
+                    <div class="conectar-grid">
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >🧠</span
+                            >
+                            <h3>Pensar</h3>
+                            <p>
+                                Analizar información y verificar las respuestas
+                                generadas por la IA.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >💚</span
+                            >
+                            <h3>Sentir</h3>
+                            <p>
+                                Reconocer las emociones propias y comprender las
+                                necesidades de otros.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >💡</span
+                            >
+                            <h3>Crear</h3>
+                            <p>
+                                Utilizar herramientas tecnológicas para
+                                desarrollar ideas con propósito.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >🤝</span
+                            >
+                            <h3>Conectar</h3>
+                            <p>
+                                Integrar conocimientos, emociones y creatividad
+                                para generar soluciones responsables.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 03 -->
+
+            <section id="vida-cotidiana" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>03. Aplicaciones en la vida cotidiana</h2>
+
+                    <p>
+                        La combinación de herramientas inteligentes y
+                        capacidades humanas está presente en diferentes ámbitos
+                        de nuestra vida.
+                    </p>
+
+                    <div class="conectar-grid">
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >🎓</span
+                            >
+                            <h3>Educación</h3>
+                            <p>
+                                La IA puede generar explicaciones y actividades,
+                                mientras que el docente considera las
+                                necesidades, emociones y características de sus
+                                estudiantes.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >🎨</span
+                            >
+                            <h3>Diseño y creatividad</h3>
+                            <p>
+                                La IA puede sugerir imágenes, colores y
+                                composiciones. El diseñador aporta intención,
+                                sensibilidad y comprensión del público.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >💬</span
+                            >
+                            <h3>Comunicación</h3>
+                            <p>
+                                Las herramientas digitales pueden facilitar la
+                                comunicación, pero escuchar, comprender y
+                                respetar a otras personas sigue siendo esencial.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <span class="conectar-icono" aria-hidden="true"
+                                >👥</span
+                            >
+                            <h3>Trabajo colaborativo</h3>
+                            <p>
+                                La tecnología ayuda a organizar tareas e
+                                información, mientras que la empatía y el
+                                diálogo fortalecen la colaboración.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 04 -->
+
+            <section id="etica-digital" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>04. Ética y responsabilidad digital</h2>
+
+                    <p>
+                        Utilizar inteligencia artificial de manera responsable
+                        implica reconocer sus beneficios, limitaciones y
+                        posibles consecuencias.
+                    </p>
+
+                    <div class="conectar-grid">
+                        <article class="conectar-tarjeta">
+                            <h3>🔍 Verifica la información</h3>
+                            <p>
+                                Contrasta las respuestas generadas por IA con
+                                fuentes confiables antes de compartirlas.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <h3>🔒 Protege la privacidad</h3>
+                            <p>
+                                Evita compartir información personal o datos de
+                                otras personas sin su autorización.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <h3>✍️ Actúa con honestidad</h3>
+                            <p>
+                                Reconoce el uso de inteligencia artificial
+                                cuando corresponda y respeta la autoría de los
+                                demás.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <h3>⚖️ Reconoce los sesgos</h3>
+                            <p>
+                                Comprende que las herramientas de IA pueden
+                                generar errores, prejuicios o respuestas
+                                discriminatorias.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <h3>🤝 Respeta a los demás</h3>
+                            <p>
+                                No utilices herramientas digitales para acosar,
+                                engañar, humillar o manipular a otras personas.
+                            </p>
+                        </article>
+
+                        <article class="conectar-tarjeta">
+                            <h3>🧠 Conserva tu autonomía</h3>
+                            <p>
+                                Utiliza la inteligencia artificial como apoyo,
+                                sin delegar por completo tu pensamiento y tus
+                                decisiones.
+                            </p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 05 -->
+
+            <section id="equilibrio-humano" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>05. El equilibrio entre tecnología y humanidad</h2>
+
+                    <p>
+                        El verdadero desafío no consiste únicamente en aprender
+                        a utilizar nuevas tecnologías, sino en decidir cómo
+                        emplearlas para contribuir al bienestar de las personas.
+                    </p>
+
+                    <div class="conectar-tabla">
+                        <table>
+                            <caption>
+                                Capacidades complementarias en situaciones
+                                cotidianas
+                            </caption>
+
+                            <thead>
+                                <tr>
+                                    <th scope="col">Situación</th>
+                                    <th scope="col">Aporte de la IA</th>
+                                    <th scope="col">Aporte humano</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Resolver un problema</td>
+                                    <td>Analizar alternativas</td>
+                                    <td>Valorar consecuencias</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Crear un proyecto</td>
+                                    <td>Generar propuestas</td>
+                                    <td>Definir intención y propósito</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Aprender</td>
+                                    <td>Facilitar explicaciones</td>
+                                    <td>Comprender y reflexionar</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Comunicarse</td>
+                                    <td>Apoyar la comunicación</td>
+                                    <td>Escuchar y demostrar empatía</td>
+                                </tr>
+
+                                <tr>
+                                    <td>Tomar decisiones</td>
+                                    <td>Organizar información</td>
+                                    <td>Ejercer criterio y responsabilidad</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 06 -->
+
+            <section id="caso-practico" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>06. Conectando con la realidad</h2>
+
+                    <article class="conectar-caso">
+                        <h3>El desafío del trabajo en equipo</h3>
+
+                        <p>
+                            Un grupo de estudiantes debe presentar un proyecto
+                            escolar. Uno de ellos propone utilizar inteligencia
+                            artificial para generar todo el contenido.
+                        </p>
+
+                        <p>
+                            Otra compañera manifiesta que se siente excluida
+                            porque sus ideas no están siendo consideradas. El
+                            equipo tiene poco tiempo y necesita tomar una
+                            decisión.
+                        </p>
+
+                        <h4>Reflexiona:</h4>
+
+                        <ol>
+                            <li>
+                                ¿Cómo podría utilizarse la IA sin sustituir el
+                                aporte de los estudiantes?
+                            </li>
+
+                            <li>
+                                ¿Qué habilidades emocionales necesita aplicar el
+                                equipo?
+                            </li>
+
+                            <li>
+                                ¿Cómo podrían distribuir las responsabilidades
+                                de manera justa?
+                            </li>
+                        </ol>
+
+                        <details>
+                            <summary>Consultar una posible solución</summary>
+
+                            <p>
+                                El equipo podría escuchar las ideas de todos sus
+                                integrantes, distribuir las responsabilidades y
+                                utilizar la IA como una herramienta de apoyo
+                                para investigar y organizar propuestas.
+                            </p>
+
+                            <p>
+                                Los estudiantes deberían revisar, verificar y
+                                aportar sus propios conocimientos al resultado
+                                final. De esta manera se integran la tecnología,
+                                la empatía, la creatividad y la colaboración.
+                            </p>
+                        </details>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 07: RECURSOS MULTIMEDIA -->
+
+            <section id="recursos-conectar" class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>07. Explora y aprende</h2>
+
+                    <p>
+                        Complementa tu aprendizaje mediante diferentes recursos
+                        educativos.
+                    </p>
+
+                    <div class="conectar-grid">
+                        <article
+                            class="conectar-tarjeta conectar-infografia"
+                            id="infografia-conectar"
+                        >
+                            <h3>🖼️ Infografía educativa</h3>
+
+                            <h4>Inteligencias que se complementan</h4>
+
+                            <p>
+                                Descubre cómo la inteligencia artificial y la
+                                inteligencia emocional pueden complementarse
+                                para favorecer el aprendizaje, la creatividad,
+                                la colaboración y la toma de decisiones
+                                responsables.
+                            </p>
+
+                            <figure class="conectar-figura">
+                                <a
+                                    href="assets/img/infografia-conectar.png"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Ampliar infografía del módulo Conectar"
+                                >
+                                    <img
+                                        src="assets/img/infografia-conectar.png"
+                                        alt="Infografía comparativa entre inteligencia
+                artificial e inteligencia emocional y su
+                complementariedad en el aprendizaje, la
+                creatividad, la colaboración y las
+                decisiones responsables."
+                                        loading="lazy"
+                                        width="1024"
+                                        height="1536"
+                                    />
+                                </a>
+
+                                <figcaption>
+                                    Figura 4. Inteligencias que se complementan.
+                                    Elaboración propia con apoyo de inteligencia
+                                    artificial generativa para BeyondSentIA.
+                                </figcaption>
+                            </figure>
+
+                            <div class="conectar-acciones-infografia">
+                                <a
+                                    href="assets/img/infografia-conectar.png"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="btn btn-primario"
+                                >
+                                    🔍 Ampliar infografía
+                                </a>
+
+                                <a
+                                    href="assets/img/infografia-conectar.png"
+                                    download="infografia-conectar.png"
+                                    class="btn btn-secundario"
+                                >
+                                    ⬇ Descargar infografía
+                                </a>
+                            </div>
+                        </article>
+
+                        <!-- VIDEO EDUCATIVO DEL MÓDULO CONECTAR -->
+
+                        <article
+                            class="conectar-tarjeta conectar-video"
+                            id="video-conectar"
+                        >
+                            <h3>🎬 Video educativo</h3>
+
+                            <h4>Mi mejor amigo es... ¿la IA?</h4>
+
+                            <p>
+                                Reflexiona sobre el papel de la inteligencia
+                                artificial en nuestras relaciones personales y
+                                la importancia de mantener un equilibrio entre
+                                la tecnología y la convivencia humana.
+                            </p>
+
+                            <div class="conectar-video-contenedor">
+                                <iframe
+                                    src="https://www.youtube-nocookie.com/embed/1LN_0z9viZ8"
+                                    title="Mi mejor amigo es... ¿la IA? - INCIBE"
+                                    loading="lazy"
+                                    referrerpolicy="strict-origin-when-cross-origin"
+                                    allow="
+                                        accelerometer;
+                                        autoplay;
+                                        clipboard-write;
+                                        encrypted-media;
+                                        gyroscope;
+                                        picture-in-picture;
+                                        web-share;
+                                    "
+                                    allowfullscreen
+                                >
+                                </iframe>
+                            </div>
+
+                            <p class="conectar-video-fuente">
+                                Fuente: Instituto Nacional de Ciberseguridad
+                                (INCIBE).
+                            </p>
+
+                            <div class="conectar-preguntas-video">
+                                <h4>
+                                    💭 Reflexiona después de observar el video
+                                </h4>
+
+                                <ol>
+                                    <li>
+                                        ¿Qué diferencias existen entre conversar
+                                        con una inteligencia artificial y
+                                        conversar con una persona?
+                                    </li>
+
+                                    <li>
+                                        ¿Por qué la empatía y las relaciones
+                                        humanas continúan siendo importantes?
+                                    </li>
+
+                                    <li>
+                                        ¿Cómo podemos utilizar la inteligencia
+                                        artificial sin sustituir nuestras
+                                        relaciones interpersonales?
+                                    </li>
+                                </ol>
+                            </div>
+
+                            <a
+                                href="https://www.youtube.com/watch?v=1LN_0z9viZ8"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-secundario"
+                            >
+                                ▶ Ver en YouTube
+                            </a>
+                        </article>
+
+                        <!-- FIN DEL VIDEO EDUCATIVO -->
+
+                        <article class="conectar-tarjeta" id="podcast-conectar">
+                            <h3>🎧 Pódcast BeyondSentIA</h3>
+
+                            <p>Conectar más allá de los algoritmos.</p>
+
+                            <audio
+                                controls
+                                preload="none"
+                                class="podcast-reproductor"
+                            >
+                                <source
+                                    src="assets/audio/podcast-conectar.mp3"
+                                    type="audio/mpeg"
+                                />
+                                Tu navegador no admite la reproducción de audio.
+                            </audio>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- SECCIÓN 08: ACTIVIDAD INTERACTIVA -->
+
+            <section class="seccion-modulo">
+                <div class="contenedor">
+                    <h2>08. Pon a prueba tu aprendizaje</h2>
+
+                    <p>
+                        Demuestra lo aprendido sobre la relación entre la
+                        inteligencia artificial y la inteligencia emocional.
+                    </p>
+
+                    <div
+                        id="actividadConectar"
+                        class="quiz"
+                        data-modulo="conectar"
+                    >
+                        <!-- ENCABEZADO DEL CUESTIONARIO -->
+
+                        <div class="quiz-encabezado">
+                            <div class="quiz-icono" aria-hidden="true">CO</div>
+
+                            <div>
+                                <span class="etiqueta">
+                                    EVALUACIÓN FORMATIVA
+                                </span>
+
+                                <h3>Desafía tu conexión</h3>
+
+                                <p>
+                                    Demuestra tus conocimientos sobre
+                                    tecnología, empatía y responsabilidad
+                                    digital.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- ==================================
+         PANTALLA 01: BIENVENIDA
+    =================================== -->
+
+                        <div id="quizInicio" class="quiz-pantalla">
+                            <h3>
+                                ¿Estás preparado para conectar tus
+                                conocimientos?
+                            </h3>
+
+                            <p>
+                                Responde cinco preguntas relacionadas con la
+                                complementariedad entre la inteligencia
+                                artificial y la inteligencia emocional, la
+                                empatía y el uso responsable de la tecnología.
+                            </p>
+
+                            <div class="quiz-datos">
+                                <div class="quiz-dato">
+                                    <strong>5</strong>
+
+                                    <span>Preguntas</span>
+                                </div>
+
+                                <div class="quiz-dato">
+                                    <strong>100</strong>
+
+                                    <span>Puntos máximos</span>
+                                </div>
+
+                                <div class="quiz-dato">
+                                    <strong>80</strong>
+
+                                    <span>Para superar</span>
+                                </div>
+                            </div>
+
+                            <p>
+                                Cada respuesta correcta vale 20 puntos. Puedes
+                                repetir el cuestionario para mejorar tu
+                                aprendizaje.
+                            </p>
+
+                            <button
+                                id="btnIniciarQuiz"
+                                class="btn btn-primario"
+                                type="button"
+                            >
+                                Iniciar cuestionario →
+                            </button>
+                        </div>
+
+                        <!-- ==================================
+         PANTALLA 02: PREGUNTAS
+    =================================== -->
+
+                        <div id="quizPreguntas" class="quiz-pantalla" hidden>
+                            <!-- CONTADOR Y PUNTUACIÓN -->
+
+                            <div class="quiz-progreso-info">
+                                <span id="quizContador"> Pregunta 1 de 5 </span>
+
+                                <strong id="quizPuntuacion"> 0 puntos </strong>
+                            </div>
+
+                            <!-- BARRA DE PROGRESO -->
+
+                            <div
+                                id="quizBarraContenedor"
+                                class="quiz-barra-contenedor"
+                                role="progressbar"
+                                aria-label="Progreso del cuestionario"
+                                aria-valuemin="0"
+                                aria-valuemax="100"
+                                aria-valuenow="0"
+                            >
+                                <div
+                                    id="quizBarraProgreso"
+                                    class="quiz-barra-progreso"
+                                ></div>
+                            </div>
+
+                            <!-- PREGUNTA ACTUAL -->
+
+                            <h3 id="quizPregunta" tabindex="-1">
+                                Pregunta del cuestionario
+                            </h3>
+
+                            <!-- OPCIONES DE RESPUESTA -->
+
+                            <fieldset id="quizOpcionesGrupo">
+                                <legend>Selecciona una respuesta</legend>
+
+                                <div id="quizOpciones" class="quiz-opciones">
+                                    <!-- Opciones generadas con JavaScript -->
+                                </div>
+                            </fieldset>
+
+                            <!-- RETROALIMENTACIÓN -->
+
+                            <div
+                                id="quizRetroalimentacion"
+                                class="quiz-retroalimentacion"
+                                role="status"
+                                aria-live="polite"
+                                hidden
+                            >
+                                <strong id="quizMensaje"></strong>
+
+                                <p id="quizExplicacion"></p>
+                            </div>
+
+                            <!-- BOTONES DE CONTROL -->
+
+                            <div class="quiz-acciones">
+                                <button
+                                    id="btnComprobarQuiz"
+                                    class="btn btn-primario"
+                                    type="button"
+                                    disabled
+                                >
+                                    Comprobar respuesta
+                                </button>
+
+                                <button
+                                    id="btnSiguienteQuiz"
+                                    class="btn btn-secundario"
+                                    type="button"
+                                    hidden
+                                >
+                                    Siguiente pregunta →
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- ==================================
+         PANTALLA 03: RESULTADOS
+    =================================== -->
+
+                        <div
+                            id="quizResultados"
+                            class="quiz-pantalla quiz-resultados"
+                            hidden
+                        >
+                            <span class="etiqueta"> RESULTADO FINAL </span>
+
+                            <h3 id="quizTituloResultado" tabindex="-1">
+                                Resultado del cuestionario
+                            </h3>
+
+                            <!-- CÍRCULO DE PUNTUACIÓN -->
+
+                            <div
+                                id="quizCirculoResultado"
+                                class="quiz-circulo-resultado"
+                            >
+                                <div class="quiz-circulo-interior">
+                                    <strong id="quizNotaFinal"> 0 </strong>
+
+                                    <span>DE 100 PUNTOS</span>
+                                </div>
+                            </div>
+
+                            <p id="quizMensajeFinal"></p>
+
+                            <!-- ESTADÍSTICAS -->
+
+                            <div class="quiz-datos">
+                                <div class="quiz-dato">
+                                    <strong id="quizTotalCorrectas"> 0 </strong>
+
+                                    <span>Correctas</span>
+                                </div>
+
+                                <div class="quiz-dato">
+                                    <strong id="quizTotalIncorrectas">
+                                        0
+                                    </strong>
+
+                                    <span>Incorrectas</span>
+                                </div>
+                            </div>
+
+                            <!-- INFORMACIÓN DEL PROGRESO -->
+
+                            <div
+                                class="quiz-progreso-final"
+                                role="status"
+                                aria-live="polite"
+                            >
+                                <p id="quizEstadoProgreso">
+                                    El progreso se actualizará al finalizar la
+                                    actividad.
+                                </p>
+
+                                <p id="quizMejorPuntuacion"></p>
+                            </div>
+
+                            <!-- ACCIONES FINALES -->
+
+                            <div class="quiz-acciones">
+                                <button
+                                    id="btnRepetirQuiz"
+                                    class="btn btn-secundario"
+                                    type="button"
+                                >
+                                    Repetir cuestionario
+                                </button>
+
+                                <a
+                                    href="laboratorio.html"
+                                    class="btn btn-primario"
+                                >
+                                    Ir al Laboratorio →
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FIN DEL CUESTIONARIO INTERACTIVO -->
+                </div>
+            </section>
+
+            <!-- SECCIÓN 09: REFLEXIÓN FINAL -->
+
+            <section
+                id="reflexion-conectar"
+                class="seccion-modulo conectar-reflexion"
+            >
+                <div class="contenedor">
+                    <h2>09. Más allá del algoritmo</h2>
+
+                    <blockquote>
+                        No se trata solamente de crear máquinas más
+                        inteligentes, sino de construir una sociedad capaz de
+                        utilizar la tecnología con inteligencia, empatía y
+                        responsabilidad.
+                    </blockquote>
+
+                    <p>
+                        Pensar, sentir, crear y conectar son capacidades que nos
+                        permiten participar activamente en un mundo digital sin
+                        perder de vista nuestra humanidad.
+                    </p>
+
+                    <p>
+                        Has llegado al último módulo educativo de BeyondSentIA.
+                        Ahora es momento de integrar tus conocimientos y
+                        afrontar nuevos desafíos.
+                    </p>
+                </div>
+            </section>
+
+            <!-- NAVEGACIÓN ENTRE PÁGINAS -->
+
+            <section class="seccion-modulo conectar-navegacion">
+                <div class="contenedor">
+                    <a href="crear.html" class="btn btn-secundario">
+                        ← Volver a Crear
+                    </a>
+
+                    <a href="laboratorio.html" class="btn btn-primario">
+                        Ir al Laboratorio →
+                    </a>
+                </div>
+            </section>
+        </div>
+        <!-- FIN DEL MÓDULO CONECTAR -->
+
+        <footer class="footer">
+            <div class="contenedor footer-grid">
+                <div>
+                    <a href="index.html" class="logo">
+                        Beyond<span class="sent">Sent</span
+                        ><span class="ia">IA</span>
+                    </a>
+
+                    <p>Más allá del algoritmo.</p>
+
+                    <p>
+                        Pensar &middot; Sentir &middot; Crear &middot; Conectar
+                    </p>
+                </div>
+
+                <div>
+                    <h3>Explorar</h3>
+
+                    <a href="pensar.html">Inteligencia artificial</a>
+
+                    <a href="sentir.html">Inteligencia emocional</a>
+
+                    <a href="crear.html">Creatividad y diseño</a>
+
+                    <a href="conectar.html">IA vs. IE</a>
+                </div>
+
+                <div>
+                    <h3>Proyecto académico</h3>
+
+                    <p>Universidad del Istmo</p>
+
+                    <p>David &middot; Ismael &middot; Melissa</p>
+
+                    <a href="nosotros.html">Conoce al equipo</a>
+                </div>
+            </div>
+
+            <div class="footer-final">
+                <p>
+                    &copy; 2026 BeyondSentIA | Proyecto educativo universitario.
+                </p>
+            </div>
+        </footer>
+
+        <button
+            id="btnArriba"
+            class="btn-arriba"
+            aria-label="Volver arriba"
+            type="button"
+            hidden
+        >
+            &uarr;
+        </button>
+    </body>
+</html>
